@@ -1,204 +1,870 @@
 {
   "schema": 1,
-  "revision": 5,
-  "message": "Nueve infografías de S-001.2",
+  "revision": 6,
+  "message": "Material general S-001.4: instituciones UE. Se retiran demostraciones. Referencias provisionales pendientes de conciliación.",
   "cards": [
     {
-      "id": "demo-1",
+      "id": "provisional:UE-CE-composición",
       "revision": 1,
-      "front": "Tarjeta de prueba 1: ¿cuál es el número de esta ficha?",
-      "back": "1",
-      "block": "III",
-      "unit": "Demostración técnica",
-      "priority": "A",
-      "explanation": "Contenido ficticio para probar el guardado y descarte."
+      "front": "¿Quién compone el Consejo Europeo?",
+      "back": "Jefes de Estado o Gobierno, su presidente y presidente de la Comisión.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "15.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 15.2"
     },
     {
-      "id": "demo-2",
+      "id": "provisional:UE-CE-AR",
       "revision": 1,
-      "front": "Tarjeta de prueba 2: ¿cuál es el número de esta ficha?",
-      "back": "2",
-      "block": "III",
-      "unit": "Demostración técnica",
-      "priority": "A",
-      "explanation": "Contenido ficticio para probar el guardado y descarte."
+      "front": "¿Es miembro el Alto Representante?",
+      "back": "No; participa en los trabajos.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "15.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 15.2"
     },
     {
-      "id": "demo-3",
+      "id": "provisional:UE-CE-función",
       "revision": 1,
-      "front": "Tarjeta de prueba 3: ¿cuál es el número de esta ficha?",
-      "back": "3",
-      "block": "III",
-      "unit": "Demostración técnica",
-      "priority": "A",
-      "explanation": "Contenido ficticio para probar el guardado y descarte."
+      "front": "¿Qué función tiene el Consejo Europeo?",
+      "back": "Impulso y orientación política general. No legisla.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "15.1",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 15.1"
     },
     {
-      "id": "demo-4",
+      "id": "provisional:UE-CE-reuniones",
       "revision": 1,
-      "front": "Tarjeta de prueba 4: ¿cuál es el número de esta ficha?",
-      "back": "4",
-      "block": "III",
-      "unit": "Demostración técnica",
-      "priority": "A",
-      "explanation": "Contenido ficticio para probar el guardado y descarte."
+      "front": "¿Con qué frecuencia se reúne ordinariamente?",
+      "back": "Dos veces por semestre.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "15.3",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 15.3",
+      "mnemonic": "Cuatro estaciones: dos reuniones por semestre"
     },
     {
-      "id": "demo-5",
+      "id": "provisional:UE-CE-presidente",
       "revision": 1,
-      "front": "Tarjeta de prueba 5: ¿cuál es el número de esta ficha?",
-      "back": "5",
-      "block": "III",
-      "unit": "Demostración técnica",
-      "priority": "A",
-      "explanation": "Contenido ficticio para probar el guardado y descarte."
+      "front": "¿Elección y mandato del presidente?",
+      "back": "Consejo Europeo, mayoría cualificada, 2,5 años renovables una vez.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "15.5",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 15.5"
+    },
+    {
+      "id": "provisional:UE-CE-voto",
+      "revision": 1,
+      "front": "¿Qué miembros no votan?",
+      "back": "Su presidente y el presidente de la Comisión.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "235",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 235"
+    },
+    {
+      "id": "provisional:UE-CE-mayoría",
+      "revision": 1,
+      "front": "¿Regla general de decisión?",
+      "back": "Consenso.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "15.4",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 15.4"
+    },
+    {
+      "id": "provisional:UE-C-función",
+      "revision": 1,
+      "front": "¿Qué funciones comparte el Consejo con el Parlamento?",
+      "back": "Legislativa y presupuestaria.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "16.1",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 16.1"
+    },
+    {
+      "id": "provisional:UE-C-presidencia",
+      "revision": 1,
+      "front": "¿Duración de la presidencia rotatoria?",
+      "back": "Seis meses.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "16.9 y decisiones de presidencia",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 16.9 y decisiones de presidencia"
+    },
+    {
+      "id": "provisional:UE-C-exteriores",
+      "revision": 1,
+      "front": "¿Quién preside Asuntos Exteriores?",
+      "back": "Alto Representante.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "18.3",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 18.3"
+    },
+    {
+      "id": "provisional:UE-C-COREPER",
+      "revision": 1,
+      "front": "¿Qué hace COREPER?",
+      "back": "Prepara los trabajos del Consejo.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "240",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 240"
+    },
+    {
+      "id": "provisional:UE-C-MC",
+      "revision": 1,
+      "front": "¿Mayoría cualificada ordinaria del Consejo (todos los Estados participan)?",
+      "back": "55 % de Estados, mínimo 15, y 65 % de población.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "16.4",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 16.4",
+      "mnemonic": "LILA = 55 % de Estados; SAL = 65 % de población"
+    },
+    {
+      "id": "provisional:UE-C-MCR",
+      "revision": 1,
+      "front": "¿Mayoría cualificada reforzada del Consejo cuando participan todos los Estados?",
+      "back": "72 % de Estados y 65 % de población, sin propuesta de Comisión ni Alto Representante.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "238.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 238.2",
+      "mnemonic": "FAENA = 72 % de Estados; SAL = 65 % de población"
+    },
+    {
+      "id": "provisional:UE-C-bloqueo",
+      "revision": 1,
+      "front": "¿Minoría de bloqueo ordinaria por población?",
+      "back": "Al menos cuatro Estados y más del 35 % de población.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "16.4",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 16.4"
+    },
+    {
+      "id": "provisional:UE-C-abstención",
+      "revision": 1,
+      "front": "¿Impide una abstención adoptar una decisión unánime?",
+      "back": "No, si el miembro está presente o representado.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "238.4",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 238.4"
+    },
+    {
+      "id": "provisional:UE-COM-funciones",
+      "revision": 1,
+      "front": "¿Funciones esenciales de la Comisión?",
+      "back": "Propone, ejecuta el presupuesto, gestiona programas y vigila el Derecho.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "17.1–2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 17.1–2"
+    },
+    {
+      "id": "provisional:UE-COM-mandato",
+      "revision": 1,
+      "front": "¿Mandato de la Comisión?",
+      "back": "Cinco años.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "17.3",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 17.3"
+    },
+    {
+      "id": "provisional:UE-COM-presidente",
+      "revision": 1,
+      "front": "¿Quién propone y quién elige al presidente?",
+      "back": "Consejo Europeo por mayoría cualificada; Parlamento por mayoría de miembros.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "17.7",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 17.7"
+    },
+    {
+      "id": "provisional:UE-COM-lista",
+      "revision": 1,
+      "front": "¿Quién adopta la lista de comisarios?",
+      "back": "Consejo, de común acuerdo con presidente electo.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "17.7",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 17.7"
+    },
+    {
+      "id": "provisional:UE-COM-colegio",
+      "revision": 1,
+      "front": "¿Quién aprueba y quién nombra el colegio?",
+      "back": "Parlamento aprueba; Consejo Europeo nombra por mayoría cualificada.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "17.7",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 17.7"
+    },
+    {
+      "id": "provisional:UE-COM-vicepresidentes",
+      "revision": 1,
+      "front": "¿Quién nombra vicepresidentes ordinarios?",
+      "back": "Presidente de la Comisión.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "17.6",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 17.6"
+    },
+    {
+      "id": "provisional:UE-COM-cese",
+      "revision": 1,
+      "front": "¿Quién puede cesar judicialmente a un comisario?",
+      "back": "Tribunal de Justicia, a instancia del Consejo por mayoría simple o de la Comisión.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "247",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 247"
+    },
+    {
+      "id": "provisional:UE-COM-acuerdos",
+      "revision": 1,
+      "front": "¿Cómo adopta acuerdos la Comisión?",
+      "back": "Mayoría de sus miembros.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "250",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 250"
+    },
+    {
+      "id": "provisional:UE-PE-general",
+      "revision": 1,
+      "front": "¿Mayoría general del Parlamento?",
+      "back": "Mayoría de votos emitidos.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "231",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 231"
+    },
+    {
+      "id": "provisional:UE-PE-censura",
+      "revision": 1,
+      "front": "¿Mayoría para moción de censura?",
+      "back": "Dos tercios de votos emitidos y mayoría de miembros.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "234",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 234"
+    },
+    {
+      "id": "provisional:UE-PE-límites",
+      "revision": 1,
+      "front": "¿Límites de composición?",
+      "back": "750 más presidente; mínimo 6 y máximo 96 por Estado.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "14.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 14.2"
+    },
+    {
+      "id": "provisional:UE-PE-mandato",
+      "revision": 1,
+      "front": "¿Mandato de eurodiputados?",
+      "back": "Cinco años.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "14.3",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 14.3"
+    },
+    {
+      "id": "provisional:UE-PLO-conciliación",
+      "revision": 1,
+      "front": "¿Cuándo interviene la conciliación?",
+      "back": "Después de segunda lectura y antes de tercera, si procede.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "294",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 294"
+    },
+    {
+      "id": "provisional:UE-PLO-firma",
+      "revision": 1,
+      "front": "¿Quién firma actos legislativos ordinarios?",
+      "back": "Presidentes del Parlamento y del Consejo.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "297",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 297"
+    },
+    {
+      "id": "provisional:UE-TJ-jueces",
+      "revision": 1,
+      "front": "¿Composición del Tribunal de Justicia?",
+      "back": "Un juez por Estado; actualmente 27.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "article": "19.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TUE 19.2"
+    },
+    {
+      "id": "provisional:UE-TJ-AG",
+      "revision": 1,
+      "front": "¿Cuántos abogados generales?",
+      "back": "Once.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "252 y Decisión 2013/336/UE",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 252 y Decisión 2013/336/UE"
+    },
+    {
+      "id": "provisional:UE-TG-jueces",
+      "revision": 1,
+      "front": "¿Composición del Tribunal General?",
+      "back": "Dos jueces por Estado; 54 puestos.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "Protocolo",
+      "article": "3, art. 48",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "Protocolo 3, art. 48"
+    },
+    {
+      "id": "provisional:UE-TJ-nombramiento",
+      "revision": 1,
+      "front": "¿Quién nombra jueces y abogados generales?",
+      "back": "Gobiernos de los Estados miembros de común acuerdo.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "253–254",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 253–254"
+    },
+    {
+      "id": "provisional:UE-TJ-comité",
+      "revision": 1,
+      "front": "¿Cuántos miembros tiene el comité de idoneidad?",
+      "back": "Siete; uno propuesto por Parlamento.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "255",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 255"
+    },
+    {
+      "id": "provisional:UE-TJ-mandatos",
+      "revision": 1,
+      "front": "¿Duración del mandato de jueces y abogados generales y del presidente del Tribunal de Justicia?",
+      "back": "Seis años para jueces y abogados generales; tres para el presidente del Tribunal de Justicia. Renovables.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "253–254",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 253–254"
+    },
+    {
+      "id": "provisional:UE-SEBC-objetivo",
+      "revision": 1,
+      "front": "¿Objetivo principal del SEBC?",
+      "back": "Estabilidad de precios.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "127.1",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 127.1"
+    },
+    {
+      "id": "provisional:UE-SEBC-diferencia",
+      "revision": 1,
+      "front": "¿SEBC frente a Eurosistema?",
+      "back": "Todos los bancos centrales nacionales de la UE frente a los de Estados del euro; ambos incluyen BCE.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "282",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 282"
+    },
+    {
+      "id": "provisional:UE-BCE-CE",
+      "revision": 1,
+      "front": "¿Composición del Comité Ejecutivo?",
+      "back": "Presidente, vicepresidente y cuatro miembros.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "283.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 283.2"
+    },
+    {
+      "id": "provisional:UE-BCE-nombramiento",
+      "revision": 1,
+      "front": "¿Quién nombra al Comité Ejecutivo?",
+      "back": "Consejo Europeo por mayoría cualificada.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "283.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 283.2"
+    },
+    {
+      "id": "provisional:UE-BCE-mandato",
+      "revision": 1,
+      "front": "¿Mandato del Comité Ejecutivo?",
+      "back": "Ocho años no renovables.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "283.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 283.2"
+    },
+    {
+      "id": "provisional:UE-TC-función",
+      "revision": 1,
+      "front": "¿Función del Tribunal de Cuentas?",
+      "back": "Fiscalización externa de ingresos y gastos.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "285–287",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 285–287"
+    },
+    {
+      "id": "provisional:UE-TC-nombramiento",
+      "revision": 1,
+      "front": "¿Quién nombra a sus miembros?",
+      "back": "Consejo, previa consulta al Parlamento.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "286.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 286.2"
+    },
+    {
+      "id": "provisional:UE-TC-mandatos",
+      "revision": 1,
+      "front": "¿Mandatos de miembros y presidente del Tribunal de Cuentas?",
+      "back": "Seis y tres años, renovables.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "article": "286.2",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.4",
+      "priority": null,
+      "explanation": "TFUE 286.2"
     }
   ],
   "questions": [
     {
-      "id": "demo-q-1",
+      "id": "provisional:S-001.4-D0-P08",
       "revision": 1,
-      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 1?",
+      "statement": "Durante la constitución de la Comisión, ¿a quién corresponde adoptar la lista de candidatos a miembros distintos de su presidente, de común acuerdo con el presidente electo?",
       "options": [
         {
-          "id": "1",
-          "text": "1"
+          "id": "A",
+          "text": "Parlamento Europeo."
         },
         {
-          "id": "3",
-          "text": "3"
+          "id": "B",
+          "text": "Consejo Europeo."
         },
         {
-          "id": "4",
-          "text": "4"
+          "id": "C",
+          "text": "Comisión saliente."
         },
         {
-          "id": "5",
-          "text": "5"
+          "id": "D",
+          "text": "Consejo de la Unión Europea."
         }
       ],
-      "correct": "1",
-      "block": "III",
-      "unit": "Demostración técnica",
+      "correct": "D",
+      "block": "I",
+      "unit": "Instituciones de la UE",
       "origin": "generated",
-      "cardId": "demo-1",
-      "explanation": "Pregunta ficticia para validar el motor de test."
+      "law": "TUE",
+      "article": "17.7.",
+      "explanation": "TUE 17.7.",
+      "referenceStatus": "provisional",
+      "priority": null
     },
     {
-      "id": "demo-q-2",
+      "id": "provisional:S-001.4-D0-P19",
       "revision": 1,
-      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 2?",
+      "statement": "¿A quién corresponde nombrar a los miembros del Comité Ejecutivo del BCE?",
       "options": [
         {
-          "id": "1",
-          "text": "1"
+          "id": "A",
+          "text": "Consejo por unanimidad."
         },
         {
-          "id": "2",
-          "text": "2"
+          "id": "B",
+          "text": "Consejo de Gobierno del BCE."
         },
         {
-          "id": "4",
-          "text": "4"
+          "id": "C",
+          "text": "Consejo Europeo por mayoría cualificada."
         },
         {
-          "id": "5",
-          "text": "5"
+          "id": "D",
+          "text": "Parlamento Europeo por mayoría de miembros."
         }
       ],
-      "correct": "2",
-      "block": "III",
-      "unit": "Demostración técnica",
+      "correct": "C",
+      "block": "I",
+      "unit": "Instituciones de la UE",
       "origin": "generated",
-      "cardId": "demo-2",
-      "explanation": "Pregunta ficticia para validar el motor de test."
+      "law": "TFUE",
+      "article": "283.2.",
+      "explanation": "TFUE 283.2.",
+      "referenceStatus": "provisional",
+      "priority": null
     },
     {
-      "id": "demo-q-3",
+      "id": "provisional:S-001.4-D1-P06",
       "revision": 1,
-      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 3?",
+      "statement": "¿Qué mayoría exige aprobar una moción de censura contra la Comisión?",
       "options": [
         {
-          "id": "1",
-          "text": "1"
+          "id": "A",
+          "text": "Dos tercios de los miembros del Parlamento."
         },
         {
-          "id": "2",
-          "text": "2"
+          "id": "B",
+          "text": "Tres quintos de votos emitidos y mayoría de miembros."
         },
         {
-          "id": "3",
-          "text": "3"
+          "id": "C",
+          "text": "Dos tercios de votos emitidos que representen la mayoría de miembros."
         },
         {
-          "id": "5",
-          "text": "5"
+          "id": "D",
+          "text": "Mayoría de miembros exclusivamente."
         }
       ],
-      "correct": "3",
-      "block": "III",
-      "unit": "Demostración técnica",
+      "correct": "C",
+      "block": "I",
+      "unit": "Instituciones de la UE",
       "origin": "generated",
-      "cardId": "demo-3",
-      "explanation": "Pregunta ficticia para validar el motor de test."
+      "law": "TFUE",
+      "article": "234.",
+      "explanation": "TFUE 234.",
+      "referenceStatus": "provisional",
+      "priority": null
     },
     {
-      "id": "demo-q-4",
+      "id": "provisional:S-001.4-D1-P12",
       "revision": 1,
-      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 4?",
+      "statement": "¿Cuántos abogados generales asisten al Tribunal de Justicia?",
       "options": [
         {
-          "id": "1",
-          "text": "1"
+          "id": "A",
+          "text": "7."
         },
         {
-          "id": "2",
-          "text": "2"
+          "id": "B",
+          "text": "8."
         },
         {
-          "id": "3",
-          "text": "3"
+          "id": "C",
+          "text": "27."
         },
         {
-          "id": "4",
-          "text": "4"
+          "id": "D",
+          "text": "11."
         }
       ],
-      "correct": "4",
-      "block": "III",
-      "unit": "Demostración técnica",
+      "correct": "D",
+      "block": "I",
+      "unit": "Instituciones de la UE",
       "origin": "generated",
-      "cardId": "demo-4",
-      "explanation": "Pregunta ficticia para validar el motor de test."
+      "law": "TFUE",
+      "article": "252 y Decisión 2013/336/UE.",
+      "explanation": "TFUE 252 y Decisión 2013/336/UE.",
+      "referenceStatus": "provisional",
+      "priority": null
     },
     {
-      "id": "demo-q-5",
+      "id": "provisional:S-001.4-D3-P01",
       "revision": 1,
-      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 5?",
+      "statement": "En un Parlamento de 720 miembros se emiten 600 votos sobre una moción de censura. ¿Cuántos votos favorables son necesarios?",
       "options": [
         {
-          "id": "2",
-          "text": "2"
+          "id": "A",
+          "text": "361."
         },
         {
-          "id": "3",
-          "text": "3"
+          "id": "B",
+          "text": "400."
         },
         {
-          "id": "4",
-          "text": "4"
+          "id": "C",
+          "text": "480."
         },
         {
-          "id": "5",
-          "text": "5"
+          "id": "D",
+          "text": "432."
         }
       ],
-      "correct": "5",
-      "block": "III",
-      "unit": "Demostración técnica",
+      "correct": "B",
+      "block": "I",
+      "unit": "Instituciones de la UE",
       "origin": "generated",
-      "cardId": "demo-5",
-      "explanation": "Pregunta ficticia para validar el motor de test."
+      "law": "TFUE",
+      "article": "234. Dos tercios de 600 = 400, cifra que supera la mayoría de los miembros.",
+      "explanation": "TFUE 234. Dos tercios de 600 = 400, cifra que supera la mayoría de los miembros.",
+      "referenceStatus": "provisional",
+      "priority": null
+    },
+    {
+      "id": "provisional:S-001.4-D3-P06",
+      "revision": 1,
+      "statement": "Si el Consejo desea solicitar judicialmente el cese de un comisario por falta grave, ¿cómo debe actuar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mayoría cualificada, instando al Tribunal General."
+        },
+        {
+          "id": "B",
+          "text": "Mayoría simple, instando al Tribunal de Justicia."
+        },
+        {
+          "id": "C",
+          "text": "Unanimidad, instando al Parlamento."
+        },
+        {
+          "id": "D",
+          "text": "Mayoría simple, instando al Consejo Europeo."
+        }
+      ],
+      "correct": "B",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "origin": "generated",
+      "law": "TFUE",
+      "article": "247.",
+      "explanation": "TFUE 247.",
+      "referenceStatus": "provisional",
+      "priority": null
+    },
+    {
+      "id": "provisional:S-001.4-D3-P07",
+      "revision": 1,
+      "statement": "El Consejo actúa sin propuesta de Comisión ni Alto Representante, participando los 27 Estados. ¿Qué combinación permite alcanzar la mayoría cualificada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19 Estados y 70 % de población."
+        },
+        {
+          "id": "B",
+          "text": "21 Estados y 64 % de población."
+        },
+        {
+          "id": "C",
+          "text": "20 Estados y 65 % de población."
+        },
+        {
+          "id": "D",
+          "text": "15 Estados y 75 % de población."
+        }
+      ],
+      "correct": "C",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "origin": "generated",
+      "law": "TFUE",
+      "article": "238.2. Ambos requisitos son acumulativos: 72 % de Estados y 65 % de población.",
+      "explanation": "TFUE 238.2. Ambos requisitos son acumulativos: 72 % de Estados y 65 % de población.",
+      "referenceStatus": "provisional",
+      "priority": null
+    },
+    {
+      "id": "provisional:S-001.4-D3-P08",
+      "revision": 1,
+      "statement": "Una moción de censura obtiene 350 votos favorables y 100 contrarios en un Parlamento de 720 miembros. ¿Cuál es el resultado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se aprueba por superar dos tercios de votos emitidos."
+        },
+        {
+          "id": "B",
+          "text": "Se rechaza porque necesita dos tercios del total de miembros."
+        },
+        {
+          "id": "C",
+          "text": "Se aprueba por mayoría de los diputados que votan."
+        },
+        {
+          "id": "D",
+          "text": "Se rechaza porque no alcanza la mayoría del total de miembros."
+        }
+      ],
+      "correct": "D",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "origin": "generated",
+      "law": "TFUE",
+      "article": "234.",
+      "explanation": "TFUE 234.",
+      "referenceStatus": "provisional",
+      "priority": null
     }
   ],
   "visuals": [
@@ -302,5 +968,42 @@
       "path": "materials/visuals/S-001.2_ficha_9.png"
     }
   ],
-  "mnemonics": []
+  "mnemonics": [
+    {
+      "id": "provisional:ue-mn-lila",
+      "revision": 1,
+      "word": "LILA",
+      "number": "55",
+      "code": "L-L",
+      "description": "Estados: mayoría cualificada ordinaria del Consejo",
+      "type": "phonetic-number",
+      "referenceStatus": "provisional",
+      "block": "I",
+      "status": "pending"
+    },
+    {
+      "id": "provisional:ue-mn-sal",
+      "revision": 1,
+      "word": "SAL",
+      "number": "65",
+      "code": "S-L",
+      "description": "Población: mayorías cualificadas ordinaria y reforzada",
+      "type": "phonetic-number",
+      "referenceStatus": "provisional",
+      "block": "I",
+      "status": "pending"
+    },
+    {
+      "id": "provisional:ue-mn-faena",
+      "revision": 1,
+      "word": "FAENA",
+      "number": "72",
+      "code": "F-N",
+      "description": "Estados: mayoría cualificada reforzada",
+      "type": "phonetic-number",
+      "referenceStatus": "provisional",
+      "block": "I",
+      "status": "pending"
+    }
+  ]
 }
