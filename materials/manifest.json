@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 10,
-  "message": "Recuperación S-001.2: 22 tarjetas, 14 test, 14 asociaciones, nueve PNG revisados y ficha D+1. Pregunta 13 retenida por ambigüedad interpretativa.",
+  "revision": 11,
+  "message": "Recuperación histórica bloque IV: 33 tarjetas, 10 preguntas, 9 asociaciones recuperadas, 12 PNG vigentes con entradas reproducibles.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -1610,6 +1610,481 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional"
+    },
+    {
+      "id": "l47-a32-def-c",
+      "revision": 1,
+      "front": "PGE: ¿qué expresan?",
+      "back": "Derechos y obligaciones a liquidar en el ejercicio, de forma cifrada, conjunta y sistemática, de cada órgano y entidad del sector público estatal.",
+      "law": "Ley 47/2003",
+      "article": "32",
+      "explanation": "Definición presupuestaria; no equivale a dinero disponible.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "existing",
+      "mnemonic": "CIclista CON SIStema"
+    },
+    {
+      "id": "provisional:S-001.1-B02",
+      "revision": 1,
+      "front": "¿Qué regla general rige el destino de recursos?",
+      "back": "Satisfacer las obligaciones propias, salvo afectación por ley.",
+      "law": "Ley 47/2003",
+      "article": "27.3",
+      "explanation": "No afectación general en el ámbito previsto legalmente.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "B",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B03",
+      "revision": 1,
+      "front": "¿Recaudar más implica más crédito?",
+      "back": "No automáticamente.",
+      "law": "Ley 47/2003",
+      "article": "33, 46",
+      "explanation": "La previsión de ingresos no autoriza por sí misma nuevos compromisos.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B04",
+      "revision": 1,
+      "front": "¿Quién determina la estructura de PGE y anexos?",
+      "back": "Ministerio de Hacienda.",
+      "law": "Ley 47/2003",
+      "article": "39",
+      "explanation": "Competencia de ordenación presupuestaria.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "B",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "l47-a40-clas-c",
+      "revision": 1,
+      "front": "¿Clasificaciones de gastos?",
+      "back": "Orgánica, por programas y económica.",
+      "law": "Ley 47/2003",
+      "article": "40",
+      "explanation": "Identifican gestor, finalidad y naturaleza.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "existing",
+      "mnemonic": "OPE"
+    },
+    {
+      "id": "l47-a41-clas-c",
+      "revision": 1,
+      "front": "¿Clasificaciones de ingresos?",
+      "back": "Orgánica y económica.",
+      "law": "Ley 47/2003",
+      "article": "41",
+      "explanation": "La orgánica diferencia entidades; no hay clasificación por programas.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "existing",
+      "mnemonic": "OE"
+    },
+    {
+      "id": "provisional:S-001.1-B07",
+      "revision": 1,
+      "front": "¿Qué niveles económicos contiene 226.02?",
+      "back": "Cap. 2, art. 22, concepto 226, subconcepto 226.02.",
+      "law": "Ley 47/2003",
+      "article": "40; Orden",
+      "explanation": "El desglose no es necesariamente nivel vinculante.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional",
+      "mnemonic": "CACS 1235"
+    },
+    {
+      "id": "provisional:S-001.1-B08",
+      "revision": 1,
+      "front": "¿Capítulo del cobro de intereses y dividendos?",
+      "back": "Ingresos 5: ingresos patrimoniales.",
+      "law": "Ley 47/2003",
+      "article": "41; Orden",
+      "explanation": "Rendimiento del patrimonio, no devolución del principal.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "B",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B09",
+      "revision": 1,
+      "front": "¿Capítulo del pago de intereses?",
+      "back": "Gastos 3: gastos financieros.",
+      "law": "Ley 47/2003",
+      "article": "40; Orden",
+      "explanation": "Coste financiero, no amortización de deuda.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B10",
+      "revision": 1,
+      "front": "¿Capítulo al recuperar el principal prestado?",
+      "back": "Ingresos 8: activos financieros.",
+      "law": "Ley 47/2003",
+      "article": "41; Orden",
+      "explanation": "Recuperación del activo; distinguir los intereses.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "B",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B11",
+      "revision": 1,
+      "front": "¿Capítulo al conceder un préstamo?",
+      "back": "Gastos 8: activos financieros.",
+      "law": "Ley 47/2003",
+      "article": "40; Orden",
+      "explanation": "Adquisición de un activo financiero.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B12",
+      "revision": 1,
+      "front": "¿Capítulo al recibir un préstamo y amortizarlo?",
+      "back": "Ingreso 9 al recibir; gasto 9 al devolver principal.",
+      "law": "Ley 47/2003",
+      "article": "40, 41; Orden",
+      "explanation": "Son operaciones sobre pasivos financieros.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B13",
+      "revision": 1,
+      "front": "¿Capítulo de la venta de acciones?",
+      "back": "Ingresos 8: activos financieros.",
+      "law": "Ley 47/2003",
+      "article": "41; Orden",
+      "explanation": "No es enajenación de inversión real (capítulo 6).",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "B",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B14",
+      "revision": 1,
+      "front": "¿Capítulos de compra de ascensor y mantenimiento ordinario?",
+      "back": "Gasto 6 (inversión) y 2 (mantenimiento).",
+      "law": "Ley 47/2003",
+      "article": "40; Orden",
+      "explanation": "Distinguir inversión real de gasto corriente.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B15",
+      "revision": 1,
+      "front": "¿Capítulo de transferencias para funcionamiento y para inversión?",
+      "back": "4 corriente; 7 capital.",
+      "law": "Ley 47/2003",
+      "article": "40, 41; Orden",
+      "explanation": "Aplicable a gasto e ingreso según sentido de la operación.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1-B16",
+      "revision": 1,
+      "front": "¿Capítulo 5 de gastos?",
+      "back": "Fondo de Contingencia de ejecución presupuestaria.",
+      "law": "Ley 47/2003",
+      "article": "40, 50; Orden",
+      "explanation": "No es un remanente; destinado a necesidades legalmente previstas.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3-B17",
+      "revision": 1,
+      "front": "¿Qué limita la especialidad cualitativa?",
+      "back": "La finalidad autorizada del crédito.",
+      "law": "Ley 47/2003",
+      "article": "42",
+      "explanation": "Solo destino previsto por ley o modificación legal.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "mnemonic": "KEN 42"
+    },
+    {
+      "id": "l47-a46-lim-c",
+      "revision": 1,
+      "front": "¿Qué limita la especialidad cuantitativa?",
+      "back": "No comprometer gasto ni obligaciones por encima del crédito autorizado.",
+      "law": "Ley 47/2003",
+      "article": "46",
+      "explanation": "Nulidad de actos y disposiciones inferiores a ley infractoras; posibles responsabilidades.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "existing",
+      "mnemonic": "CASIO 46"
+    },
+    {
+      "id": "provisional:S-001.3-B19",
+      "revision": 1,
+      "front": "¿Qué limita la especialidad temporal?",
+      "back": "Prestaciones del propio ejercicio, con salvedades del art. 34.2 y 3.",
+      "law": "Ley 47/2003",
+      "article": "49.1",
+      "explanation": "Distinguir prestación y pago posterior de obligación reconocida.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "mnemonic": "CUBA 49"
+    },
+    {
+      "id": "provisional:S-001.3-B20",
+      "revision": 1,
+      "front": "¿Qué ocurre con créditos no afectados a obligaciones reconocidas al cierre?",
+      "back": "Anulación de pleno derecho, sin perjuicio del art. 58.",
+      "law": "Ley 47/2003",
+      "article": "49.2",
+      "explanation": "No se trasladan automáticamente.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "mnemonic": "CUBA 49"
+    },
+    {
+      "id": "provisional:S-001.3-B21",
+      "revision": 1,
+      "front": "¿Vinculación económica general del Estado?",
+      "back": "Cap. 1 y 2: artículo; 6: capítulo; resto: concepto.",
+      "law": "Ley 47/2003",
+      "article": "43.1",
+      "explanation": "Sujeta a excepciones, órgano y programa.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3-B22",
+      "revision": 1,
+      "front": "¿Vinculación económica general de OO. AA.?",
+      "back": "Cap. 1, 2 y 6: capítulo; resto: concepto.",
+      "law": "Ley 47/2003",
+      "article": "44.1",
+      "explanation": "Sujeta a excepciones, órgano y programa.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3-B23",
+      "revision": 1,
+      "front": "¿Nivel de las excepciones PALACE?",
+      "back": "El que corresponda a su concreta clasificación económica.",
+      "law": "Ley 47/2003",
+      "article": "43.2, 44.2",
+      "explanation": "No siempre concepto o subconcepto.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "mnemonic": "PALACE"
+    },
+    {
+      "id": "provisional:S-001.3-B24",
+      "revision": 1,
+      "front": "¿Qué excepción de PALACE se recoge solo para Estado?",
+      "back": "Gastos reservados.",
+      "law": "Ley 47/2003",
+      "article": "43.2 a), 44.2 a)",
+      "explanation": "Protocolo y representación sí figuran en ambos.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "mnemonic": "PALACE P"
+    },
+    {
+      "id": "provisional:S-001.3-B25",
+      "revision": 1,
+      "front": "¿Qué transferencias se exceptúan de la regla de destinatario identificado?",
+      "back": "Corrientes o de capital al exterior.",
+      "law": "Ley 47/2003",
+      "article": "43.2 d), 44.2 d)",
+      "explanation": "No todas las transferencias corrientes.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "mnemonic": "PALACE C"
+    },
+    {
+      "id": "provisional:S-001.3-B26",
+      "revision": 1,
+      "front": "¿Qué créditos ampliables vinculan específicamente?",
+      "back": "Los declarados ampliables conforme al art. 54.",
+      "law": "Ley 47/2003",
+      "article": "43.2 c), 44.2 c)",
+      "explanation": "No todas las modificaciones presupuestarias.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "mnemonic": "PALACE A"
+    },
+    {
+      "id": "provisional:S-001.3-B27",
+      "revision": 1,
+      "front": "¿Qué créditos extraordinarios vinculan específicamente?",
+      "back": "Los concedidos durante el ejercicio.",
+      "law": "Ley 47/2003",
+      "article": "43.2 f), 44.2 f)",
+      "explanation": "No confundir con incorporaciones.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "mnemonic": "PALACE E"
+    },
+    {
+      "id": "provisional:S-001.3-B28",
+      "revision": 1,
+      "front": "¿Vinculación por programas de Seguridad Social?",
+      "back": "Grupo de programas; acción protectora no contributiva y universal: programa.",
+      "law": "Ley 47/2003",
+      "article": "44.3",
+      "explanation": "Regla de clasificación por programas, no económica.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3-B29",
+      "revision": 1,
+      "front": "¿Quién puede declarar no disponibles transferencias innecesarias por liquidez?",
+      "back": "Ministro de Hacienda.",
+      "law": "Ley 47/2003",
+      "article": "45",
+      "explanation": "Corrientes o de capital destinadas a entidades del sector público estatal; suficiencia para actividad presupuestada.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3-B30",
+      "revision": 1,
+      "front": "¿Qué otra facultad sobre liquidez tiene el ministro de Hacienda?",
+      "back": "Requerir ingreso total o parcial en el Tesoro de liquidez innecesaria.",
+      "law": "Ley 47/2003",
+      "article": "45",
+      "explanation": "Facultad diferente de declarar no disponible una transferencia.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3-B31",
+      "revision": 1,
+      "front": "¿Qué liquidez se exceptúa del requerimiento de ingreso?",
+      "back": "Cotizaciones sociales y conceptos de recaudación conjunta.",
+      "law": "Ley 47/2003",
+      "article": "45",
+      "explanation": "Excepción a la segunda facultad.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3-B32",
+      "revision": 1,
+      "front": "¿Qué requisito existe si hay órgano colegiado de administración?",
+      "back": "Debe acordar previamente el ingreso.",
+      "law": "Ley 47/2003",
+      "article": "45",
+      "explanation": "No es ratificación posterior.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3-B33",
+      "revision": 1,
+      "front": "¿Qué regula el art. 58?",
+      "back": "Incorporaciones de crédito.",
+      "law": "Ley 47/2003",
+      "article": "58",
+      "explanation": "Remisión del art. 49.2; supuestos aún no desarrollados.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
     }
   ],
   "questions": [
@@ -3157,6 +3632,336 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-1",
+      "revision": 1,
+      "statement": "La especificación por programas de los créditos de la Seguridad Social se establece, con carácter general, a nivel de:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Programa."
+        },
+        {
+          "id": "B",
+          "text": "Política de gasto."
+        },
+        {
+          "id": "C",
+          "text": "Grupo de programas."
+        },
+        {
+          "id": "D",
+          "text": "Área de gasto."
+        }
+      ],
+      "correct": "C",
+      "law": "Ley 47/2003",
+      "article": "44",
+      "explanation": "LGP art. 44.3. Grupo de programas como regla general.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-2",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones sobre la vinculación específica de los créditos es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Comprende todas las modificaciones presupuestarias."
+        },
+        {
+          "id": "B",
+          "text": "Comprende los créditos declarados ampliables."
+        },
+        {
+          "id": "C",
+          "text": "Comprende todos los créditos que hayan sido objeto de transferencia."
+        },
+        {
+          "id": "D",
+          "text": "Comprende exclusivamente créditos especificados a nivel de subconcepto."
+        }
+      ],
+      "correct": "B",
+      "law": "Ley 47/2003",
+      "article": "43",
+      "explanation": "LGP art. 43.2, 44.2. Los declarados ampliables tienen especificación concreta; no todas las modificaciones.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-3",
+      "revision": 1,
+      "statement": "En relación con las asignaciones que identifican expresamente a su beneficiario, ¿cuáles quedan exceptuadas de esa regla de vinculación específica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Todas las transferencias corrientes."
+        },
+        {
+          "id": "B",
+          "text": "Las transferencias de capital, cualquiera que sea su destino."
+        },
+        {
+          "id": "C",
+          "text": "Únicamente las transferencias corrientes al exterior."
+        },
+        {
+          "id": "D",
+          "text": "Las transferencias corrientes o de capital al exterior."
+        }
+      ],
+      "correct": "D",
+      "law": "Ley 47/2003",
+      "article": "43",
+      "explanation": "LGP art. 43.2, 44.2. La excepción comprende las dos clases al exterior.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-4",
+      "revision": 1,
+      "statement": "¿Qué disponibilidades líquidas están expresamente exceptuadas de la facultad de requerir su ingreso en el Tesoro prevista en la LGP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las procedentes de cotizaciones sociales y conceptos de recaudación conjunta."
+        },
+        {
+          "id": "B",
+          "text": "Todas las procedentes de ingresos tributarios."
+        },
+        {
+          "id": "C",
+          "text": "Las procedentes de transferencias de capital."
+        },
+        {
+          "id": "D",
+          "text": "Las procedentes de ingresos patrimoniales."
+        }
+      ],
+      "correct": "A",
+      "law": "Ley 47/2003",
+      "article": "45",
+      "explanation": "LGP art. 45. Exclusión expresa de esas dos procedencias.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-5",
+      "revision": 1,
+      "statement": "¿Qué materia regula el artículo 58 de la LGP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ampliaciones de crédito."
+        },
+        {
+          "id": "B",
+          "text": "Generaciones de crédito."
+        },
+        {
+          "id": "C",
+          "text": "Incorporaciones de crédito."
+        },
+        {
+          "id": "D",
+          "text": "Créditos extraordinarios y suplementos de crédito."
+        }
+      ],
+      "correct": "C",
+      "law": "Ley 47/2003",
+      "article": "58",
+      "explanation": "LGP art. 58. Regula las incorporaciones.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-6",
+      "revision": 1,
+      "statement": "En las entidades que dispongan de órganos colegiados de administración, el ingreso de disponibilidades líquidas en el Tesoro requerido conforme a la LGP:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deberá ser ratificado posteriormente por dichos órganos."
+        },
+        {
+          "id": "B",
+          "text": "Habrá de ser previamente acordado por dichos órganos."
+        },
+        {
+          "id": "C",
+          "text": "No requerirá la intervención de dichos órganos."
+        },
+        {
+          "id": "D",
+          "text": "Deberá ser autorizado por el Consejo de Ministros."
+        }
+      ],
+      "correct": "B",
+      "law": "Ley 47/2003",
+      "article": "45",
+      "explanation": "LGP art. 45. Acuerdo previo si existen.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-7",
+      "revision": 1,
+      "statement": "Los créditos de la Seguridad Social destinados a la acción protectora en su modalidad no contributiva y universal se especificarán, por programas, a nivel de:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grupo de programas."
+        },
+        {
+          "id": "B",
+          "text": "Área de gasto."
+        },
+        {
+          "id": "C",
+          "text": "Política de gasto."
+        },
+        {
+          "id": "D",
+          "text": "Programa."
+        }
+      ],
+      "correct": "D",
+      "law": "Ley 47/2003",
+      "article": "44",
+      "explanation": "LGP art. 44.3. Excepción al grupo de programas.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "B",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-8",
+      "revision": 1,
+      "statement": "¿Cuál de los siguientes créditos figura expresamente en las excepciones del artículo 43.2, pero no en las del artículo 44.2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gastos reservados."
+        },
+        {
+          "id": "B",
+          "text": "Atenciones protocolarias y representativas."
+        },
+        {
+          "id": "C",
+          "text": "Créditos extraordinarios."
+        },
+        {
+          "id": "D",
+          "text": "Créditos declarados ampliables."
+        }
+      ],
+      "correct": "A",
+      "law": "Ley 47/2003",
+      "article": "43",
+      "explanation": "LGP art. 43.2, 44.2. Reservados solo en el listado del Estado.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-9",
+      "revision": 1,
+      "statement": "¿En qué artículo de la LGP se establece la nulidad de pleno derecho de los actos administrativos que incumplan la limitación cuantitativa de los créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "42."
+        },
+        {
+          "id": "B",
+          "text": "43."
+        },
+        {
+          "id": "C",
+          "text": "46."
+        },
+        {
+          "id": "D",
+          "text": "49."
+        }
+      ],
+      "correct": "C",
+      "law": "Ley 47/2003",
+      "article": "46",
+      "explanation": "LGP art. 46. Consecuencia del exceso de crédito autorizado.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.3-D3-10",
+      "revision": 1,
+      "statement": "¿Qué artículo de la LGP regula la especialidad cualitativa de los créditos presupuestarios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40."
+        },
+        {
+          "id": "B",
+          "text": "42."
+        },
+        {
+          "id": "C",
+          "text": "44."
+        },
+        {
+          "id": "D",
+          "text": "46."
+        }
+      ],
+      "correct": "B",
+      "law": "Ley 47/2003",
+      "article": "42",
+      "explanation": "LGP art. 42. Destino legal del crédito.",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional"
     }
   ],
   "visuals": [
@@ -3864,6 +4669,998 @@
           }
         ]
       }
+    },
+    {
+      "id": "provisional:S-001.1/01",
+      "revision": 1,
+      "title": "Fundamentos de los PGE",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "law": "Ley 47/2003",
+      "article": "27.3, 32, 33 y 46",
+      "session": "S-001.1",
+      "path": "materials/visuals/S0011_01.png",
+      "sourceFilename": "S0011_01.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Fundamentos y estructura presupuestaria",
+        "norma": "LGP: arts. 27.3, 32, 33 y 46.",
+        "sesion": "S-001.1",
+        "ficha": "01",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Art. 32 LGP · Definición de los PGE",
+            "filas": [
+              "Los PGE expresan de forma cifrada, conjunta y sistemática los derechos y obligaciones a liquidar durante el ejercicio por los órganos y entidades del sector público estatal."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Mnemotecnia útil",
+            "filas": [
+              "CIclista CON SIStema = cifrada, conjunta y sistemática."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Ideas clave",
+            "filas": [
+              "Ingresos: previsión.",
+              "Gastos: créditos limitativos cuando proceda.",
+              "Crédito no es tesorería.",
+              "Recaudar más no aumenta automáticamente el crédito."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Art. 33 LGP · Idea básica",
+            "filas": [
+              [
+                "Tipo",
+                "Idea"
+              ],
+              [
+                "Limitativo",
+                "No comprometer gasto por encima del crédito autorizado."
+              ],
+              [
+                "Estimativo",
+                "Presupuestos de entidades con carácter estimativo; no equivale a presupuesto de ingresos."
+              ]
+            ],
+            "anchos": [
+              0.34,
+              0.66
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Trampas a evitar",
+            "filas": [
+              "No confundir ingresos, crédito y tesorería.",
+              "Art. 27.3: destino general de recursos, salvo afectación por ley."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1/02",
+      "revision": 1,
+      "title": "Clasificaciones de gastos e ingresos",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "law": "Ley 47/2003",
+      "article": "39, 40 y 41",
+      "session": "S-001.1",
+      "path": "materials/visuals/S0011_02.png",
+      "sourceFilename": "S0011_02.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Fundamentos y estructura presupuestaria",
+        "norma": "LGP: arts. 39, 40 y 41.",
+        "sesion": "S-001.1",
+        "ficha": "02",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Art. 39 LGP · Estructura",
+            "filas": [
+              "El Ministerio de Hacienda determina la estructura de los PGE y sus anexos."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Art. 40 LGP · Gastos = OPE",
+            "filas": [
+              [
+                "Clasificación",
+                "Qué responde"
+              ],
+              [
+                "Orgánica",
+                "Quién gasta: sección y servicio."
+              ],
+              [
+                "Por programas",
+                "Finalidad: área, política, grupo y programa."
+              ],
+              [
+                "Económica",
+                "Naturaleza: capítulo, artículo, concepto y subconcepto."
+              ]
+            ],
+            "anchos": [
+              0.24,
+              0.76
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Art. 41 LGP · Ingresos = OE",
+            "filas": [
+              [
+                "Clasificación",
+                "Qué responde"
+              ],
+              [
+                "Orgánica",
+                "Distingue Estado, OO. AA., Seguridad Social y otras entidades, según proceda."
+              ],
+              [
+                "Económica",
+                "Naturaleza: capítulo, artículo, concepto y subconcepto."
+              ]
+            ],
+            "anchos": [
+              0.24,
+              0.76
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Conceptos estructurales",
+            "filas": [
+              "313B: área 3, política 31, grupo 313 y programa 313B.",
+              "Los estados de ingresos no se clasifican por programas."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Errores a vigilar",
+            "filas": [
+              "Gastos: OPE. Ingresos: OE.",
+              "No confundir sección con servicio."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1/03",
+      "revision": 1,
+      "title": "Capítulos de gastos",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "law": "Ley 47/2003",
+      "article": "40 y Orden HAC/557/2026",
+      "session": "S-001.1",
+      "path": "materials/visuals/S0011_03.png",
+      "sourceFilename": "S0011_03.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Fundamentos y estructura presupuestaria",
+        "norma": "LGP art. 40 y Orden HAC/557/2026.",
+        "sesion": "S-001.1",
+        "ficha": "03",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Capítulos del presupuesto de gastos",
+            "filas": [
+              [
+                "Cap.",
+                "Denominación"
+              ],
+              [
+                "1",
+                "Gastos de personal."
+              ],
+              [
+                "2",
+                "Gastos corrientes en bienes y servicios."
+              ],
+              [
+                "3",
+                "Gastos financieros."
+              ],
+              [
+                "4",
+                "Transferencias corrientes."
+              ],
+              [
+                "5",
+                "Fondo de Contingencia de ejecución presupuestaria."
+              ],
+              [
+                "6",
+                "Inversiones reales."
+              ],
+              [
+                "7",
+                "Transferencias de capital."
+              ],
+              [
+                "8",
+                "Activos financieros."
+              ],
+              [
+                "9",
+                "Pasivos financieros."
+              ]
+            ],
+            "anchos": [
+              0.12,
+              0.88
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Agrupación por operaciones",
+            "filas": [
+              [
+                "Grupo",
+                "Capítulos"
+              ],
+              [
+                "Corrientes",
+                "1 a 4."
+              ],
+              [
+                "Contingencia",
+                "5."
+              ],
+              [
+                "Capital",
+                "6 y 7."
+              ],
+              [
+                "Financieras",
+                "8 y 9."
+              ]
+            ],
+            "anchos": [
+              0.34,
+              0.66
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Recuerda",
+            "filas": [
+              "Cap. 5 = Fondo de Contingencia, no remanente.",
+              "Cap. 7 = transferencias de capital."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1/04",
+      "revision": 1,
+      "title": "Capítulos de ingresos",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "law": "Ley 47/2003",
+      "article": "41 y Orden HAC/557/2026",
+      "session": "S-001.1",
+      "path": "materials/visuals/S0011_04.png",
+      "sourceFilename": "S0011_04.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Fundamentos y estructura presupuestaria",
+        "norma": "LGP art. 41 y Orden HAC/557/2026.",
+        "sesion": "S-001.1",
+        "ficha": "04",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Capítulos del presupuesto de ingresos",
+            "filas": [
+              [
+                "Cap.",
+                "Denominación"
+              ],
+              [
+                "1",
+                "Impuestos directos y cotizaciones sociales."
+              ],
+              [
+                "2",
+                "Impuestos indirectos."
+              ],
+              [
+                "3",
+                "Tasas, precios públicos y otros ingresos."
+              ],
+              [
+                "4",
+                "Transferencias corrientes."
+              ],
+              [
+                "5",
+                "Ingresos patrimoniales."
+              ],
+              [
+                "6",
+                "Enajenación de inversiones reales."
+              ],
+              [
+                "7",
+                "Transferencias de capital."
+              ],
+              [
+                "8",
+                "Activos financieros."
+              ],
+              [
+                "9",
+                "Pasivos financieros."
+              ]
+            ],
+            "anchos": [
+              0.12,
+              0.88
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Agrupación por operaciones",
+            "filas": [
+              [
+                "Grupo",
+                "Capítulos"
+              ],
+              [
+                "Corrientes",
+                "1 a 5."
+              ],
+              [
+                "Capital",
+                "6 y 7."
+              ],
+              [
+                "Financieras",
+                "8 y 9."
+              ]
+            ],
+            "anchos": [
+              0.34,
+              0.66
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Coincidencias y alertas",
+            "filas": [
+              "Coinciden con gastos los capítulos 4, 7, 8 y 9.",
+              "Cap. 5 = ingresos patrimoniales.",
+              "Intereses, dividendos y alquileres cobrados: capítulo 5."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1/05",
+      "revision": 1,
+      "title": "Clasificación de operaciones",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "law": "Ley 47/2003",
+      "article": "40 y 41; Orden HAC/557/2026",
+      "session": "S-001.1",
+      "path": "materials/visuals/S0011_05.png",
+      "sourceFilename": "S0011_05.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Fundamentos y estructura presupuestaria",
+        "norma": "LGP arts. 40 y 41; Orden HAC/557/2026.",
+        "sesion": "S-001.1",
+        "ficha": "05",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Operaciones clave y capítulo correcto",
+            "filas": [
+              [
+                "Operación",
+                "Clasificación"
+              ],
+              [
+                "Pagar intereses",
+                "Gasto · capítulo 3."
+              ],
+              [
+                "Cobrar intereses",
+                "Ingreso · capítulo 5."
+              ],
+              [
+                "Conceder un préstamo",
+                "Gasto · capítulo 8."
+              ],
+              [
+                "Recuperar principal prestado",
+                "Ingreso · capítulo 8."
+              ],
+              [
+                "Recibir un préstamo",
+                "Ingreso · capítulo 9."
+              ],
+              [
+                "Devolver principal recibido",
+                "Gasto · capítulo 9."
+              ],
+              [
+                "Ayuda para funcionamiento",
+                "Capítulo 4."
+              ],
+              [
+                "Ayuda para inversión",
+                "Capítulo 7."
+              ]
+            ],
+            "anchos": [
+              0.6,
+              0.4
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Contrastes rentables",
+            "filas": [
+              "Intereses cobrados: ingreso 5; pagados: gasto 3.",
+              "Principal de préstamo concedido recuperado: ingreso 8.",
+              "Venta de acciones: ingreso 8; venta de edificio: ingreso 6."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Advertencias de estudio",
+            "filas": [
+              "NOÉ, HUMO y FEO: suspendidas. OLA: pendiente, ambigua.",
+              "No utilizar LEY como código fonético."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.1/06",
+      "revision": 1,
+      "title": "Aplicación presupuestaria",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "law": "Ley 47/2003",
+      "article": "40, 43 y 44. Ejemplos de S-001.1",
+      "session": "S-001.1",
+      "path": "materials/visuals/S0011_06.png",
+      "sourceFilename": "S0011_06.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Fundamentos y estructura presupuestaria",
+        "norma": "LGP arts. 40, 43 y 44. Ejemplos de S-001.1.",
+        "sesion": "S-001.1",
+        "ficha": "06",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Aplicación presupuestaria modelo",
+            "filas": [
+              "26.07.313B.226.02 = sección 26 · servicio 07 · programa 313B · económica 226.02.",
+              "CACS 1235: capítulo = 1 dígito; artículo = 2; concepto = 3; subconcepto = 5."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Desglose económico de 226.02",
+            "filas": [
+              [
+                "Nivel",
+                "Código"
+              ],
+              [
+                "Capítulo",
+                "2"
+              ],
+              [
+                "Artículo",
+                "22"
+              ],
+              [
+                "Concepto",
+                "226"
+              ],
+              [
+                "Subconcepto",
+                "226.02"
+              ]
+            ],
+            "anchos": [
+              0.3,
+              0.7
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Comparaciones clave",
+            "filas": [
+              [
+                "Comparación",
+                "Conclusión"
+              ],
+              [
+                "226.02 vs 227.06",
+                "Coinciden hasta artículo 22; no en concepto."
+              ],
+              [
+                "26.01.311M.226.02 vs 26.07.313B.226.02",
+                "Misma sección y económica; distinto servicio y programa."
+              ]
+            ],
+            "anchos": [
+              0.46,
+              0.54
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Ojo con esto",
+            "filas": [
+              "No todos los conceptos tienen subconceptos.",
+              "Coincidir en código no implica créditos intercambiables: comprobar vinculación."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3/01",
+      "revision": 1,
+      "title": "Los tres límites del crédito",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "law": "Ley 47/2003",
+      "article": "42, 46 y 49",
+      "session": "S-001.3",
+      "path": "materials/visuals/S0013_01.png",
+      "sourceFilename": "S0013_01.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Los tres límites del crédito",
+        "norma": "Ley 47/2003 · arts. 42, 46 y 49",
+        "sesion": "S-001.3",
+        "ficha": "01/06",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Especialidad presupuestaria",
+            "filas": [
+              [
+                "Artículo",
+                "Límite"
+              ],
+              [
+                "42 · Cualitativa",
+                "Finalidad autorizada por ley o modificación legal."
+              ],
+              [
+                "46 · Cuantitativa",
+                "No comprometer gastos ni contraer obligaciones por encima del crédito autorizado."
+              ],
+              [
+                "49 · Temporal",
+                "Prestaciones del propio ejercicio, salvo art. 34.2 y 34.3."
+              ]
+            ],
+            "anchos": [
+              0.33,
+              0.67
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Asociaciones",
+            "filas": [
+              "KEN = 42 (K, N): ¿qué?",
+              "CASIO = 46 (K, S): ¿cuánto?",
+              "CUBA = 49 (K, B): temporal."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Consecuencias",
+            "filas": [
+              "Art. 46: nulidad de pleno derecho de actos administrativos y disposiciones inferiores a ley, sin perjuicio de responsabilidades.",
+              "Liquidez no equivale a crédito adecuado y suficiente."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3/02",
+      "revision": 1,
+      "title": "Vinculación jurídica",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "law": "Ley 47/2003",
+      "article": "43.1 y 44.1",
+      "session": "S-001.3",
+      "path": "materials/visuals/S0013_02.png",
+      "sourceFilename": "S0013_02.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Vinculación jurídica",
+        "norma": "LGP · arts. 43.1 y 44.1",
+        "sesion": "S-001.3",
+        "ficha": "02/06",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Reglas generales",
+            "filas": [
+              [
+                "Capítulos",
+                "Estado · 43",
+                "OO. AA. · 44"
+              ],
+              [
+                "1 · Personal",
+                "Artículo",
+                "Capítulo"
+              ],
+              [
+                "2 · Bienes y servicios",
+                "Artículo",
+                "Capítulo"
+              ],
+              [
+                "6 · Inversiones reales",
+                "Capítulo",
+                "Capítulo"
+              ],
+              [
+                "Resto",
+                "Concepto",
+                "Concepto"
+              ]
+            ],
+            "anchos": [
+              0.44,
+              0.28,
+              0.28
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Lógica",
+            "filas": [
+              "El desglose contable no equivale al límite jurídico. Varias aplicaciones pueden integrar un mismo crédito vinculante.",
+              "A mayor agregación, mayor flexibilidad, dentro del ámbito orgánico y programa aplicables."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Recuerda",
+            "filas": [
+              "1 y 2: artículo en Estado, capítulo en OO. AA.",
+              "6: capítulo en ambos. Resto: concepto."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Antes de sumar",
+            "filas": [
+              "Comprueba PALACE y reglas de la ley anual. Excluye créditos con vinculación específica de la bolsa general."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3/03",
+      "revision": 1,
+      "title": "PALACE: las excepciones",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "law": "Ley 47/2003",
+      "article": "43.2 y 44.2",
+      "session": "S-001.3",
+      "path": "materials/visuals/S0013_03.png",
+      "sourceFilename": "S0013_03.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "PALACE: las excepciones",
+        "norma": "LGP · arts. 43.2 y 44.2",
+        "sesion": "S-001.3",
+        "ficha": "03/06",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Seis categorías",
+            "filas": [
+              [
+                "Letra",
+                "Crédito"
+              ],
+              [
+                "P",
+                "Atenciones protocolarias y representativas. Gastos reservados solo en art. 43.2."
+              ],
+              [
+                "A",
+                "Créditos declarados ampliables (art. 54)."
+              ],
+              [
+                "L",
+                "Los establecidos por la ley de presupuestos del ejercicio."
+              ],
+              [
+                "A",
+                "Arrendamientos de edificios y otras construcciones."
+              ],
+              [
+                "C",
+                "Asignaciones con perceptor o beneficiario identificado."
+              ],
+              [
+                "E",
+                "Créditos extraordinarios concedidos durante el ejercicio."
+              ]
+            ],
+            "anchos": [
+              0.12,
+              0.88
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Hotel PALACE",
+            "filas": [
+              "C: destinatario concreto, salvo transferencias corrientes o de capital al exterior."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Nivel específico",
+            "filas": [
+              "Conforme a su concreta clasificación económica. No siempre concepto ni siempre subconcepto.",
+              "202: concepto. 226.01: subconcepto."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3/04",
+      "revision": 1,
+      "title": "Temporalidad e incorporaciones",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "law": "Ley 47/2003",
+      "article": "49, 34, 50, 54 y 58",
+      "session": "S-001.3",
+      "path": "materials/visuals/S0013_04.png",
+      "sourceFilename": "S0013_04.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Temporalidad e incorporaciones",
+        "norma": "LGP · arts. 49, 34, 50, 54 y 58",
+        "sesion": "S-001.3",
+        "ficha": "04/06",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Art. 49",
+            "filas": [
+              "49.1: obligaciones derivadas de prestaciones realizadas en el ejercicio, con salvedades del art. 34.2 y 34.3.",
+              "49.2: al cierre se anulan de pleno derecho los créditos no afectados a obligaciones ya reconocidas, sin perjuicio del art. 58.",
+              "Una obligación reconocida correctamente puede pagarse en el ejercicio siguiente."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "No confundas los artículos",
+            "filas": [
+              [
+                "Art.",
+                "Materia"
+              ],
+              [
+                "49",
+                "Temporalidad"
+              ],
+              [
+                "50",
+                "Fondo de Contingencia"
+              ],
+              [
+                "54",
+                "Ampliaciones de crédito"
+              ],
+              [
+                "58",
+                "Incorporaciones de crédito"
+              ]
+            ],
+            "anchos": [
+              0.18,
+              0.82
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Asociación pendiente",
+            "filas": [
+              "49 → 58: la autorización caduca; la incorporación es excepcional.",
+              "LUCHA = 58 (L, CH): luchar por incorporar el crédito. Pendiente de validar. Sustituye LOCHA."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3/05",
+      "revision": 1,
+      "title": "Liquidez y Seguridad Social",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "law": "Ley 47/2003",
+      "article": "45 y 44.3",
+      "session": "S-001.3",
+      "path": "materials/visuals/S0013_05.png",
+      "sourceFilename": "S0013_05.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Liquidez y Seguridad Social",
+        "norma": "LGP · arts. 45 y 44.3",
+        "sesion": "S-001.3",
+        "ficha": "05/06",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Art. 45 · Ministro de Hacienda",
+            "filas": [
+              "Puede declarar no disponibles las transferencias corrientes o de capital si la liquidez de la entidad las hace innecesarias para su actividad presupuestada.",
+              "Puede requerir el ingreso en el Tesoro de toda o parte de la liquidez innecesaria."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Particularidades del ingreso",
+            "filas": [
+              "Exceptúa disponibilidades procedentes de cotizaciones sociales y conceptos de recaudación conjunta.",
+              "Si hay órganos colegiados de administración, deben acordar previamente el ingreso."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Dos facultades",
+            "filas": [
+              "No te envío más dinero / te pido que ingreses el sobrante."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Art. 44.3 · Seguridad Social",
+            "filas": [
+              [
+                "Regla",
+                "Nivel"
+              ],
+              [
+                "General",
+                "Grupo de programas"
+              ],
+              [
+                "Acción protectora no contributiva y universal",
+                "Programa"
+              ]
+            ],
+            "anchos": [
+              0.66,
+              0.34
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.3/06",
+      "revision": 1,
+      "title": "Resolver un supuesto",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "law": "Ley 47/2003",
+      "article": "42–46 · Microsupuesto adaptado",
+      "session": "S-001.3",
+      "path": "materials/visuals/S0013_06.png",
+      "sourceFilename": "S0013_06.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Resolver un supuesto",
+        "norma": "LGP · arts. 42–46 · Microsupuesto adaptado",
+        "sesion": "S-001.3",
+        "ficha": "06/06",
+        "secciones": [
+          {
+            "tipo": "pasos",
+            "titulo": "Orden de razonamiento",
+            "filas": [
+              "Identifica entidad, aplicación y finalidad.",
+              "Comprueba PALACE y demás reglas especiales.",
+              "Determina el nivel vinculante y compara ámbito orgánico, programa y económica.",
+              "Suma solo crédito disponible del mismo crédito vinculante.",
+              "Si falta crédito, obtén cobertura legal antes de comprometer el gasto."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Campaña publicitaria · Estado",
+            "filas": [
+              [
+                "Aplicación económica",
+                "Disponible / inclusión"
+              ],
+              [
+                "226.02 · destino",
+                "40.000 € · sí"
+              ],
+              [
+                "227.06 · mismo servicio y programa",
+                "350.000 € · sí"
+              ],
+              [
+                "226.01 · protocolo",
+                "60.000 € · no"
+              ]
+            ],
+            "anchos": [
+              0.62,
+              0.38
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Resultado",
+            "filas": [
+              "Gasto 560.000 €; crédito vinculante (artículo 22) 390.000 €; déficit 170.000 €."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Redacción H-N-A-C",
+            "filas": [
+              "Hecho, norma, aplicación, conclusión. No confundas artículo con capítulo.",
+              "Mismo crédito no significa transferencia de crédito."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
     }
   ],
   "mnemonics": [
@@ -4140,6 +5937,118 @@
       "block": "III",
       "unit": "Procedimiento administrativo",
       "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:IV-KEN",
+      "revision": 1,
+      "word": "KEN",
+      "description": "KEN: K4 N2; qué",
+      "law": "Ley 47/2003",
+      "article": "Art. 42 LGP",
+      "type": "phonetic-number",
+      "number": "42",
+      "status": "pending",
+      "block": "IV",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:IV-CASIO",
+      "revision": 1,
+      "word": "CASIO",
+      "description": "CASIO: K4 S6; calculadora, cuánto",
+      "law": "Ley 47/2003",
+      "article": "Art. 46",
+      "type": "phonetic-number",
+      "number": "46",
+      "status": "pending",
+      "block": "IV",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:IV-CUBA",
+      "revision": 1,
+      "word": "CUBA",
+      "description": "CUBA: K4 B9; temporal",
+      "law": "Ley 47/2003",
+      "article": "Art. 49",
+      "type": "phonetic-number",
+      "number": "49",
+      "status": "pending",
+      "block": "IV",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:IV-PALACE",
+      "revision": 1,
+      "word": "PALACE",
+      "description": "Protocolo (reservados solo Estado), Ampliables declarados, Ley anual, Arrendamientos edificios/otras construcciones, Con destinatario concreto salvo transferencias corrientes/capital al exterior, Extraordinarios concedidos durante ejercicio",
+      "law": "Ley 47/2003",
+      "article": "Arts. 43.2,44.2",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "IV",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:IV-LUCHA",
+      "revision": 1,
+      "word": "LUCHA",
+      "description": "LUCHA: L5 CH8; luchar por incorporar crédito al siguiente ejercicio",
+      "law": "Ley 47/2003",
+      "article": "Art. 58",
+      "type": "phonetic-number",
+      "number": "58",
+      "status": "pending",
+      "block": "IV",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:IV-NO-CONTRIBUYE-PROPIO",
+      "revision": 1,
+      "word": "NO-CONTRIBUYE-PROPIO",
+      "description": "El que NO CONTRIBUYE tiene programa PROPIO; excepción no contributiva y universal",
+      "law": "Ley 47/2003",
+      "article": "Art.44.3",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "IV",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "s001-ccs",
+      "revision": 1,
+      "word": "CICLISTA",
+      "description": "CIclista CON SIStema = cifrada, conjunta, sistemática; verbal sin número",
+      "law": "Ley 47/2003",
+      "article": "Art.32",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "IV",
+      "referenceStatus": "existing"
+    },
+    {
+      "id": "s001-ope",
+      "revision": 1,
+      "word": "OPE-OE",
+      "description": "Gastos OPE; ingresos OE; verbal",
+      "law": "Ley 47/2003",
+      "article": "Arts.40,41",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "IV",
+      "referenceStatus": "existing"
+    },
+    {
+      "id": "provisional:IV-CACS",
+      "revision": 1,
+      "word": "CACS",
+      "description": "CACS 1235: capítulo, artículo, concepto, subconcepto (longitud de código, no código fonético)",
+      "law": "Ley 47/2003",
+      "article": "Art.40",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "IV",
       "referenceStatus": "provisional"
     }
   ]
