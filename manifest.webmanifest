@@ -1,0 +1,17 @@
+{
+  "name": "Nimbodo",
+  "short_name": "Nimbodo",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#21483F",
+  "background_color": "#f5f5ef",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
