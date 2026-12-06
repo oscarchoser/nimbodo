@@ -4,6 +4,9 @@ on:
     paths:
       - 'mock-engine.mjs'
       - 'reinforcement.mjs'
+      - 'learning-stats.mjs'
+      - 'app-0.6.5.js'
+      - 'core-0.6.5.js'
       - 'app-0.6.3.js'
       - 'core-0.6.3.js'
       - 'tests/**'
@@ -12,6 +15,9 @@ on:
     paths:
       - 'mock-engine.mjs'
       - 'reinforcement.mjs'
+      - 'learning-stats.mjs'
+      - 'app-0.6.5.js'
+      - 'core-0.6.5.js'
       - 'app-0.6.3.js'
       - 'core-0.6.3.js'
       - 'tests/**'
