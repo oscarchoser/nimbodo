@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 8,
-  "message": "Recuperación histórica S-001.5: materiales generales de transparencia. Prioridad B de unidad, referencias provisionales.",
+  "revision": 9,
+  "message": "Cinco infografías de Transparencia incorporadas desde ZIP, incluidas las versiones revisadas.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2579,6 +2579,66 @@
       "session": "S-001.4",
       "referenceStatus": "provisional",
       "path": "materials/visuals/S-001.4_Ficha_09_Cuentas.png"
+    },
+    {
+      "id": "provisional:S-001.5/01",
+      "revision": 1,
+      "title": "Sujetos y publicidad activa",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "2–11",
+      "session": "S-001.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S0015_1_rev.png"
+    },
+    {
+      "id": "provisional:S-001.5/02",
+      "revision": 1,
+      "title": "Acceso y límites",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "12–18",
+      "session": "S-001.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S0015_2.png"
+    },
+    {
+      "id": "provisional:S-001.5/03",
+      "revision": 1,
+      "title": "Procedimiento y reclamación",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "19–24",
+      "session": "S-001.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S0015_3_rev.png"
+    },
+    {
+      "id": "provisional:S-001.5/04",
+      "revision": 1,
+      "title": "Buen gobierno y Consejo",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "25–40; RD 615/2024",
+      "session": "S-001.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S0015_4_rev.png"
+    },
+    {
+      "id": "provisional:S-001.5/05",
+      "revision": 1,
+      "title": "Publicidad activa: detalles",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "5–11",
+      "session": "S-001.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S0015_5.png"
     }
   ],
   "mnemonics": [
