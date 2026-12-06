@@ -1,8 +1,59 @@
 {
   "schema": 1,
-  "revision": 2,
-  "message": "Prueba de actualización independiente superada: catálogo 2 recibido",
-  "cards": [],
+  "revision": 3,
+  "message": "Tarjetas de demostración para validar el motor; no son materiales académicos",
+  "cards": [
+    {
+      "id": "demo-1",
+      "revision": 1,
+      "front": "Tarjeta de prueba 1: ¿cuál es el número de esta ficha?",
+      "back": "1",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "priority": "A",
+      "explanation": "Contenido ficticio para probar el guardado y descarte."
+    },
+    {
+      "id": "demo-2",
+      "revision": 1,
+      "front": "Tarjeta de prueba 2: ¿cuál es el número de esta ficha?",
+      "back": "2",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "priority": "A",
+      "explanation": "Contenido ficticio para probar el guardado y descarte."
+    },
+    {
+      "id": "demo-3",
+      "revision": 1,
+      "front": "Tarjeta de prueba 3: ¿cuál es el número de esta ficha?",
+      "back": "3",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "priority": "A",
+      "explanation": "Contenido ficticio para probar el guardado y descarte."
+    },
+    {
+      "id": "demo-4",
+      "revision": 1,
+      "front": "Tarjeta de prueba 4: ¿cuál es el número de esta ficha?",
+      "back": "4",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "priority": "A",
+      "explanation": "Contenido ficticio para probar el guardado y descarte."
+    },
+    {
+      "id": "demo-5",
+      "revision": 1,
+      "front": "Tarjeta de prueba 5: ¿cuál es el número de esta ficha?",
+      "back": "5",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "priority": "A",
+      "explanation": "Contenido ficticio para probar el guardado y descarte."
+    }
+  ],
   "questions": [],
   "visuals": [],
   "mnemonics": []
