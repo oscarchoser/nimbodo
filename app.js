@@ -1,0 +1,21 @@
+import {VERSION,openDB,read,sync} from './core.js';
+const $=id=>document.getElementById(id);let db,catalog,route='home',busy=false,lastCheck='',error='',lastChanges=null;
+const tabs=[['home','Inicio'],['study','Estudio'],['test','Test'],['resources','Recursos'],['progress','Progreso']];
+const labels={cards:'Tarjetas',questions:'Preguntas',visuals:'Infografías',mnemonics:'Mnemotecnias'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function notice(title,text){$('dialogTitle').textContent=title;$('dialogText').textContent=text;if(!$('dialog').open)$('dialog').showModal()}
+function count(k){return catalog?.[k]?.length||0}
+function tile(k,target){return '<button data-go="'+target+'"><strong>'+count(k)+'</strong>'+labels[k]+'</button>'}
+function panel(title,body){return '<section class="panel"><h2>'+title+'</h2>'+body+'</section>'}
+function status(){return error?'Error de sincronización: '+esc(error):catalog?'Catálogo '+catalog.revision+' · '+(navigator.onLine?'Con conexión':'Sin conexión'):'Sin catálogo guardado'}
+function render(){const nav=$('nav');nav.innerHTML=tabs.map(([k,t])=>'<button data-go="'+k+'" '+(route===k?'aria-current="page"':'')+'>'+t+'</button>').join('');let html='';
+if(route==='home')html='<section class="hero"><p>Tu estudio de hoy</p><div class="number">'+count('cards')+'</div><p>Tarjetas disponibles</p><button class="wide" data-go="study">Ir a estudio</button></section><div class="grid">'+tile('cards','study')+tile('questions','test')+tile('visuals','resources')+tile('mnemonics','resources')+'</div>'+panel('Materiales','<p>'+status()+'</p><button id="sync" class="wide primary">Sincronizar materiales</button>');
+else if(route==='settings')html=panel('Ajustes','<dl><dt>Versión de aplicación</dt><dd>'+VERSION+'</dd><dt>Versión de materiales</dt><dd>'+esc(catalog?.revision??'—')+'</dd></dl><p>'+status()+'</p><p class="muted">Última comprobación: '+esc(lastCheck?new Date(lastCheck).toLocaleString('es-ES'):'—')+'</p><button class="wide primary" id="sync">Sincronizar materiales</button>');
+else if(route==='study')html=panel('Estudio','<p>'+count('cards')+' tarjetas disponibles.</p><p class="muted">Motor de repaso pendiente de implementación.</p>');
+else if(route==='test')html=panel('Test','<p>'+count('questions')+' preguntas disponibles.</p><p class="muted">Entrenamiento y examen pendientes de implementación.</p>');
+else if(route==='resources')html=panel('Recursos','<p>'+count('visuals')+' infografías · '+count('mnemonics')+' mnemotecnias.</p><p class="muted">Biblioteca y conversor pendientes de implementación.</p>');
+else html=panel('Progreso','<p class="muted">Sin sesiones de estudio registradas.</p>');$('main').innerHTML=html;if($('sync'))$('sync').disabled=busy}
+async function synchronize(manual=false){if(busy){if(manual)notice('Sincronización en curso','Ya se están comprobando los materiales.');return}if(!db){if(manual)notice('Almacenamiento no disponible','No se ha podido abrir la base local.');return}busy=true;render();try{const result=await sync(db);catalog=result.catalog;lastCheck=result.checked;lastChanges=result.changes;error='';if(manual){const lines=Object.keys(labels).map(k=>{const c=lastChanges[k];return labels[k]+': '+c.added+' nuevas, '+c.updated+' actualizadas, '+c.removed+' retiradas; '+c.total+' disponibles'});const changed=Object.values(lastChanges).some(c=>c.added||c.updated||c.removed);notice(changed?'Materiales actualizados':'Todo al día',lines.join('\n')+'\n\nCatálogo '+catalog.revision)}}catch(e){error=e.message;if(manual)notice('No se pudo sincronizar',error+'\nSe conservan los materiales guardados.')}finally{busy=false;render()}}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.go||b.id==='settings'){route=b.dataset.go||'settings';render();$('main').focus()}else if(b.id==='sync')void synchronize(true)});
+window.addEventListener('online',()=>void synchronize());document.addEventListener('visibilitychange',()=>{if(!document.hidden)void synchronize()});
+try{db=await openDB();catalog=await read(db,'catalog');render();await synchronize()}catch(e){error=e.message;render()}
