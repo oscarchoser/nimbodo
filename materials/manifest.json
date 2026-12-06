@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 7,
-  "message": "Nueve PNG originales de S-001.4 incorporados desde ZIP adjunto.",
+  "revision": 8,
+  "message": "Recuperación histórica S-001.5: materiales generales de transparencia. Prioridad B de unidad, referencias provisionales.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -607,6 +607,684 @@
       "sourceSession": "S-001.4",
       "priority": null,
       "explanation": "TFUE 286.2"
+    },
+    {
+      "id": "provisional:S-001.5-T01",
+      "revision": 1,
+      "front": "¿Qué diferencia existe entre publicidad activa y derecho de acceso?",
+      "back": "La publicidad activa implica publicar sin solicitud previa; el derecho de acceso permite solicitar información pública.",
+      "law": "Ley 19/2013",
+      "article": "Ley 19/2013, arts. 5 y 12.",
+      "explanation": "Ley 19/2013, arts. 5 y 12.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T02",
+      "revision": 1,
+      "front": "¿Qué obligaciones generales tienen los sujetos del artículo 2?",
+      "back": "Publicidad activa y tramitación de solicitudes de acceso.",
+      "law": "Ley 19/2013",
+      "article": "Art. 2 y título I.",
+      "explanation": "Art. 2 y título I.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5",
+      "mnemonic": "Publicar y responder."
+    },
+    {
+      "id": "provisional:S-001.5-T03",
+      "revision": 1,
+      "front": "¿A qué obligaciones están sometidos partidos políticos, sindicatos y organizaciones empresariales por su propia condición?",
+      "back": "Publicidad activa.",
+      "law": "Ley 19/2013",
+      "article": "Art. 3.a.",
+      "explanation": "Art. 3.a.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5",
+      "mnemonic": "Publicar, no suministrar únicamente."
+    },
+    {
+      "id": "provisional:S-001.5-T04",
+      "revision": 1,
+      "front": "¿Qué obligación tienen los sujetos del artículo 4?",
+      "back": "Suministrar información necesaria a la Administración correspondiente, previo requerimiento. Los adjudicatarios quedan obligados en los términos del contrato.",
+      "law": "Ley 19/2013",
+      "article": "Art. 4.",
+      "explanation": "Art. 4.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T05",
+      "revision": 1,
+      "front": "¿Qué umbrales de ayudas públicas determinan la obligación de publicidad activa de una entidad privada?",
+      "back": "Más de 100.000 euros en un año, o al menos el 40 % de ingresos anuales y un mínimo de 5.000 euros.",
+      "law": "Ley 19/2013",
+      "article": "Art. 3.b.",
+      "explanation": "Art. 3.b.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5",
+      "mnemonic": "Dos puertas."
+    },
+    {
+      "id": "provisional:S-001.5-T06",
+      "revision": 1,
+      "front": "¿Qué porcentaje de participación pública determina la inclusión de una sociedad mercantil en el artículo 2?",
+      "back": "Superior al 50 %, directa o indirectamente.",
+      "law": "Ley 19/2013",
+      "article": "Art. 2.1.g.",
+      "explanation": "Art. 2.1.g.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T07",
+      "revision": 1,
+      "front": "¿Respecto de qué actividades quedan sometidos los órganos constitucionales enumerados en el artículo 2.1.f?",
+      "back": "Actividades sujetas a derecho administrativo.",
+      "law": "Ley 19/2013",
+      "article": "Art. 2.1.f.",
+      "explanation": "Art. 2.1.f.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T08",
+      "revision": 1,
+      "front": "¿Cuáles son las tres grandes categorías tradicionales de publicidad activa?",
+      "back": "Institucional, organizativa y de planificación; relevancia jurídica; económica, presupuestaria y estadística.",
+      "law": "Ley 19/2013",
+      "article": "Arts. 6–8, sin perjuicio del inventario del art. 6 bis.",
+      "explanation": "Arts. 6–8, sin perjuicio del inventario del art. 6 bis.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T09",
+      "revision": 1,
+      "front": "¿En qué categoría se incluyen las retribuciones e indemnizaciones de altos cargos?",
+      "back": "Información económica, presupuestaria y estadística.",
+      "law": "Ley 19/2013",
+      "article": "Art. 8.1.f.",
+      "explanation": "Art. 8.1.f.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5",
+      "mnemonic": "Quién es, institucional; cuánto cobra, económica."
+    },
+    {
+      "id": "provisional:S-001.5-T10",
+      "revision": 1,
+      "front": "¿Es obligatorio publicar toda la información activa en formatos reutilizables?",
+      "back": "No. La ley establece su utilización preferente.",
+      "law": "Ley 19/2013",
+      "article": "Art. 5.4.",
+      "explanation": "Art. 5.4.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T11",
+      "revision": 1,
+      "front": "¿Con qué periodicidad puede publicarse la información sobre contratos menores?",
+      "back": "Trimestralmente.",
+      "law": "Ley 19/2013",
+      "article": "Art. 8.1.a.",
+      "explanation": "Art. 8.1.a.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T12",
+      "revision": 1,
+      "front": "¿Qué calificación recibe el incumplimiento reiterado de las obligaciones de publicidad activa?",
+      "back": "Infracción grave a efectos del régimen disciplinario correspondiente.",
+      "law": "Ley 19/2013",
+      "article": "Art. 9.3.",
+      "explanation": "Art. 9.3.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T13",
+      "revision": 1,
+      "front": "¿Quién controla el cumplimiento de las obligaciones de publicidad activa de la AGE?",
+      "back": "Consejo de Transparencia y Buen Gobierno.",
+      "law": "Ley 19/2013",
+      "article": "Art. 9.",
+      "explanation": "Art. 9.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T14",
+      "revision": 1,
+      "front": "¿Qué información adicional incluirá el Portal de la Transparencia?",
+      "back": "Información de la AGE cuyo acceso se solicite con mayor frecuencia, en los términos reglamentariamente establecidos.",
+      "law": "Ley 19/2013",
+      "article": "Art. 10.2.",
+      "explanation": "Art. 10.2.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T15",
+      "revision": 1,
+      "front": "¿Cuáles son los principios técnicos del Portal de la Transparencia?",
+      "back": "Accesibilidad, interoperabilidad y reutilización.",
+      "law": "Ley 19/2013",
+      "article": "Art. 11.",
+      "explanation": "Art. 11.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T16",
+      "revision": 1,
+      "front": "¿Quién puede ejercer el derecho de acceso y necesita motivar la solicitud?",
+      "back": "Todas las personas; no es obligatorio motivarla.",
+      "law": "Ley 19/2013",
+      "article": "Arts. 12 y 17.3.",
+      "explanation": "Arts. 12 y 17.3.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T17",
+      "revision": 1,
+      "front": "¿Qué se considera información pública?",
+      "back": "Contenidos o documentos que obren en poder de sujetos incluidos en la ley y hayan sido elaborados o adquiridos en el ejercicio de sus funciones, cualquiera que sea su formato o soporte.",
+      "law": "Ley 19/2013",
+      "article": "Art. 13.",
+      "explanation": "Art. 13.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T18",
+      "revision": 1,
+      "front": "¿Qué normativa regula el acceso de un interesado a documentos de su procedimiento en curso?",
+      "back": "La normativa reguladora del procedimiento correspondiente.",
+      "law": "Ley 19/2013",
+      "article": "Disposición adicional primera.1.",
+      "explanation": "Disposición adicional primera.1.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T19",
+      "revision": 1,
+      "front": "¿Cómo deben aplicarse los límites al derecho de acceso?",
+      "back": "De manera justificada y proporcionada, atendiendo a las circunstancias concretas y especialmente a la concurrencia de un interés público o privado superior que justifique el acceso.",
+      "law": "Ley 19/2013",
+      "article": "Art. 14.2.",
+      "explanation": "Art. 14.2.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T20",
+      "revision": 1,
+      "front": "¿Cuándo procede conceder acceso parcial?",
+      "back": "Cuando un límite del artículo 14 solo afecta a parte de la información, salvo que el resultado quede distorsionado o carezca de sentido. Debe informarse de la omisión.",
+      "law": "Ley 19/2013",
+      "article": "Art. 16.",
+      "explanation": "Art. 16.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T21",
+      "revision": 1,
+      "front": "¿Cuál es la regla general para acceder a datos meramente identificativos relacionados con la actividad pública?",
+      "back": "Conceder el acceso salvo que prevalezcan la protección de datos personales u otros derechos constitucionalmente protegidos.",
+      "law": "Ley 19/2013",
+      "article": "Art. 15.2.",
+      "explanation": "Art. 15.2.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T22",
+      "revision": 1,
+      "front": "¿Qué exige el acceso a datos de ideología, afiliación sindical, religión y creencias?",
+      "back": "Consentimiento expreso y por escrito, salvo que el afectado los haya hecho manifiestamente públicos antes de la solicitud.",
+      "law": "Ley 19/2013",
+      "article": "Art. 15.1.",
+      "explanation": "Art. 15.1.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T23",
+      "revision": 1,
+      "front": "¿Qué exige el acceso a datos de salud no disociados?",
+      "back": "Consentimiento expreso del afectado o amparo en norma con rango de ley.",
+      "law": "Ley 19/2013",
+      "article": "Art. 15.1.",
+      "explanation": "Art. 15.1.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T24",
+      "revision": 1,
+      "front": "¿Qué efecto produce la disociación que impide identificar a los afectados?",
+      "back": "No resultan aplicables las restricciones de los apartados anteriores del artículo 15.",
+      "law": "Ley 19/2013",
+      "article": "Art. 15.4.",
+      "explanation": "Art. 15.4.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T25",
+      "revision": 1,
+      "front": "¿Cuáles son las causas de inadmisión de solicitudes?",
+      "back": "Información en elaboración o publicación general pendiente; auxiliar o de apoyo; necesidad de reelaboración; órgano sin información y competente desconocido; solicitudes manifiestamente repetitivas o abusivas no justificadas por la finalidad de transparencia.",
+      "law": "Ley 19/2013",
+      "article": "Art. 18.",
+      "explanation": "Art. 18.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T26",
+      "revision": 1,
+      "front": "¿Qué debe hacer un órgano que carece de la información solicitada, pero conoce al competente?",
+      "back": "Remitir la solicitud e informar al solicitante.",
+      "law": "Ley 19/2013",
+      "article": "Art. 19.1.",
+      "explanation": "Art. 19.1.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T27",
+      "revision": 1,
+      "front": "¿Qué plazo se concede para concretar una solicitud de información insuficientemente identificada?",
+      "back": "10 días hábiles. Si no responde, se le tendrá por desistido. Se informa de la suspensión del plazo para resolver.",
+      "law": "Ley 19/2013",
+      "article": "Art. 19.2 y art. 30 de la Ley 39/2015.",
+      "explanation": "Art. 19.2 y art. 30 de la Ley 39/2015.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T28",
+      "revision": 1,
+      "front": "¿Qué plazo tienen los terceros debidamente identificados para formular alegaciones si sus derechos o intereses pueden resultar afectados?",
+      "back": "15 días hábiles. Se informa al solicitante de la suspensión del plazo para resolver.",
+      "law": "Ley 19/2013",
+      "article": "Art. 19.3 y art. 30 de la Ley 39/2015.",
+      "explanation": "Art. 19.3 y art. 30 de la Ley 39/2015.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T29",
+      "revision": 1,
+      "front": "¿Cuál es el plazo para resolver y notificar una solicitud de acceso?",
+      "back": "Un mes desde su recepción por el órgano competente para resolver, ampliable por otro mes por volumen o complejidad, previa notificación.",
+      "law": "Ley 19/2013",
+      "article": "Art. 20.1.",
+      "explanation": "Art. 20.1.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T30",
+      "revision": 1,
+      "front": "¿Qué sentido tiene el silencio administrativo en una solicitud de acceso?",
+      "back": "Negativo. Subsiste la obligación de resolver expresamente.",
+      "law": "Ley 19/2013",
+      "article": "Art. 20.4 y Ley 39/2015.",
+      "explanation": "Art. 20.4 y Ley 39/2015.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5",
+      "mnemonic": "Administración que no responde, desestimación presunta."
+    },
+    {
+      "id": "provisional:S-001.5-T31",
+      "revision": 1,
+      "front": "¿Qué resoluciones requieren motivación conforme al artículo 20.2?",
+      "back": "Denegación, acceso parcial, modalidad distinta de la solicitada y concesión pese a oposición de terceros.",
+      "law": "Ley 19/2013",
+      "article": "Art. 20.2. Las inadmisiones se motivan conforme al art. 18.",
+      "explanation": "Art. 20.2. Las inadmisiones se motivan conforme al art. 18.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T32",
+      "revision": 1,
+      "front": "¿Cómo se califica el incumplimiento reiterado de la obligación de resolver en plazo?",
+      "back": "Infracción grave a efectos del régimen disciplinario correspondiente.",
+      "law": "Ley 19/2013",
+      "article": "Art. 20.6.",
+      "explanation": "Art. 20.6.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T33",
+      "revision": 1,
+      "front": "¿Cuál es el plazo máximo de formalización cuando no puede facilitarse la información al notificar?",
+      "back": "10 días hábiles, sin perjuicio de la excepción por oposición de terceros.",
+      "law": "Ley 19/2013",
+      "article": "Art. 22.1 y art. 30 de la Ley 39/2015.",
+      "explanation": "Art. 22.1 y art. 30 de la Ley 39/2015.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T34",
+      "revision": 1,
+      "front": "¿Cuál es la modalidad preferente de acceso?",
+      "back": "Electrónica, salvo imposibilidad o elección expresa de otro medio por el solicitante.",
+      "law": "Ley 19/2013",
+      "article": "Art. 22.1.",
+      "explanation": "Art. 22.1.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T35",
+      "revision": 1,
+      "front": "¿Es gratuito el acceso a la información pública?",
+      "back": "Sí, aunque la expedición de copias o transposición a formato diferente del original puede dar lugar a exacciones.",
+      "law": "Ley 19/2013",
+      "article": "Art. 22.4.",
+      "explanation": "Art. 22.4.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T36",
+      "revision": 1,
+      "front": "¿Cuándo se entrega la información si hubo oposición de un tercero?",
+      "back": "Cuando transcurra el plazo de recurso contencioso-administrativo sin interposición o cuando el recurso se resuelva confirmando el derecho de acceso.",
+      "law": "Ley 19/2013",
+      "article": "Art. 22.2.",
+      "explanation": "Art. 22.2.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T37",
+      "revision": 1,
+      "front": "¿Qué carácter tiene la reclamación ante el CTBG?",
+      "back": "Potestativa, previa a la impugnación judicial si se utiliza y sustitutiva de los recursos administrativos.",
+      "law": "Ley 19/2013",
+      "article": "Arts. 23 y 24.",
+      "explanation": "Arts. 23 y 24.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T38",
+      "revision": 1,
+      "front": "¿Cuál es el plazo para reclamar contra una resolución expresa de acceso?",
+      "back": "Un mes desde el día siguiente a la notificación.",
+      "law": "Ley 19/2013",
+      "article": "Art. 24.2.",
+      "explanation": "Art. 24.2.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T39",
+      "revision": 1,
+      "front": "¿Cuál es el plazo para resolver y notificar una reclamación y qué sentido tiene su silencio?",
+      "back": "Tres meses; silencio negativo.",
+      "law": "Ley 19/2013",
+      "article": "Art. 24.4.",
+      "explanation": "Art. 24.4.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T40",
+      "revision": 1,
+      "front": "¿Qué recurso cabe contra resoluciones de acceso de los órganos del artículo 2.1.f?",
+      "back": "Únicamente recurso contencioso-administrativo.",
+      "law": "Ley 19/2013",
+      "article": "Art. 23.2.",
+      "explanation": "Art. 23.2.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T41",
+      "revision": 1,
+      "front": "¿Cuál es la naturaleza jurídica del CTBG?",
+      "back": "Autoridad Administrativa Independiente.",
+      "law": "Real Decreto 615/2024",
+      "article": "Estatuto del CTBG",
+      "explanation": "Real Decreto 615/2024.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T42",
+      "revision": 1,
+      "front": "¿Qué órganos enumera la Ley 19/2013 para el CTBG?",
+      "back": "Comisión de Transparencia y Buen Gobierno y Presidencia.",
+      "law": "Ley 19/2013",
+      "article": "Art. 35.",
+      "explanation": "Art. 35.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T43",
+      "revision": 1,
+      "front": "¿Cuánto dura el mandato de la Presidencia del CTBG?",
+      "back": "Cinco años no renovables.",
+      "law": "Ley 19/2013",
+      "article": "Art. 37.1.",
+      "explanation": "Art. 37.1.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T44",
+      "revision": 1,
+      "front": "¿Qué órgano y mayoría refrendan el nombramiento de la Presidencia del CTBG?",
+      "back": "Comisión correspondiente del Congreso, por mayoría absoluta, en el plazo de un mes natural.",
+      "law": "Ley 19/2013",
+      "article": "Art. 37.1.",
+      "explanation": "Art. 37.1.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T45",
+      "revision": 1,
+      "front": "¿Se aplica el título II a cualquier funcionario por su mera condición?",
+      "back": "No. Tiene un ámbito específico referido a miembros del Gobierno, altos cargos y asimilados incluidos en el artículo 25.",
+      "law": "Ley 19/2013",
+      "article": "Art. 25.",
+      "explanation": "Art. 25.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T46",
+      "revision": 1,
+      "front": "¿Guardar la debida reserva constituye un principio general o de actuación?",
+      "back": "De actuación.",
+      "law": "Ley 19/2013",
+      "article": "Art. 26.2.b.",
+      "explanation": "Art. 26.2.b.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T47",
+      "revision": 1,
+      "front": "¿Qué calificación tienen las infracciones económico-presupuestarias enumeradas en el artículo 28 cuando sean culpables?",
+      "back": "Muy graves.",
+      "law": "Ley 19/2013",
+      "article": "Art. 28.",
+      "explanation": "Art. 28.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-T48",
+      "revision": 1,
+      "front": "¿Cuándo prescriben las infracciones y sanciones de buen gobierno?",
+      "back": "Muy graves, cinco años; graves, tres años; leves, un año. Mismo patrón para infracciones y sanciones.",
+      "law": "Ley 19/2013",
+      "article": "Art. 32.",
+      "explanation": "Art. 32.",
+      "block": "II",
+      "unit": "Transparencia",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5",
+      "mnemonic": "5–3–1."
     }
   ],
   "questions": [
@@ -865,6 +1543,833 @@
       "explanation": "TFUE 234.",
       "referenceStatus": "provisional",
       "priority": null
+    },
+    {
+      "id": "provisional:S-001.5-C5-P1",
+      "revision": 1,
+      "statement": "El incumplimiento reiterado de las obligaciones legales en materia de publicidad activa tendrá la consideración de:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infracción muy grave."
+        },
+        {
+          "id": "B",
+          "text": "Infracción leve."
+        },
+        {
+          "id": "C",
+          "text": "Infracción grave."
+        },
+        {
+          "id": "D",
+          "text": "Infracción grave únicamente si existe perjuicio económico."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 9.3, a efectos del régimen disciplinario correspondiente.",
+      "explanation": "Art. 9.3, a efectos del régimen disciplinario correspondiente.",
+      "origin": "adapted",
+      "sourceDetail": "adaptada de convocatoria OEP 2019, primer ejercicio, pregunta 35. No cambia la solución jurídica.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-C8-P3",
+      "revision": 1,
+      "statement": "Cuando un límite del artículo 14 afecta únicamente a una parte de la información solicitada:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se denegará necesariamente el acceso completo."
+        },
+        {
+          "id": "B",
+          "text": "Se inadmitirá la solicitud."
+        },
+        {
+          "id": "C",
+          "text": "Se concederá acceso parcial sin informar de las omisiones."
+        },
+        {
+          "id": "D",
+          "text": "Se concederá acceso parcial, salvo que la información resultante quede distorsionada o carezca de sentido."
+        }
+      ],
+      "correct": "D",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 16. Debe informarse de la omisión.",
+      "explanation": "Art. 16. Debe informarse de la omisión.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-C10-P1",
+      "revision": 1,
+      "statement": "Si el solicitante no concreta suficientemente la información solicitada dentro del plazo concedido:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se entenderá desestimada su solicitud por silencio administrativo."
+        },
+        {
+          "id": "B",
+          "text": "Se le tendrá por desistido de su solicitud."
+        },
+        {
+          "id": "C",
+          "text": "Se declarará la caducidad del procedimiento."
+        },
+        {
+          "id": "D",
+          "text": "Se entenderá estimada su solicitud."
+        }
+      ],
+      "correct": "B",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 19.2. Plazo de 10 días hábiles.",
+      "explanation": "Art. 19.2. Plazo de 10 días hábiles.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-C11-P7",
+      "revision": 1,
+      "statement": "¿Qué mayoría se exige en la comisión correspondiente del Congreso para refrendar el nombramiento de la Presidencia del CTBG?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mayoría simple."
+        },
+        {
+          "id": "B",
+          "text": "Tres quintos."
+        },
+        {
+          "id": "C",
+          "text": "Dos tercios."
+        },
+        {
+          "id": "D",
+          "text": "Mayoría absoluta."
+        }
+      ],
+      "correct": "D",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 37.1.",
+      "explanation": "Art. 37.1.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-C12-P2",
+      "revision": 1,
+      "statement": "¿Cuál de los siguientes constituye un principio de actuación, y no un principio general, conforme al artículo 26?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Asegurar un trato igual y no discriminatorio."
+        },
+        {
+          "id": "B",
+          "text": "Guardar la debida reserva sobre la información conocida en el ejercicio de sus competencias."
+        },
+        {
+          "id": "C",
+          "text": "Respetar el principio de imparcialidad."
+        },
+        {
+          "id": "D",
+          "text": "Actuar con la diligencia debida."
+        }
+      ],
+      "correct": "B",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 26.2.b.",
+      "explanation": "Art. 26.2.b.",
+      "origin": "adapted",
+      "sourceDetail": "adaptada de OEP 2019, primer ejercicio, pregunta 34. No cambia el fundamento jurídico.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-C12-P3",
+      "revision": 1,
+      "statement": "Las infracciones en materia de gestión económico-presupuestaria enumeradas en el artículo 28 tienen la consideración de:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Leves."
+        },
+        {
+          "id": "B",
+          "text": "Graves."
+        },
+        {
+          "id": "C",
+          "text": "Graves o muy graves, según el importe."
+        },
+        {
+          "id": "D",
+          "text": "Muy graves."
+        }
+      ],
+      "correct": "D",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 28. Conductas culpables tipificadas en dicho artículo.",
+      "explanation": "Art. 28. Conductas culpables tipificadas en dicho artículo.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-FINAL-P2",
+      "revision": 1,
+      "statement": "Una asociación privada recibe durante un año dos subvenciones públicas de 3.000 euros cada una, que conjuntamente representan el 42 % de sus ingresos anuales. ¿Qué consecuencia tiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe cumplir las obligaciones de publicidad activa aplicables."
+        },
+        {
+          "id": "B",
+          "text": "No queda obligada porque ninguna subvención alcanza individualmente los 5.000 euros."
+        },
+        {
+          "id": "C",
+          "text": "Debe atender directamente todas las solicitudes de acceso."
+        },
+        {
+          "id": "D",
+          "text": "No queda obligada porque no supera los 100.000 euros."
+        }
+      ],
+      "correct": "A",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 3.b.",
+      "explanation": "Art. 3.b.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-FINAL-P3",
+      "revision": 1,
+      "statement": "Las organizaciones sindicales están incluidas, por su propia condición, en:",
+      "options": [
+        {
+          "id": "A",
+          "text": "El régimen general del derecho de acceso y buen gobierno."
+        },
+        {
+          "id": "B",
+          "text": "Únicamente el régimen de suministro de información."
+        },
+        {
+          "id": "C",
+          "text": "El régimen general de publicidad activa y derecho de acceso."
+        },
+        {
+          "id": "D",
+          "text": "Las disposiciones sobre publicidad activa."
+        }
+      ],
+      "correct": "D",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 3.a.",
+      "explanation": "Art. 3.a.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-FINAL-P5",
+      "revision": 1,
+      "statement": "La publicación de las retribuciones percibidas anualmente por los altos cargos pertenece a la categoría de información:",
+      "options": [
+        {
+          "id": "A",
+          "text": "De relevancia jurídica."
+        },
+        {
+          "id": "B",
+          "text": "Institucional exclusivamente."
+        },
+        {
+          "id": "C",
+          "text": "Económica, presupuestaria y estadística."
+        },
+        {
+          "id": "D",
+          "text": "De suministro de información."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 8.1.f.",
+      "explanation": "Art. 8.1.f.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-FINAL-P9",
+      "revision": 1,
+      "statement": "Un organismo recibe una solicitud sobre información que no posee, pero conoce al órgano competente. Deberá:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inadmitir motivadamente la solicitud."
+        },
+        {
+          "id": "B",
+          "text": "Denegarla e indicar al solicitante dónde puede presentarla."
+        },
+        {
+          "id": "C",
+          "text": "Remitirla al órgano competente e informar al solicitante."
+        },
+        {
+          "id": "D",
+          "text": "Archivar la solicitud por falta de competencia."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 19.1.",
+      "explanation": "Art. 19.1.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-FINAL-P13",
+      "revision": 1,
+      "statement": "El trámite de alegaciones a terceros debidamente identificados cuyos derechos o intereses puedan resultar afectados:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dura diez días hábiles y no suspende el plazo para resolver."
+        },
+        {
+          "id": "B",
+          "text": "Dura quince días naturales y suspende el plazo para resolver."
+        },
+        {
+          "id": "C",
+          "text": "Dura quince días hábiles y suspende el plazo para resolver."
+        },
+        {
+          "id": "D",
+          "text": "Dura un mes y sustituye al plazo para resolver."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 19.3 y art. 30 de la Ley 39/2015.",
+      "explanation": "Art. 19.3 y art. 30 de la Ley 39/2015.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-FINAL-P14",
+      "revision": 1,
+      "statement": "El plazo máximo ordinario para resolver y notificar una solicitud de acceso es de:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tres meses, con silencio negativo."
+        },
+        {
+          "id": "B",
+          "text": "Un mes, con silencio positivo."
+        },
+        {
+          "id": "C",
+          "text": "Veinte días hábiles, con silencio negativo."
+        },
+        {
+          "id": "D",
+          "text": "Un mes, ampliable por otro en los supuestos legalmente previstos, con silencio negativo."
+        }
+      ],
+      "correct": "D",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 20.",
+      "explanation": "Art. 20.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-FINAL-P16",
+      "revision": 1,
+      "statement": "Los plazos para interponer una reclamación contra una resolución expresa de acceso y para resolver y notificar dicha reclamación son, respectivamente:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un mes y tres meses."
+        },
+        {
+          "id": "B",
+          "text": "Tres meses y un mes."
+        },
+        {
+          "id": "C",
+          "text": "Un mes y un mes."
+        },
+        {
+          "id": "D",
+          "text": "Quince días hábiles y tres meses."
+        }
+      ],
+      "correct": "A",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 24.",
+      "explanation": "Art. 24.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-FINAL-P17",
+      "revision": 1,
+      "statement": "Contra una resolución del Senado relativa al acceso a información pública sobre su actividad administrativa:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cabe recurso de alzada."
+        },
+        {
+          "id": "B",
+          "text": "Cabe obligatoriamente reclamación ante el CTBG."
+        },
+        {
+          "id": "C",
+          "text": "Solo cabe recurso contencioso-administrativo."
+        },
+        {
+          "id": "D",
+          "text": "Cabe reclamación potestativa ante el CTBG."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 23.2.",
+      "explanation": "Art. 23.2.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P1",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes entidades está sometida, por su propia naturaleza, a las disposiciones sobre publicidad activa del artículo 3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una empresa adjudicataria de un contrato público, por el mero hecho de serlo."
+        },
+        {
+          "id": "B",
+          "text": "Una organización sindical."
+        },
+        {
+          "id": "C",
+          "text": "Cualquier sociedad mercantil privada."
+        },
+        {
+          "id": "D",
+          "text": "Cualquier asociación que carezca de financiación pública."
+        }
+      ],
+      "correct": "B",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 3.a.",
+      "explanation": "Art. 3.a.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P2",
+      "revision": 1,
+      "statement": "La información relativa a las indemnizaciones percibidas por los altos cargos con ocasión del abandono de sus cargos se encuadra en:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Información institucional, organizativa y de planificación."
+        },
+        {
+          "id": "B",
+          "text": "Información de relevancia jurídica."
+        },
+        {
+          "id": "C",
+          "text": "Información económica, presupuestaria y estadística."
+        },
+        {
+          "id": "D",
+          "text": "Información de carácter exclusivamente personal, excluida de publicidad activa."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 8.1.f.",
+      "explanation": "Art. 8.1.f.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P3",
+      "revision": 1,
+      "statement": "Una entidad privada recibe 100.000 euros en subvenciones públicas durante un año, que representan exactamente el 40 % de sus ingresos anuales. ¿Queda obligada a publicidad activa por estos datos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, porque no supera los 100.000 euros."
+        },
+        {
+          "id": "B",
+          "text": "No, porque no supera el 40 % de sus ingresos."
+        },
+        {
+          "id": "C",
+          "text": "Solo si supera ambos umbrales simultáneamente."
+        },
+        {
+          "id": "D",
+          "text": "Sí, porque cumple los requisitos de una de las vías alternativas."
+        }
+      ],
+      "correct": "D",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 3.b.",
+      "explanation": "Art. 3.b.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P4",
+      "revision": 1,
+      "statement": "Una sociedad mercantil cuenta con una participación pública directa del 30 % y una participación pública indirecta adicional del 20 %. ¿Queda incluida en el artículo 2 por este motivo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, porque la participación pública total debe superar el 50 %."
+        },
+        {
+          "id": "B",
+          "text": "Sí, porque alcanza el 50 %."
+        },
+        {
+          "id": "C",
+          "text": "Sí, porque la participación indirecta determina automáticamente su inclusión."
+        },
+        {
+          "id": "D",
+          "text": "No, porque únicamente se computa la participación directa."
+        }
+      ],
+      "correct": "A",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 2.1.g.",
+      "explanation": "Art. 2.1.g.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P5",
+      "revision": 1,
+      "statement": "El acceso a información no disociada que revela las creencias religiosas de una persona exige, como regla general:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consentimiento tácito del afectado."
+        },
+        {
+          "id": "B",
+          "text": "Una ponderación ordinaria del interés público."
+        },
+        {
+          "id": "C",
+          "text": "Consentimiento expreso y por escrito, salvo que el afectado haya hecho manifiestamente públicos esos datos."
+        },
+        {
+          "id": "D",
+          "text": "Consentimiento expreso, sin necesidad de que conste por escrito."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 15.1. La publicación manifiesta debe ser anterior a la solicitud.",
+      "explanation": "Art. 15.1. La publicación manifiesta debe ser anterior a la solicitud.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P7",
+      "revision": 1,
+      "statement": "En el régimen de buen gobierno de la Ley 19/2013, los plazos de prescripción de una infracción muy grave y de una sanción impuesta por una infracción grave son, respectivamente:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tres años y dos años."
+        },
+        {
+          "id": "B",
+          "text": "Cinco años y dos años."
+        },
+        {
+          "id": "C",
+          "text": "Tres años y tres años."
+        },
+        {
+          "id": "D",
+          "text": "Cinco años y tres años."
+        }
+      ],
+      "correct": "D",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 32.",
+      "explanation": "Art. 32.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P8",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes resoluciones de acceso debe motivarse específicamente conforme al artículo 20.2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La que concede íntegramente el acceso, pero mediante una modalidad distinta de la solicitada."
+        },
+        {
+          "id": "B",
+          "text": "Únicamente las resoluciones totalmente denegatorias."
+        },
+        {
+          "id": "C",
+          "text": "Solo las resoluciones que aplican un límite de seguridad nacional."
+        },
+        {
+          "id": "D",
+          "text": "Ninguna resolución favorable al acceso."
+        }
+      ],
+      "correct": "A",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 20.2.",
+      "explanation": "Art. 20.2.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P9",
+      "revision": 1,
+      "statement": "Una fundación privada recibe durante un año 4.999 euros en ayudas públicas, que representan el 85 % de sus ingresos. ¿Queda obligada a publicidad activa por estos datos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, porque la financiación pública es mayoritaria."
+        },
+        {
+          "id": "B",
+          "text": "Sí, porque supera el 40 % de sus ingresos."
+        },
+        {
+          "id": "C",
+          "text": "No, porque no alcanza el mínimo económico exigido ni supera el umbral alternativo."
+        },
+        {
+          "id": "D",
+          "text": "Sí, porque el mínimo de 5.000 euros solo se aplica a sociedades mercantiles."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 3.b.",
+      "explanation": "Art. 3.b.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P10",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes asociaciones entre sujeto y obligación es INCORRECTA?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministerio: publicidad activa y derecho de acceso."
+        },
+        {
+          "id": "B",
+          "text": "Organización empresarial: únicamente suministro de información por su propia condición."
+        },
+        {
+          "id": "C",
+          "text": "Partido político: publicidad activa por su propia condición."
+        },
+        {
+          "id": "D",
+          "text": "Persona no incluida en los artículos 2 y 3 que ejerce potestades administrativas: suministro de información previo requerimiento."
+        }
+      ],
+      "correct": "B",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Arts. 2–4.",
+      "explanation": "Arts. 2–4.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P11",
+      "revision": 1,
+      "statement": "El acceso a información no disociada que contiene datos sobre la salud de una persona podrá autorizarse cuando:",
+      "options": [
+        {
+          "id": "A",
+          "text": "El solicitante acredite su condición de interesado, en todo caso."
+        },
+        {
+          "id": "B",
+          "text": "Exista consentimiento tácito del afectado."
+        },
+        {
+          "id": "C",
+          "text": "La información haya sido elaborada por una Administración pública."
+        },
+        {
+          "id": "D",
+          "text": "Exista consentimiento expreso del afectado o el acceso esté amparado por una norma con rango de ley."
+        }
+      ],
+      "correct": "D",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 15.1.",
+      "explanation": "Art. 15.1.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
+    },
+    {
+      "id": "provisional:S-001.5-D1-P12",
+      "revision": 1,
+      "statement": "Cuando no pueda facilitarse la información en el momento de notificar una resolución favorable y no exista oposición de terceros, el acceso deberá otorgarse en un plazo no superior a:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diez días hábiles."
+        },
+        {
+          "id": "B",
+          "text": "Diez días naturales."
+        },
+        {
+          "id": "C",
+          "text": "Quince días hábiles."
+        },
+        {
+          "id": "D",
+          "text": "Un mes."
+        }
+      ],
+      "correct": "A",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "Art. 22.1 y art. 30 de la Ley 39/2015.",
+      "explanation": "Art. 22.1 y art. 30 de la Ley 39/2015.",
+      "origin": "generated",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.5"
     }
   ],
   "visuals": [
@@ -1112,6 +2617,82 @@
       "referenceStatus": "provisional",
       "block": "I",
       "status": "pending"
+    },
+    {
+      "id": "provisional:S-001.5-M01",
+      "revision": 1,
+      "word": "Umbrales de ayudas públicas.",
+      "description": "Dos puertas. Una cerradura: más de 100.000 euros. Dos cerraduras: al menos 40 % y 5.000 euros conjuntamente.",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "II",
+      "unit": "Transparencia",
+      "referenceStatus": "provisional",
+      "law": "Ley 19/2013",
+      "article": "Art. 3.b."
+    },
+    {
+      "id": "provisional:S-001.5-M02",
+      "revision": 1,
+      "word": "Sujetos de los arts. 2–4.",
+      "description": "Publicar y responder / publicar / suministrar.",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "II",
+      "unit": "Transparencia",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.5-M03",
+      "revision": 1,
+      "word": "Categorías de publicidad activa.",
+      "description": "Quién es, institucional; cuánto cobra, económica.",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "II",
+      "unit": "Transparencia",
+      "referenceStatus": "provisional",
+      "law": "Ley 19/2013",
+      "article": "Arts. 6 y 8."
+    },
+    {
+      "id": "provisional:S-001.5-M04",
+      "revision": 1,
+      "word": "Desistimiento y desestimación.",
+      "description": "Si el solicitante no concreta, desistimiento; si la Administración no resuelve en plazo, desestimación presunta.",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "II",
+      "unit": "Transparencia",
+      "referenceStatus": "provisional",
+      "law": "Ley 19/2013",
+      "article": "Arts. 19.2 y 20.4."
+    },
+    {
+      "id": "provisional:S-001.5-M05",
+      "revision": 1,
+      "word": "Plazos principales.",
+      "description": "1–1–3 meses. Resolver solicitud: un mes, ampliable por otro; reclamar contra resolución expresa: un mes; resolver reclamación: tres meses.",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "II",
+      "unit": "Transparencia",
+      "referenceStatus": "provisional",
+      "law": "Ley 19/2013",
+      "article": "Arts. 20 y 24."
+    },
+    {
+      "id": "provisional:S-001.5-M06",
+      "revision": 1,
+      "word": "Prescripción.",
+      "description": "5–3–1 años para muy graves, graves y leves, tanto infracciones como sanciones.",
+      "type": "conceptual",
+      "status": "pending",
+      "block": "II",
+      "unit": "Transparencia",
+      "referenceStatus": "provisional",
+      "law": "Ley 19/2013",
+      "article": "Art. 32."
     }
   ]
 }
