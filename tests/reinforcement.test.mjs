@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {mergeRecommendations,validateRecommendations} from '../reinforcement.mjs';
+const card={id:'a',front:'Question',back:'Answer'};
+const catalog={cards:[card],reinforcement:[{id:'ref-a',cardId:'a'}]};
+validateRecommendations(catalog);
+const original={progress:{a:{level:2}},errors:{},history:[],session:null};
+const a=mergeRecommendations(original,catalog);
+assert.equal(a.added,1);assert.equal(a.study.errors.a.incidents,0);
+assert.deepEqual(a.study.progress,original.progress);assert.deepEqual(original.errors,{});
+a.study.errors.a.status='superado';a.study.errors.a.safeDays=['2026-12-01','2026-12-03','2026-12-05'];
+const b=mergeRecommendations(a.study,catalog);assert.equal(b.added,0);assert.equal(b.received,0);assert.deepEqual(b.study,a.study);
+const c=mergeRecommendations(a.study,{...catalog,reinforcement:[{id:'ref-a2',cardId:'a'}]});assert.equal(c.study.errors.a.status,'superado');
+assert.throws(()=>validateRecommendations({...catalog,reinforcement:[{id:'x',cardId:'missing'}]}));
+assert.throws(()=>validateRecommendations({...catalog,reinforcement:[{id:'x',cardId:'a',incidents:2}]}));
+assert.throws(()=>validateRecommendations({...catalog,reinforcement:[catalog.reinforcement[0],catalog.reinforcement[0]]}));
+assert.deepEqual(mergeRecommendations(original,{cards:[card]}).study.errors,{});
