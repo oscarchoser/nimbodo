@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "status": "provisional",
+  "method": "Clasificación por secuencia temática de los cuestionarios, excepciones identificadas y reservas activadas; pendiente revisión individual de preguntas transversales. No es distribución oficial obligatoria.",
+  "source": "10_Examenes_oficiales_Test.pdf; 11_Examenes_oficiales_Plantillas.pdf; 02_Mapa_rentabilidad_GACE_2026_v1.xlsx",
+  "blocks": [
+    "I",
+    "II",
+    "III",
+    "IV"
+  ],
+  "exams": [
+    {
+      "id": "2019-ordinario",
+      "ends": [
+        19,
+        38,
+        82
+      ],
+      "ann": [
+        19,
+        65,
+        79
+      ],
+      "reserve": [
+        "III",
+        "I",
+        "IV"
+      ],
+      "counts": [
+        19,
+        19,
+        43,
+        19
+      ]
+    },
+    {
+      "id": "2022-ordinario",
+      "ends": [
+        17,
+        36,
+        77
+      ],
+      "ann": [
+        55
+      ],
+      "reserve": [
+        "III"
+      ],
+      "counts": [
+        17,
+        19,
+        41,
+        23
+      ]
+    },
+    {
+      "id": "2022-extraordinario",
+      "ends": [
+        17,
+        36,
+        77
+      ],
+      "overrides": {
+        "8": "II",
+        "91": "III"
+      },
+      "ann": [],
+      "reserve": [],
+      "counts": [
+        16,
+        20,
+        42,
+        22
+      ]
+    },
+    {
+      "id": "2024-ordinario",
+      "ends": [
+        25,
+        49,
+        81
+      ],
+      "ann": [
+        90
+      ],
+      "reserve": [
+        "II"
+      ],
+      "counts": [
+        25,
+        25,
+        32,
+        18
+      ]
+    },
+    {
+      "id": "2025-ordinario",
+      "ends": [
+        19,
+        43,
+        82
+      ],
+      "ann": [
+        52
+      ],
+      "reserve": [
+        "I"
+      ],
+      "counts": [
+        20,
+        24,
+        38,
+        18
+      ]
+    }
+  ],
+  "totals": [
+    97,
+    107,
+    196,
+    100
+  ],
+  "means": [
+    19.4,
+    21.4,
+    39.2,
+    20
+  ]
+}
