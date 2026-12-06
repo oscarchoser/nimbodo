@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "D-002",
+      "revision": 1,
+      "origin": "generated",
+      "blocks": [
+        "III",
+        "IV"
+      ],
+      "path": "materials/cases/D-002.md",
+      "status": "legal-review-pending"
+    },
+    {
+      "id": "S-001.6-P",
+      "revision": 1,
+      "origin": "generated",
+      "blocks": [
+        "III",
+        "IV"
+      ],
+      "path": "materials/cases/S-001.6-P.md",
+      "status": "legal-review-pending"
+    }
+  ]
+}

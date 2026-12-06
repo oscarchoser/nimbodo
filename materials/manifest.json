@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 11,
-  "message": "Recuperación histórica bloque IV: 33 tarjetas, 10 preguntas, 9 asociaciones recuperadas, 12 PNG vigentes con entradas reproducibles.",
+  "revision": 12,
+  "message": "Recuperación D-002 y S-001.6-P: diez tarjetas no duplicadas, una asociación, dos PNG originales. Corpus de supuestos separado del catálogo.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2085,6 +2085,148 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:D-002/alzada",
+      "revision": 1,
+      "front": "¿Qué recurso ordinario procede contra acto no final de vía y ante quién?",
+      "back": "Alzada, ante autor o superior; resuelve superior",
+      "explanation": "LPAC 121; la reposición exige acto que agote vía",
+      "law": "Ley 39/2015",
+      "article": "LPAC 121",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "D-002"
+    },
+    {
+      "id": "provisional:D-002/plazo-alzada",
+      "revision": 1,
+      "front": "¿Plazos de alzada contra acto expreso?",
+      "back": "1 mes interposición, 3 meses resolución y notificación",
+      "explanation": "LPAC 122; silencio generalmente negativo, excepción art. 24.1",
+      "law": "Ley 39/2015",
+      "article": "LPAC 122",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "D-002"
+    },
+    {
+      "id": "provisional:D-002/notificación",
+      "revision": 1,
+      "front": "¿Cuándo se rechaza una notificación electrónica obligatoria no abierta?",
+      "back": "Tras diez días naturales desde puesta a disposición",
+      "explanation": "LPAC 43.2; no acceso equivale a rechazo, salvo imposibilidad técnica/material en régimen aplicable; no reinicio por acceso tardío",
+      "law": "Ley 39/2015",
+      "article": "LPAC 43.2",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "D-002"
+    },
+    {
+      "id": "provisional:D-002/aviso",
+      "revision": 1,
+      "front": "¿Invalida la notificación la falta de aviso electrónico?",
+      "back": "No",
+      "explanation": "LPAC 41.6; aviso distinto de notificación",
+      "law": "Ley 39/2015",
+      "article": "LPAC 41.6",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "D-002"
+    },
+    {
+      "id": "provisional:S-001.6-P/suspensión",
+      "revision": 1,
+      "front": "¿Qué intervalo suspende un requerimiento correctamente acordado?",
+      "back": "Desde notificación hasta cumplimiento o vencimiento del plazo concedido",
+      "explanation": "LPAC 22.1.a; tiempo efectivo transcurrido, no sumar automáticamente todo el plazo hábil",
+      "law": "Ley 39/2015",
+      "article": "LPAC 22.1.a",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.6-P",
+      "mnemonic": "NENE"
+    },
+    {
+      "id": "provisional:S-001.6-P/arrendamiento",
+      "revision": 1,
+      "front": "¿Se agrega crédito del 202 al resto de corrientes en OA?",
+      "back": "No, vinculación específica",
+      "explanation": "LGP 44.2.b; también Estado 43.2.b",
+      "law": "Ley 47/2003",
+      "article": "LGP 44.2.b",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.6-P",
+      "mnemonic": "PALACE"
+    },
+    {
+      "id": "provisional:D-002/transferencias",
+      "revision": 1,
+      "front": "¿Cabe transferir capital a corriente ordinariamente?",
+      "back": "No",
+      "explanation": "LGP 52.1.a, excepciones 52.2",
+      "law": "Ley 47/2003",
+      "article": "LGP 52.1.a, excepciones 52.2",
+      "block": "IV",
+      "unit": "Modificaciones presupuestarias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "D-002"
+    },
+    {
+      "id": "provisional:D-002/competencias",
+      "revision": 1,
+      "front": "¿Quién autoriza transferencia intraprograma que afecta personal?",
+      "back": "Hacienda, en régimen general si no reservada al Consejo de Ministros",
+      "explanation": "LGP 62–63; distinguir ordinaria autorizable por titular del ministerio",
+      "law": "Ley 47/2003",
+      "article": "LGP 62–63",
+      "block": "IV",
+      "unit": "Modificaciones presupuestarias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "D-002"
+    },
+    {
+      "id": "provisional:D-002/RC-A-D-OK",
+      "revision": 1,
+      "front": "¿Secuencia documental ordinaria de contrato estatal?",
+      "back": "RC, A, D, OK",
+      "explanation": "LGP 73, reglas 77–78: reserva, aprobación, compromiso, obligación/propuesta de pago",
+      "law": "Ley 47/2003",
+      "article": "LGP 73, reglas 77–78: reserva, aprobación, compromiso, obligación/propuesta de pago",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "D-002"
+    },
+    {
+      "id": "provisional:D-002/pago",
+      "revision": 1,
+      "front": "¿Cabe pago íntegro antes de prestar servicio sin derecho anticipado?",
+      "back": "No",
+      "explanation": "LGP 73.4; LCSP 198, acreditar prestación o derecho al cobro",
+      "law": "Ley 47/2003",
+      "article": "LGP 73.4",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "D-002"
     }
   ],
   "questions": [
@@ -5661,6 +5803,119 @@
         ]
       },
       "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.6-P/01",
+      "revision": 1,
+      "title": "Plazos y efectos del vencimiento",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "21–25 y 30",
+      "session": "S-001.6-P",
+      "path": "materials/visuals/S-001.6_01.png",
+      "sourceFilename": "S-001.6_01.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Plazos y efectos del vencimiento",
+        "norma": "Ley 39/2015 · arts. 21–25 y 30",
+        "sesion": "S-001.6",
+        "ficha": "01",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Plazo máximo",
+            "filas": [
+              "Sin plazo específico: 3 meses (art. 21.3). De oficio: acuerdo de inicio. A solicitud: entrada en registro electrónico competente.",
+              "Días: hábiles por defecto; desde el día siguiente. Meses: de fecha a fecha; si vence en inhábil, siguiente hábil."
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Caso de la suspensión",
+            "filas": [
+              "2 marzo → vencimiento inicial: 2 junio.",
+              "Requerimiento 16 marzo: 10 días hábiles hasta 31 marzo (19 festivo).",
+              "Cumplimiento 26 marzo: suspensión efectiva de 10 días naturales. Vencimiento: 12 junio."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Efectos y ampliación",
+            "filas": [
+              "Silencio positivo: resolución posterior solo confirmatoria.",
+              "Sancionador vencido: declarar caducidad y archivar, no sancionar.",
+              "Ampliación excepcional, motivada, medios agotados; máximo otro plazo igual al inicial."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-001.6-P/02",
+      "revision": 1,
+      "title": "Créditos: vinculación y límites",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "law": "Ley 47/2003",
+      "article": "40, 42–44, 46 y 49",
+      "session": "S-001.6-P",
+      "path": "materials/visuals/S-001.6_02.png",
+      "sourceFilename": "S-001.6_02.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Créditos: vinculación y límites",
+        "norma": "Ley 47/2003 · arts. 40, 42–44, 46 y 49",
+        "sesion": "S-001.6",
+        "ficha": "02",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Vinculación general",
+            "filas": [
+              [
+                "Créditos",
+                "Estado",
+                "OO. AA."
+              ],
+              [
+                "Personal y corrientes",
+                "Artículo",
+                "Capítulo"
+              ],
+              [
+                "Inversiones reales",
+                "Capítulo",
+                "Capítulo"
+              ],
+              [
+                "Restantes",
+                "Concepto",
+                "Concepto"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Aplicación",
+            "filas": [
+              "Antes de sumar, comprobar excepciones: arrendamientos de edificios, entre otras.",
+              "Clasificación orgánica: quién; programas: finalidad; económica: naturaleza del gasto."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Tres límites",
+            "filas": [
+              "42: finalidad autorizada, incluida la que resulte de modificaciones válidas.",
+              "46: compromisos y obligaciones no superiores al crédito autorizado; nulidad y posibles responsabilidades.",
+              "49: remanente no afectado a obligaciones reconocidas se anula al cierre, salvo incorporación legal."
+            ]
+          }
+        ]
+      },
+      "referenceStatus": "provisional"
     }
   ],
   "mnemonics": [
@@ -6049,6 +6304,19 @@
       "type": "conceptual",
       "status": "pending",
       "block": "IV",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:D-002-M-002",
+      "revision": 1,
+      "word": "Alzada arriba / reposición repite",
+      "description": "Alzada: al superior. Reposición: mismo órgano. Actos expresos: 1–3 / 1–1 meses (interposición / resolución).",
+      "law": "Ley 39/2015",
+      "article": "121–124",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "type": "conceptual",
+      "status": "pending",
       "referenceStatus": "provisional"
     }
   ]
