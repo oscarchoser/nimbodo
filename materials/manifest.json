@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 4,
-  "message": "Tarjetas de demostración para validar el motor; no son materiales académicos",
+  "revision": 5,
+  "message": "Nueve infografías de S-001.2",
   "cards": [
     {
       "id": "demo-1",
@@ -201,6 +201,106 @@
       "explanation": "Pregunta ficticia para validar el motor de test."
     }
   ],
-  "visuals": [],
+  "visuals": [
+    {
+      "id": "s0012-v01",
+      "revision": 1,
+      "title": "Obligación de resolver",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "21.1 y 21.6",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_1.png"
+    },
+    {
+      "id": "s0012-v02",
+      "revision": 1,
+      "title": "Plazo máximo para resolver y notificar",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "21.2–3",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_2.png"
+    },
+    {
+      "id": "s0012-v03",
+      "revision": 2,
+      "title": "Inicio del cómputo y comunicación al interesado",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "21.3–4",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_3.png"
+    },
+    {
+      "id": "s0012-v04",
+      "revision": 1,
+      "title": "Cómputo general de plazos",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "29–30",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_4.png"
+    },
+    {
+      "id": "s0012-v05",
+      "revision": 1,
+      "title": "Registros electrónicos y cómputo",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "31",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_5.png"
+    },
+    {
+      "id": "s0012-v06",
+      "revision": 1,
+      "title": "Suspensión del plazo máximo",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "22",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_6.png"
+    },
+    {
+      "id": "s0012-v07",
+      "revision": 1,
+      "title": "Ampliación y urgencia",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "23, 32, 33",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_7.png"
+    },
+    {
+      "id": "s0012-v08",
+      "revision": 1,
+      "title": "Silencio administrativo (I)",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "24.1",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_8.png"
+    },
+    {
+      "id": "s0012-v09",
+      "revision": 2,
+      "title": "Silencio administrativo (II)",
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "article": "24.3–4, 25",
+      "session": "S-001.2",
+      "path": "materials/visuals/S-001.2_ficha_9.png"
+    }
+  ],
   "mnemonics": []
 }
