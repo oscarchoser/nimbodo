@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 6,
-  "message": "Material general S-001.4: instituciones UE. Se retiran demostraciones. Referencias provisionales pendientes de conciliación.",
+  "revision": 7,
+  "message": "Nueve PNG originales de S-001.4 incorporados desde ZIP adjunto.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -966,6 +966,114 @@
       "article": "24.3–4, 25",
       "session": "S-001.2",
       "path": "materials/visuals/S-001.2_ficha_9.png"
+    },
+    {
+      "id": "provisional:S-001.4/01",
+      "revision": 1,
+      "title": "Consejo Europeo y Consejo",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 15–16, 18; TFUE 235, 240",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_01.png"
+    },
+    {
+      "id": "provisional:S-001.4/02",
+      "revision": 1,
+      "title": "Mayorías del Consejo",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 16; TFUE 238",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_02.png"
+    },
+    {
+      "id": "provisional:S-001.4/03",
+      "revision": 1,
+      "title": "Comisión Europea",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 17–18; TFUE 247, 250",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_03.png"
+    },
+    {
+      "id": "provisional:S-001.4/04",
+      "revision": 1,
+      "title": "Parlamento y legislación",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 14; TFUE 231, 234, 294, 297",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_04.png"
+    },
+    {
+      "id": "provisional:S-001.4/05",
+      "revision": 1,
+      "title": "TJUE, BCE y Tribunal de Cuentas",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 19; TFUE 253–255, 282–287",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_05.png"
+    },
+    {
+      "id": "provisional:S-001.4/06",
+      "revision": 1,
+      "title": "Trampas personales y repaso",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 15–18; TFUE 231, 234, 238, 247, 283",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_06.png"
+    },
+    {
+      "id": "provisional:S-001.4/07",
+      "revision": 1,
+      "title": "Banco Central Europeo",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TFUE 127, 282–283; Protocolo 4",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_07_BCE.png"
+    },
+    {
+      "id": "provisional:S-001.4/08",
+      "revision": 1,
+      "title": "Tribunal de Justicia de la UE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 19; TFUE 252–255; Protocolo 3",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_08_TJUE.png"
+    },
+    {
+      "id": "provisional:S-001.4/09",
+      "revision": 1,
+      "title": "Tribunal de Cuentas Europeo",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TFUE 285–287",
+      "session": "S-001.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-001.4_Ficha_09_Cuentas.png"
     }
   ],
   "mnemonics": [
