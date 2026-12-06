@@ -15,3 +15,7 @@ Aplicación de estudio PWA gratuita, reconstrucción independiente.
 4. Test, exámenes y biblioteca.
 5. Progreso, conversor y validación integral.
 Cada fase exige código, pruebas, despliegue público y funcionamiento verificados. No confundir commit con entrega.
+
+
+## Refuerzos desde las sesiones (0.6.3)
+El catálogo admite una lista opcional `reinforcement` con registros `{id, cardId}`. IDs estables, referencias a tarjetas existentes y revisión global incrementada cuando cambia el catálogo. Las recomendaciones se incorporan a Mis errores mediante la sincronización normal, sin duplicar registros ni reactivar errores superados por una recomendación repetida. Las incidencias, recuperaciones, fechas y estado individual permanecen en IndexedDB. No publicar estos campos en el catálogo. Una recomendación nueva no acredita un fallo. El protocolo A–G y la conciliación en 08 siguen vigentes. No se requiere importación manual. Se mantiene la funcionalidad de simulacros y quedan fuera de alcance los microsupuestos e históricos.
