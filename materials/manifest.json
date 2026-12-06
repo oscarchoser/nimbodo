@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "message": "Tarjetas de demostración para validar el motor; no son materiales académicos",
   "cards": [
     {
@@ -54,7 +54,153 @@
       "explanation": "Contenido ficticio para probar el guardado y descarte."
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "id": "demo-q-1",
+      "revision": 1,
+      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 1?",
+      "options": [
+        {
+          "id": "1",
+          "text": "1"
+        },
+        {
+          "id": "3",
+          "text": "3"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        },
+        {
+          "id": "5",
+          "text": "5"
+        }
+      ],
+      "correct": "1",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "origin": "generated",
+      "cardId": "demo-1",
+      "explanation": "Pregunta ficticia para validar el motor de test."
+    },
+    {
+      "id": "demo-q-2",
+      "revision": 1,
+      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 2?",
+      "options": [
+        {
+          "id": "1",
+          "text": "1"
+        },
+        {
+          "id": "2",
+          "text": "2"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        },
+        {
+          "id": "5",
+          "text": "5"
+        }
+      ],
+      "correct": "2",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "origin": "generated",
+      "cardId": "demo-2",
+      "explanation": "Pregunta ficticia para validar el motor de test."
+    },
+    {
+      "id": "demo-q-3",
+      "revision": 1,
+      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 3?",
+      "options": [
+        {
+          "id": "1",
+          "text": "1"
+        },
+        {
+          "id": "2",
+          "text": "2"
+        },
+        {
+          "id": "3",
+          "text": "3"
+        },
+        {
+          "id": "5",
+          "text": "5"
+        }
+      ],
+      "correct": "3",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "origin": "generated",
+      "cardId": "demo-3",
+      "explanation": "Pregunta ficticia para validar el motor de test."
+    },
+    {
+      "id": "demo-q-4",
+      "revision": 1,
+      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 4?",
+      "options": [
+        {
+          "id": "1",
+          "text": "1"
+        },
+        {
+          "id": "2",
+          "text": "2"
+        },
+        {
+          "id": "3",
+          "text": "3"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        }
+      ],
+      "correct": "4",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "origin": "generated",
+      "cardId": "demo-4",
+      "explanation": "Pregunta ficticia para validar el motor de test."
+    },
+    {
+      "id": "demo-q-5",
+      "revision": 1,
+      "statement": "Demostración técnica: ¿qué número corresponde a la ficha 5?",
+      "options": [
+        {
+          "id": "2",
+          "text": "2"
+        },
+        {
+          "id": "3",
+          "text": "3"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        },
+        {
+          "id": "5",
+          "text": "5"
+        }
+      ],
+      "correct": "5",
+      "block": "III",
+      "unit": "Demostración técnica",
+      "origin": "generated",
+      "cardId": "demo-5",
+      "explanation": "Pregunta ficticia para validar el motor de test."
+    }
+  ],
   "visuals": [],
   "mnemonics": []
 }
