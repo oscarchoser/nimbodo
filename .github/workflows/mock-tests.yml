@@ -3,6 +3,9 @@ on:
   push:
     paths:
       - 'mock-engine.mjs'
+      - 'card-archive.mjs'
+      - 'app-0.6.7.js'
+      - 'core-0.6.7.js'
       - 'reinforcement.mjs'
       - 'learning-stats.mjs'
       - 'app-0.6.5.js'
@@ -14,6 +17,9 @@ on:
   pull_request:
     paths:
       - 'mock-engine.mjs'
+      - 'card-archive.mjs'
+      - 'app-0.6.7.js'
+      - 'core-0.6.7.js'
       - 'reinforcement.mjs'
       - 'learning-stats.mjs'
       - 'app-0.6.5.js'
@@ -33,4 +39,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node --experimental-default-type=module --check app-0.6.7.js && node --experimental-default-type=module --check core-0.6.7.js && node --check sw.js
       - run: node --test tests/*.test.mjs
