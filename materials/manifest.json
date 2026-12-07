@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 17,
+  "revision": 18,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -10415,6 +10415,50 @@
     {
       "id": "refuerzo:ingresos-patrimoniales",
       "cardId": "provisional:S-001.1-B08"
+    },
+    {
+      "id": "refuerzo:transferencias:vinculacion",
+      "cardId": "provisional:S-002.1/vinculacion"
+    },
+    {
+      "id": "refuerzo:transferencias:ESA",
+      "cardId": "provisional:S-002.1/ESA"
+    },
+    {
+      "id": "refuerzo:transferencias:Hacienda",
+      "cardId": "provisional:S-002.1/Hacienda"
+    },
+    {
+      "id": "refuerzo:transferencias:SS-competencia",
+      "cardId": "provisional:S-002.1/SS-competencia"
+    },
+    {
+      "id": "refuerzo:transferencias:SS-contributiva",
+      "cardId": "provisional:S-002.1/SS-contributiva"
+    },
+    {
+      "id": "refuerzo:transferencias:avocacion",
+      "cardId": "provisional:S-002.1/avocacion"
+    },
+    {
+      "id": "refuerzo:transferencias:Gobierno",
+      "cardId": "provisional:S-002.1/Gobierno"
+    },
+    {
+      "id": "refuerzo:transferencias:REPITE",
+      "cardId": "provisional:S-002.1/REPITE"
+    },
+    {
+      "id": "refuerzo:transferencias:ESA-excepciones",
+      "cardId": "provisional:S-002.1/ESA-excepciones"
+    },
+    {
+      "id": "refuerzo:transferencias:nominativas",
+      "cardId": "provisional:S-002.1/nominativas"
+    },
+    {
+      "id": "refuerzo:transferencias:contratacion-centralizada",
+      "cardId": "provisional:S-002.1/contratacion-centralizada"
     }
   ]
 }
