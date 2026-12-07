@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 16,
+  "revision": 17,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -2595,6 +2595,317 @@
       "priority": null,
       "referenceStatus": "provisional",
       "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:S-002.1/concepto",
+      "revision": 1,
+      "front": "¿En qué consiste una transferencia de crédito?",
+      "back": "Traspasar dotaciones entre créditos, incluso creando nuevos créditos.",
+      "law": "Ley 47/2003",
+      "article": "52.1",
+      "explanation": "No aumenta por sí misma la dotación global.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "mnemonic": "TALÓN"
+    },
+    {
+      "id": "provisional:S-002.1/vinculacion",
+      "revision": 1,
+      "front": "¿Es necesaria una transferencia entre aplicaciones pertenecientes al mismo crédito jurídicamente vinculante?",
+      "back": "No, si existe crédito disponible suficiente al nivel de vinculación.",
+      "law": "Ley 47/2003",
+      "article": "43, 44 y 52",
+      "explanation": "Diferenciar aplicación contable y crédito jurídico.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/cascada",
+      "revision": 1,
+      "front": "¿Qué transferencias están restringidas por su naturaleza económica?",
+      "back": "Desde operaciones financieras al resto y desde capital a corrientes.",
+      "law": "Ley 47/2003",
+      "article": "52.1.a",
+      "explanation": "Restricciones económicas, sin perjuicio de excepciones.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "mnemonic": "Cascada económica",
+      "answerList": [
+        "Desde operaciones financieras al resto.",
+        "Desde capital a corrientes."
+      ]
+    },
+    {
+      "id": "provisional:S-002.1/ESA",
+      "revision": 1,
+      "front": "¿Qué créditos no pueden minorarse ordinariamente mediante transferencias?",
+      "back": "Extraordinarios, suplementados o ampliados durante el ejercicio.",
+      "law": "Ley 47/2003",
+      "article": "52.1.c",
+      "explanation": "Protección frente a minoración, no incremento.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "mnemonic": "De ESA no se saca",
+      "answerList": [
+        "Extraordinarios.",
+        "Suplementados durante el ejercicio.",
+        "Ampliados durante el ejercicio."
+      ]
+    },
+    {
+      "id": "provisional:S-002.1/ESA-excepciones",
+      "revision": 1,
+      "front": "¿Qué créditos están exceptuados de la protección frente a la minoración de ESA?",
+      "back": "Créditos ampliables de la Seguridad Social y créditos de la sección 06, Deuda Pública.",
+      "law": "Ley 47/2003",
+      "article": "52.1.c",
+      "explanation": "Subsisten las restantes restricciones salvo excepción aplicable.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "answerList": [
+        "Créditos ampliables de la Seguridad Social.",
+        "Créditos de la sección 06, Deuda Pública."
+      ]
+    },
+    {
+      "id": "provisional:S-002.1/contratacion-centralizada",
+      "revision": 1,
+      "front": "¿Qué excepción particular permite transferir entre distintas secciones?",
+      "back": "Créditos del programa de contratación centralizada.",
+      "law": "Ley 47/2003",
+      "article": "52.1.b",
+      "explanation": "Excepción a la restricción entre secciones.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/SS-ampliables",
+      "revision": 1,
+      "front": "¿Para qué pueden minorarse ordinariamente los créditos ampliables de Seguridad Social?",
+      "back": "Para financiar otros créditos ampliables.",
+      "law": "Ley 47/2003",
+      "article": "52.1.d",
+      "explanation": "Sin perjuicio de las excepciones generales.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/REPITE",
+      "revision": 1,
+      "front": "¿Qué circunstancias exceptúan las restricciones del art. 52.1?",
+      "back": "Reorganizaciones administrativas; traspaso de competencias a CCAA; convenios y acuerdos de colaboración entre los sujetos previstos; Patrimonio Histórico Español; transferencias desde el programa de imprevistos.",
+      "law": "Ley 47/2003",
+      "article": "52.2",
+      "explanation": "Convenios o acuerdos entre departamentos ministeriales, órganos del Estado con secciones diferenciadas y organismos autónomos.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "mnemonic": "REPITE el CONVENIO",
+      "answerList": [
+        "Reorganizaciones administrativas.",
+        "Traspaso de competencias a CCAA.",
+        "Convenios y acuerdos de colaboración entre los sujetos previstos.",
+        "Cumplimiento de la Ley del Patrimonio Histórico Español.",
+        "Transferencias desde el programa de imprevistos."
+      ]
+    },
+    {
+      "id": "provisional:S-002.1/nominativas",
+      "revision": 1,
+      "front": "¿Cuándo pueden crearse o incrementarse subvenciones nominativas mediante transferencia?",
+      "back": "Cuando sean conformes con la LGS o sean subvenciones o aportaciones a otros entes del sector público.",
+      "law": "Ley 47/2003",
+      "article": "52.3",
+      "explanation": "Excepciones alternativas.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "answerList": [
+        "Conformidad con la LGS.",
+        "Subvenciones o aportaciones a otros entes del sector público."
+      ]
+    },
+    {
+      "id": "provisional:S-002.1/Gobierno",
+      "revision": 1,
+      "front": "¿Quién interviene en las transferencias entre secciones por reorganización?",
+      "back": "Iniciativa de ministros afectados, propuesta de Hacienda y autorización del Gobierno.",
+      "law": "Ley 47/2003",
+      "article": "61.a",
+      "explanation": "Distinguir iniciativa, propuesta y autorización.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "mnemonic": "GESTO",
+      "answerList": [
+        "Iniciativa: ministros afectados.",
+        "Propuesta: Hacienda.",
+        "Autorización: Gobierno."
+      ]
+    },
+    {
+      "id": "provisional:S-002.1/Hacienda",
+      "revision": 1,
+      "front": "¿Quién autoriza las transferencias permitidas no reservadas al Gobierno ni atribuibles al ministro afectado?",
+      "back": "Ministro de Hacienda.",
+      "law": "Ley 47/2003",
+      "article": "62.1.a",
+      "explanation": "Competencia residual.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/ministros",
+      "revision": 1,
+      "front": "¿Qué ámbito ordinario tienen las competencias ministeriales en transferencias?",
+      "back": "Mismo programa o programas del mismo servicio.",
+      "law": "Ley 47/2003",
+      "article": "63.1.a",
+      "explanation": "Informe previo favorable de Intervención Delegada y restantes límites legales.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "mnemonic": "MISMO",
+      "answerList": [
+        "Mismo programa.",
+        "Programas del mismo servicio."
+      ]
+    },
+    {
+      "id": "provisional:S-002.1/creditos-nuevos",
+      "revision": 1,
+      "front": "¿Qué créditos nuevos pueden crear ordinariamente los ministros mediante transferencias?",
+      "back": "Bienes corrientes y servicios e inversiones reales, con códigos económicos previamente contemplados.",
+      "law": "Ley 47/2003",
+      "article": "63.1.a",
+      "explanation": "Respetar restantes límites competenciales.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "answerList": [
+        "Bienes corrientes y servicios.",
+        "Inversiones reales."
+      ],
+      "answerNote": "Con códigos económicos previamente contemplados."
+    },
+    {
+      "id": "provisional:S-002.1/discrepancia",
+      "revision": 1,
+      "front": "¿Quién resuelve una modificación remitida en discrepancia por informe negativo de Intervención Delegada?",
+      "back": "Ministro de Hacienda, que puede acordarla o denegarla.",
+      "law": "Ley 47/2003",
+      "article": "62.2",
+      "explanation": "En supuestos de competencia de titulares de ministerios y organismos autónomos.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/OA",
+      "revision": 1,
+      "front": "¿Qué competencias tienen los directores de organismos autónomos respecto de las transferencias de su presupuesto?",
+      "back": "Las atribuidas a los ministros por el art. 63, referidas a su presupuesto.",
+      "law": "Ley 47/2003",
+      "article": "63.2",
+      "explanation": "En su propio presupuesto.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/avocacion",
+      "revision": 1,
+      "front": "¿Qué trámite exige la avocación ministerial de competencias presupuestarias de directores de organismos autónomos?",
+      "back": "Comunicar el acuerdo a la Dirección General de Presupuestos.",
+      "law": "Ley 47/2003",
+      "article": "63.2",
+      "explanation": "La avocación puede ser total o parcial.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/SS-competencia",
+      "revision": 1,
+      "front": "¿Qué ámbito ordinario tienen los directores de entidades de Seguridad Social para autorizar transferencias?",
+      "back": "Mismo capítulo y entidad.",
+      "law": "Ley 47/2003",
+      "article": "63.3.c",
+      "explanation": "Respetar límites de personal, actuaciones protocolarias y representativas y objetivos de programas.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1",
+      "mnemonic": "MISMO capítulo"
+    },
+    {
+      "id": "provisional:S-002.1/SS-residual",
+      "revision": 1,
+      "front": "¿Quién ejerce generalmente en Seguridad Social las competencias residuales atribuidas a Hacienda en el presupuesto estatal?",
+      "back": "Ministro competente en Seguridad Social.",
+      "law": "Ley 47/2003",
+      "article": "63.1",
+      "explanation": "Tener presente la especialidad del INGESA y de las ampliaciones.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/SS-contributiva",
+      "revision": 1,
+      "front": "¿Qué requisito específico exige incrementar créditos de acción protectora no contributiva y universal con baja en contributiva?",
+      "back": "Informe favorable del Ministerio de Hacienda.",
+      "law": "Ley 47/2003",
+      "article": "63.1",
+      "explanation": "No confundir informe con autorización.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.1"
     }
   ],
   "questions": [
@@ -7282,6 +7593,270 @@
       "referenceStatus": "provisional",
       "priority": null,
       "sourceSession": "S-001.5 D+3"
+    },
+    {
+      "id": "provisional:S-002.1-final-P3",
+      "revision": 1,
+      "statement": "Un crédito destinado al mantenimiento de edificios recibió un suplemento durante el ejercicio. Posteriormente se necesita incrementar nuevamente su dotación utilizando crédito sobrante de otro programa. ¿Qué efecto tiene el suplemento anterior?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No impide por sí mismo incrementar el crédito mediante una transferencia."
+        },
+        {
+          "id": "B",
+          "text": "Impide cualquier transferencia que afecte al crédito suplementado."
+        },
+        {
+          "id": "C",
+          "text": "Obliga a tramitar un nuevo suplemento."
+        },
+        {
+          "id": "D",
+          "text": "Impide la transferencia salvo que la autorice el Gobierno."
+        }
+      ],
+      "correct": "A",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "52.1.c",
+      "explanation": "Se prohíbe minorar, no incrementar.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1-final-P5",
+      "revision": 1,
+      "statement": "Una entidad de la Seguridad Social dispone de crédito ampliable sobrante que no ha sido ampliado durante el ejercicio. Pretende utilizarlo para financiar un crédito ordinario no ampliable. No concurre ninguna excepción general. ¿Es posible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, porque el crédito de origen no ha sido ampliado."
+        },
+        {
+          "id": "B",
+          "text": "No, porque el crédito de destino no es ampliable."
+        },
+        {
+          "id": "C",
+          "text": "Sí, siempre que ambos créditos pertenezcan al mismo capítulo."
+        },
+        {
+          "id": "D",
+          "text": "Sí, mediante autorización del ministro competente en Seguridad Social."
+        }
+      ],
+      "correct": "B",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "52.1.d",
+      "explanation": "Solo puede minorarse para financiar otro ampliable, salvo excepción.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1-final-P6",
+      "revision": 1,
+      "statement": "Un crédito del capítulo 9 de la sección 06, ampliado durante el ejercicio, presenta un excedente que se pretende destinar al pago de intereses del capítulo 3 de la misma sección. No concurre ninguna excepción adicional. ¿Puede realizarse la transferencia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, porque la sección 06 está exenta de todas las restricciones."
+        },
+        {
+          "id": "B",
+          "text": "Sí, porque ambos créditos se destinan al servicio de la deuda pública."
+        },
+        {
+          "id": "C",
+          "text": "Sí, previa autorización del ministro de Hacienda."
+        },
+        {
+          "id": "D",
+          "text": "No, porque subsiste la restricción relativa a las operaciones financieras."
+        }
+      ],
+      "correct": "D",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "52.1.a y c",
+      "explanation": "La excepción de la sección 06 no elimina la restricción económica.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1-final-P9",
+      "revision": 1,
+      "statement": "Una reorganización administrativa obliga a trasladar recursos entre dos secciones ministeriales. ¿Qué distribución de responsabilidades es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iniciativa de Hacienda, propuesta de los ministros afectados y autorización del Gobierno."
+        },
+        {
+          "id": "B",
+          "text": "Iniciativa de los ministros afectados, propuesta de Hacienda y autorización del Gobierno."
+        },
+        {
+          "id": "C",
+          "text": "Iniciativa del Gobierno, propuesta de Hacienda y autorización de los ministros afectados."
+        },
+        {
+          "id": "D",
+          "text": "Iniciativa y propuesta de los ministros afectados y autorización de Hacienda."
+        }
+      ],
+      "correct": "B",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "61.a",
+      "explanation": "Distinguir las tres funciones.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1-final-P11",
+      "revision": 1,
+      "statement": "Se pretende realizar una transferencia permitida entre programas de distintos servicios de una misma sección ministerial. ¿A quién corresponde ordinariamente autorizarla?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al titular del servicio de origen."
+        },
+        {
+          "id": "B",
+          "text": "Al ministro del departamento."
+        },
+        {
+          "id": "C",
+          "text": "Al Gobierno."
+        },
+        {
+          "id": "D",
+          "text": "Al ministro de Hacienda."
+        }
+      ],
+      "correct": "D",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "62.1.a y 63.1.a",
+      "explanation": "Competencia residual de Hacienda.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1-final-P13",
+      "revision": 1,
+      "statement": "El ministro del que depende un organismo autónomo decide asumir determinadas competencias presupuestarias atribuidas a su director. ¿Qué actuación adicional exige la LGP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtener autorización del Gobierno."
+        },
+        {
+          "id": "B",
+          "text": "Comunicar el acuerdo de avocación a la Dirección General de Presupuestos."
+        },
+        {
+          "id": "C",
+          "text": "Modificar necesariamente los estatutos del organismo."
+        },
+        {
+          "id": "D",
+          "text": "Obtener autorización del Tribunal de Cuentas."
+        }
+      ],
+      "correct": "B",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "63.2",
+      "explanation": "Comunicación del acuerdo de avocación a la DGP.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1-final-P14",
+      "revision": 1,
+      "statement": "El director de una entidad de la Seguridad Social pretende transferir crédito del capítulo 2 al capítulo 6 dentro de un mismo programa. La operación respeta las restricciones generales. ¿Cuál es la respuesta correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La transferencia está prohibida porque afecta a distintos capítulos."
+        },
+        {
+          "id": "B",
+          "text": "El director puede autorizarla porque se realiza dentro del mismo programa."
+        },
+        {
+          "id": "C",
+          "text": "El director puede autorizarla si existe informe favorable de Hacienda."
+        },
+        {
+          "id": "D",
+          "text": "La transferencia puede ser legalmente posible, pero excede la competencia ordinaria del director."
+        }
+      ],
+      "correct": "D",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "52 y 63.3.c",
+      "explanation": "Distinguir legalidad y competencia.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1-final-P15",
+      "revision": 1,
+      "statement": "Se pretende incrementar los créditos destinados a la acción protectora no contributiva y universal de la Seguridad Social con cargo a créditos de su modalidad contributiva. ¿Qué requisito específico establece la LGP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Informe favorable del Ministerio de Hacienda."
+        },
+        {
+          "id": "B",
+          "text": "Autorización del Gobierno en todos los casos."
+        },
+        {
+          "id": "C",
+          "text": "Informe favorable del Tribunal de Cuentas."
+        },
+        {
+          "id": "D",
+          "text": "Autorización conjunta de los directores de las entidades afectadas."
+        }
+      ],
+      "correct": "A",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "63.1",
+      "explanation": "Informe favorable de Hacienda, no autorización automática.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1"
     }
   ],
   "visuals": [
@@ -9750,6 +10325,87 @@
       "article": "121–124",
       "block": "III",
       "unit": "Recursos administrativos",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-002.1-M-tal-n",
+      "revision": 1,
+      "word": "TALÓN",
+      "description": "Transferencias; T prefijo contextual, L5 N2.",
+      "article": "52",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias",
+      "type": "phonetic-number",
+      "number": "52",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-002.1-M-gesto",
+      "revision": 1,
+      "word": "GESTO",
+      "description": "Gobierno; GE prefijo contextual, S6 T1.",
+      "article": "61",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias",
+      "type": "phonetic-number",
+      "number": "61",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-002.1-M-mismo",
+      "revision": 1,
+      "word": "MISMO",
+      "description": "Ministros; MI prefijo contextual, S6 M3. Mismo programa o programas del mismo servicio.",
+      "article": "63",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias",
+      "type": "phonetic-number",
+      "number": "63",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-002.1-M-repite-el-convenio",
+      "revision": 1,
+      "word": "REPITE el CONVENIO",
+      "description": "Reorganización, Patrimonio Histórico, desde Imprevistos, Traspaso a CCAA y convenios/acuerdos previstos.",
+      "article": "52.2",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-002.1-M-de-esa-no-se-saca",
+      "revision": 1,
+      "word": "De ESA no se saca",
+      "description": "Extraordinarios, suplementados y ampliados: protección frente a minoración.",
+      "article": "52.1.c",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-002.1-M-cascada-econ-mica",
+      "revision": 1,
+      "word": "Cascada económica",
+      "description": "Financieras no pasan al resto; capital no pasa a corrientes.",
+      "article": "52.1.a",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias",
       "type": "conceptual",
       "status": "pending",
       "referenceStatus": "provisional"
