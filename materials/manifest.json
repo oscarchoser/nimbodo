@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 15,
+  "revision": 16,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -7117,6 +7117,171 @@
       "referenceStatus": "provisional",
       "priority": null,
       "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:S-001.5-D3-P1",
+      "revision": 1,
+      "statement": "Una organización empresarial recibe directamente de un ciudadano una solicitud de acceso a información. Por su mera condición de organización empresarial, la Ley 19/2013:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le impone las mismas obligaciones que a un ministerio."
+        },
+        {
+          "id": "B",
+          "text": "Le obliga exclusivamente a suministrar información previo requerimiento administrativo."
+        },
+        {
+          "id": "C",
+          "text": "La somete a las disposiciones sobre publicidad activa, sin imponerle el régimen general del derecho de acceso."
+        },
+        {
+          "id": "D",
+          "text": "La excluye de las obligaciones de transparencia salvo que reciba subvenciones públicas."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "origin": "generated",
+      "law": "Ley 19/2013",
+      "article": "3.a",
+      "explanation": "Las organizaciones empresariales están sujetas por su propia condición a las disposiciones sobre publicidad activa.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.5 D+3"
+    },
+    {
+      "id": "provisional:S-001.5-D3-P2",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes resoluciones favorables debe motivarse conforme al artículo 20.2 de la Ley 19/2013?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La que concede el acceso íntegro pese a la oposición de un tercero."
+        },
+        {
+          "id": "B",
+          "text": "La que concede el acceso íntegro en la modalidad solicitada y sin oposición de terceros."
+        },
+        {
+          "id": "C",
+          "text": "Todas las resoluciones favorables, sin excepción."
+        },
+        {
+          "id": "D",
+          "text": "Ninguna, puesto que la solicitud ha sido estimada."
+        }
+      ],
+      "correct": "A",
+      "block": "II",
+      "unit": "Transparencia",
+      "origin": "generated",
+      "law": "Ley 19/2013",
+      "article": "20.2",
+      "explanation": "La concesión pese a oposición de terceros es un supuesto específico de motivación obligatoria.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.5 D+3"
+    },
+    {
+      "id": "provisional:S-001.5-D3-P4",
+      "revision": 1,
+      "statement": "Se concede el acceso a un documento pese a la oposición de un tercero afectado. ¿Cuándo podrá entregarse la información?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inmediatamente después de notificar la resolución favorable."
+        },
+        {
+          "id": "B",
+          "text": "Cuando transcurra el plazo de recurso contencioso-administrativo sin interposición o cuando el recurso confirme el derecho de acceso."
+        },
+        {
+          "id": "C",
+          "text": "Dentro de los diez días hábiles siguientes a la notificación, en todo caso."
+        },
+        {
+          "id": "D",
+          "text": "Cuando el tercero manifieste expresamente su consentimiento, sin ninguna otra posibilidad."
+        }
+      ],
+      "correct": "B",
+      "block": "II",
+      "unit": "Transparencia",
+      "origin": "generated",
+      "law": "Ley 19/2013",
+      "article": "22.2",
+      "explanation": "La oposición de un tercero condiciona la formalización del acceso conforme al artículo 22.2.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.5 D+3"
+    },
+    {
+      "id": "provisional:S-001.5-D3-P6",
+      "revision": 1,
+      "statement": "Una solicitud de acceso se presenta inicialmente ante un órgano incompetente. Este la remite al órgano competente para resolver. ¿Desde cuándo se computa el plazo máximo de un mes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Desde la recepción por el órgano competente para resolver."
+        },
+        {
+          "id": "B",
+          "text": "Desde la presentación inicial ante cualquier órgano."
+        },
+        {
+          "id": "C",
+          "text": "Desde el día en que se comunica al solicitante la remisión."
+        },
+        {
+          "id": "D",
+          "text": "Desde el acuerdo expreso de admisión de la solicitud."
+        }
+      ],
+      "correct": "A",
+      "block": "II",
+      "unit": "Transparencia",
+      "origin": "generated",
+      "law": "Ley 19/2013",
+      "article": "19.1 y 20.1",
+      "explanation": "El plazo ordinario comienza con la recepción por el órgano competente para resolver.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.5 D+3"
+    },
+    {
+      "id": "provisional:S-001.5-D3-P7",
+      "revision": 1,
+      "statement": "¿Cuál de los siguientes datos personales requiere, como regla general, consentimiento expreso y por escrito para autorizar el acceso, salvo que el afectado lo haya hecho manifiestamente público antes de la solicitud?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Datos sobre la salud."
+        },
+        {
+          "id": "B",
+          "text": "Datos genéticos."
+        },
+        {
+          "id": "C",
+          "text": "Afiliación sindical."
+        },
+        {
+          "id": "D",
+          "text": "Origen racial."
+        }
+      ],
+      "correct": "C",
+      "block": "II",
+      "unit": "Transparencia",
+      "origin": "generated",
+      "law": "Ley 19/2013",
+      "article": "15.1",
+      "explanation": "La afiliación sindical requiere consentimiento expreso y escrito, salvo la excepción indicada. Salud, datos genéticos y origen racial requieren consentimiento expreso o amparo en norma con rango de ley.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.5 D+3"
     }
   ],
   "visuals": [
