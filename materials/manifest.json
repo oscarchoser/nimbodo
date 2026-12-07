@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 14,
+  "revision": 15,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -1843,12 +1843,12 @@
     },
     {
       "id": "provisional:S-001.1-B08",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Capítulo del cobro de intereses y dividendos?",
       "back": "Ingresos 5: ingresos patrimoniales.",
       "law": "Ley 47/2003",
-      "article": "41; Orden",
-      "explanation": "Rendimiento del patrimonio, no devolución del principal.",
+      "article": "41; clasificación económica de ingresos, artículos 51 y 53",
+      "explanation": "Intereses de préstamos concedidos y dividendos son rendimientos patrimoniales (ingresos 5), no tasas ni devolución del principal (ingresos 8). Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
@@ -1871,12 +1871,12 @@
     },
     {
       "id": "provisional:S-001.1-B10",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Capítulo al recuperar el principal prestado?",
       "back": "Ingresos 8: activos financieros.",
       "law": "Ley 47/2003",
-      "article": "41; Orden",
-      "explanation": "Recuperación del activo; distinguir los intereses.",
+      "article": "41; clasificación económica de ingresos, capítulo 8",
+      "explanation": "La recuperación del principal corresponde a activos financieros (ingresos 8); los intereses cobrados por el préstamo corresponden al capítulo 5. Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
@@ -1977,12 +1977,12 @@
     },
     {
       "id": "provisional:S-001.3-B17",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué limita la especialidad cualitativa?",
       "back": "La finalidad autorizada del crédito.",
       "law": "Ley 47/2003",
       "article": "42",
-      "explanation": "Solo destino previsto por ley o modificación legal.",
+      "explanation": "Solo cabe aplicar el crédito a su finalidad autorizada o a la resultante de modificaciones aprobadas conforme a la ley. La liquidez disponible no permite por sí sola utilizar crédito de personal para comprar un vehículo.",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "priority": "A",
@@ -2581,6 +2581,20 @@
         "Propia: capítulo 6",
         "transferencia de capital a terceros: capítulo 7."
       ]
+    },
+    {
+      "id": "provisional:S-001.1-D7-Dietas",
+      "revision": 1,
+      "front": "¿En qué capítulo de gastos se imputan las dietas de funcionarios por comisiones de servicio?",
+      "back": "Capítulo 2: gastos corrientes en bienes y servicios.",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "law": "Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
+      "article": "Clasificación económica del gasto: artículo 23, concepto 230",
+      "explanation": "Compensan gastos ocasionados por el servicio, no son retribuciones ordinarias del trabajo.",
+      "priority": null,
+      "referenceStatus": "provisional",
+      "sourceSession": "S-001.1 D+7"
     }
   ],
   "questions": [
@@ -6839,6 +6853,270 @@
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
       "sourceSession": "S-001.6-T",
       "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:TEST-S001.1-D7-01",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones sobre los estados de ingresos y gastos de los PGE es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ambos se estructuran mediante las clasificaciones orgánica, económica y por programas."
+        },
+        {
+          "id": "B",
+          "text": "Los gastos se estructuran conforme a las clasificaciones orgánica, económica y por programas; los ingresos, conforme a la orgánica y económica."
+        },
+        {
+          "id": "C",
+          "text": "Los ingresos se clasifican exclusivamente por su naturaleza económica."
+        },
+        {
+          "id": "D",
+          "text": "La clasificación por programas es exclusiva de los organismos autónomos."
+        }
+      ],
+      "correct": "B",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "40 y 41",
+      "explanation": "Los gastos tienen tres clasificaciones; los ingresos, orgánica y económica.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:TEST-S001.1-D7-02",
+      "revision": 1,
+      "statement": "Un organismo autónomo recibe una transferencia destinada específicamente a financiar la construcción de una nueva sede. ¿En qué capítulo de ingresos debe registrarla?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Capítulo 4."
+        },
+        {
+          "id": "B",
+          "text": "Capítulo 6."
+        },
+        {
+          "id": "C",
+          "text": "Capítulo 7."
+        },
+        {
+          "id": "D",
+          "text": "Capítulo 8."
+        }
+      ],
+      "correct": "C",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "origin": "generated",
+      "law": "Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
+      "article": "Clasificación económica de ingresos, capítulo 7",
+      "explanation": "Las transferencias para financiar operaciones de capital se imputan al capítulo 7.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:TEST-S001.1-D7-03",
+      "revision": 1,
+      "statement": "El Fondo de Contingencia de ejecución presupuestaria se recoge en:",
+      "options": [
+        {
+          "id": "A",
+          "text": "El capítulo 3 de gastos."
+        },
+        {
+          "id": "B",
+          "text": "El capítulo 5 de ingresos."
+        },
+        {
+          "id": "C",
+          "text": "El capítulo 6 de gastos."
+        },
+        {
+          "id": "D",
+          "text": "El capítulo 5 de gastos."
+        }
+      ],
+      "correct": "D",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "origin": "generated",
+      "law": "Ley 47/2003; Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
+      "article": "50; clasificación económica del gasto, capítulo 5",
+      "explanation": "La dotación al Fondo se recoge en el capítulo 5 de gastos.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:TEST-S001.1-D7-04",
+      "revision": 1,
+      "statement": "En la aplicación presupuestaria 18.01.321M.226.02, ¿qué representa el código 226?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El concepto económico."
+        },
+        {
+          "id": "B",
+          "text": "El artículo económico."
+        },
+        {
+          "id": "C",
+          "text": "El subconcepto económico."
+        },
+        {
+          "id": "D",
+          "text": "El programa presupuestario."
+        }
+      ],
+      "correct": "A",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "origin": "generated",
+      "law": "Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
+      "article": "Clasificación económica del gasto",
+      "explanation": "226 es el concepto; 22 es el artículo y 226.02 el subconcepto.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:TEST-S001.1-D7-05",
+      "revision": 1,
+      "statement": "Según el artículo 32 de la LGP, los Presupuestos Generales del Estado constituyen:",
+      "options": [
+        {
+          "id": "A",
+          "text": "La expresión cifrada y sistemática de los pagos y cobros efectivamente realizados durante el ejercicio."
+        },
+        {
+          "id": "B",
+          "text": "La expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio por los órganos y entidades que forman parte del sector público estatal."
+        },
+        {
+          "id": "C",
+          "text": "La previsión de los gastos y los ingresos exclusivamente de la Administración General del Estado."
+        },
+        {
+          "id": "D",
+          "text": "La expresión conjunta de las obligaciones reconocidas durante el ejercicio anterior."
+        }
+      ],
+      "correct": "B",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "32",
+      "explanation": "La definición comprende derechos y obligaciones a liquidar durante el ejercicio del sector público estatal.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:TEST-S001.1-D7-06",
+      "revision": 1,
+      "statement": "¿Qué artículos de la LGP regulan, respectivamente, la estructura de los estados de gastos y de ingresos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "42 y 43."
+        },
+        {
+          "id": "B",
+          "text": "43 y 44."
+        },
+        {
+          "id": "C",
+          "text": "40 y 41."
+        },
+        {
+          "id": "D",
+          "text": "32 y 33."
+        }
+      ],
+      "correct": "C",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "40 y 41",
+      "explanation": "40: gastos; 41: ingresos.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:TEST-S001.1-D7-07",
+      "revision": 1,
+      "statement": "El Estado concede a un organismo autónomo una transferencia para financiar sus gastos ordinarios de funcionamiento. ¿Cómo se clasifica la operación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Capítulo 4 de gastos del Estado y capítulo 4 de ingresos del organismo."
+        },
+        {
+          "id": "B",
+          "text": "Capítulo 2 de gastos del Estado y capítulo 4 de ingresos del organismo."
+        },
+        {
+          "id": "C",
+          "text": "Capítulo 4 de gastos del Estado y capítulo 2 de ingresos del organismo."
+        },
+        {
+          "id": "D",
+          "text": "Capítulo 7 de gastos del Estado y capítulo 7 de ingresos del organismo."
+        }
+      ],
+      "correct": "A",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "origin": "generated",
+      "law": "Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
+      "article": "Clasificación económica, capítulo 4",
+      "explanation": "Transferencia corriente en ambos presupuestos.",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.1 D+7"
+    },
+    {
+      "id": "provisional:TEST-S001.1-D7-08",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes operaciones corresponde al capítulo 9 de gastos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La concesión de un préstamo."
+        },
+        {
+          "id": "B",
+          "text": "La adquisición de participaciones en una sociedad."
+        },
+        {
+          "id": "C",
+          "text": "El pago de intereses de la deuda pública."
+        },
+        {
+          "id": "D",
+          "text": "La amortización del principal de la deuda pública."
+        }
+      ],
+      "correct": "D",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "origin": "generated",
+      "law": "Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
+      "article": "Clasificación económica del gasto, capítulos 3, 8 y 9",
+      "explanation": "Amortizar el principal de deuda es un pasivo financiero (9); conceder préstamos y adquirir participaciones son activos financieros (8); pagar intereses es gasto financiero (3).",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "sourceSession": "S-001.1 D+7"
     }
   ],
   "visuals": [
@@ -9310,6 +9588,12 @@
       "type": "conceptual",
       "status": "pending",
       "referenceStatus": "provisional"
+    }
+  ],
+  "reinforcement": [
+    {
+      "id": "refuerzo:ingresos-patrimoniales",
+      "cardId": "provisional:S-001.1-B08"
     }
   ]
 }
