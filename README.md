@@ -23,3 +23,7 @@ El catálogo admite una lista opcional `reinforcement` con registros `{id, cardI
 
 ## Evolución 0.6.4–0.6.5
 Se descarta el conversor fonético interactivo por decisión del usuario; Recursos contiene únicamente la tabla de equivalencias del manual. Progreso muestra cobertura de tarjetas disponibles, nivel 5, repasos vencidos, errores por estado y bloque y últimos cinco test ordinarios con puntuación neta normalizada. Las estadísticas se calculan localmente, no estiman dominio de todo el temario ni probabilidad de aprobar y no incluyen todavía simulacros. Se mantienen los datos IndexedDB y el catálogo existente.
+
+
+## 0.6.7 — presentación y archivo de tarjetas
+Catálogo 14: 35 tarjetas tienen `answerList` y opcionalmente `answerNote` para mostrar enumeraciones sin sustituir el texto `back`. Mantener IDs y aumentar revisión al modificar presentación. El archivo reversible se guarda en `study.archivedCards` localmente, excluye tarjetas de nuevas sesiones y pendientes de la sesión actual y del repaso de errores, conserva historial y permite restauración desde la biblioteca. No publicar preferencias individuales. Se actualiza el service worker para incluir los módulos vigentes.
