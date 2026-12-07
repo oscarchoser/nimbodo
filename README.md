@@ -27,3 +27,7 @@ Se descarta el conversor fonético interactivo por decisión del usuario; Recurs
 
 ## 0.6.7 — presentación y archivo de tarjetas
 Catálogo 14: 35 tarjetas tienen `answerList` y opcionalmente `answerNote` para mostrar enumeraciones sin sustituir el texto `back`. Mantener IDs y aumentar revisión al modificar presentación. El archivo reversible se guarda en `study.archivedCards` localmente, excluye tarjetas de nuevas sesiones y pendientes de la sesión actual y del repaso de errores, conserva historial y permite restauración desde la biblioteca. No publicar preferencias individuales. Se actualiza el service worker para incluir los módulos vigentes.
+
+
+## 0.6.8 — navegación y apariencia
+Visor de infografías a pantalla completa mediante diálogo, zoom y cierre; navegación contextual; restauración de ruta, filtros y desplazamiento en sessionStorage; tema claro/oscuro/sistema en localStorage; acentos de sección; filtros de bloque/unidad en biblioteca y selección de repaso. Sin cambios en IndexedDB, catálogo ni lógica de evaluación. Pruebas de estado en tests/view-state.test.mjs.

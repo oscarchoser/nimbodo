@@ -1,0 +1,12 @@
+:root[data-theme=light]{color-scheme:light;--bg:#f5f5ef;--surface:#fff;--ink:#21483f;--muted:#52645c;--line:#d5dfd7;--primary:#21483f;--on:#fff}
+:root[data-theme=dark]{color-scheme:dark;--bg:#15251f;--surface:#20352c;--ink:#e5eee7;--muted:#bdcfc2;--line:#496258;--primary:#dcebe1;--on:#21483f}
+:root[data-theme=light] .test-option.right,:root[data-theme=light] .test-feedback.right{background:#e2f1e7;color:#185735}
+:root[data-theme=light] .test-option.wrong,:root[data-theme=light] .test-feedback.wrong{background:#fbe7e5;color:#8e302b}
+:root[data-theme=dark] .test-option.right,:root[data-theme=dark] .test-feedback.right{background:#1b3c2a;color:#c5f3d4}
+:root[data-theme=dark] .test-option.wrong,:root[data-theme=dark] .test-feedback.wrong{background:#482a28;color:#ffd2cc}
+body{--section:#387b64}body[data-section=study]{--section:#387b64}body[data-section=test]{--section:#4879b3}body[data-section=resources]{--section:#9269a9}body[data-section=progress]{--section:#b17d32}body[data-section=settings]{--section:#758695}
+.panel{border-top:4px solid var(--section)}nav button[aria-current=page]{box-shadow:inset 0 3px var(--section)}
+.home-actions .hero:nth-child(2){background:#315c89}.grid button[data-go=visuals]{border-left:4px solid #9269a9}.grid button[data-go=errors]{border-left:4px solid #b17d32}.grid button[data-go=study]{border-left:4px solid #387b64}
+#back{font-size:14px!important;white-space:nowrap}#visualImage{cursor:zoom-in}
+#fullscreenVisual{position:fixed;inset:0;margin:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0;padding:0;background:#101512;color:#fff;overflow:hidden}
+#fullscreenVisual[open]{display:flex;flex-direction:column}#fullscreenVisual .full-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:12px;padding-top:max(12px,env(safe-area-inset-top));background:#18241f}#fullTitle{flex:1;min-width:120px;font-size:15px;margin:0}#fullscreenVisual button{background:#31453b;color:white;min-height:44px;padding:8px 12px}#fullScroll{flex:1;min-height:0;overflow:auto;touch-action:pan-x pan-y pinch-zoom;padding-bottom:env(safe-area-inset-bottom)}#fullImage{display:block;width:100%;max-width:none;height:auto;margin:auto} 
