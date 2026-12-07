@@ -31,3 +31,6 @@ Catálogo 14: 35 tarjetas tienen `answerList` y opcionalmente `answerNote` para 
 
 ## 0.6.8 — navegación y apariencia
 Visor de infografías a pantalla completa mediante diálogo, zoom y cierre; navegación contextual; restauración de ruta, filtros y desplazamiento en sessionStorage; tema claro/oscuro/sistema en localStorage; acentos de sección; filtros de bloque/unidad en biblioteca y selección de repaso. Sin cambios en IndexedDB, catálogo ni lógica de evaluación. Pruebas de estado en tests/view-state.test.mjs.
+
+## 0.6.9 — visor visual
+Anterior/siguiente dentro del diálogo a pantalla completa, según filtros activos, con límites y contador. Se eliminan botones de zoom de ambas vistas; se permite zoom táctil del navegador cuando está disponible. Sin cambios académicos.
