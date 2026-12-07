@@ -1,4 +1,4 @@
-const CACHE='nimbodo-shell-066';const SHELL=['./','./index.html','./style.css?v=0.3.0','./app-0.6.6.js','./core-0.6.6.js','./study-0.5.1.js','./reinforcement.mjs','./learning-stats.mjs','./mock.html','./mock-ui-0.6.2.mjs','./mock-engine.mjs','./core-0.6.1.js','./style.css','./manifest.webmanifest','./icon.svg'];
+const CACHE='nimbodo-shell-067';const SHELL=['./','./index.html','./style.css?v=0.3.0','./app-0.6.7.js','./core-0.6.7.js','./study-0.5.1.js','./card-archive.mjs','./reinforcement.mjs','./learning-stats.mjs','./mock.html','./mock-ui-0.6.2.mjs','./mock-engine.mjs','./core-0.6.1.js','./style.css','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('nimbodo-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope)||u.pathname.endsWith('/materials/manifest.json'))return;
