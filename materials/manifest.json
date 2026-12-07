@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": 13,
+  "revision": 14,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién compone el Consejo Europeo?",
       "back": "Jefes de Estado o Gobierno, su presidente y presidente de la Comisión.",
       "block": "I",
@@ -15,7 +15,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 15.2"
+      "explanation": "TUE 15.2",
+      "answerList": [
+        "Jefes de Estado o Gobierno",
+        "Su presidente",
+        "Presidente de la Comisión."
+      ]
     },
     {
       "id": "provisional:UE-CE-AR",
@@ -62,7 +67,7 @@
     },
     {
       "id": "provisional:UE-CE-presidente",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Elección y mandato del presidente?",
       "back": "Consejo Europeo, mayoría cualificada, 2,5 años renovables una vez.",
       "block": "I",
@@ -72,7 +77,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 15.5"
+      "explanation": "TUE 15.5",
+      "answerList": [
+        "Consejo Europeo",
+        "Mayoría cualificada",
+        "2,5 años renovables una vez."
+      ]
     },
     {
       "id": "provisional:UE-CE-voto",
@@ -104,7 +114,7 @@
     },
     {
       "id": "provisional:UE-C-función",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué funciones comparte el Consejo con el Parlamento?",
       "back": "Legislativa y presupuestaria.",
       "block": "I",
@@ -114,7 +124,11 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 16.1"
+      "explanation": "TUE 16.1",
+      "answerList": [
+        "Legislativa",
+        "Presupuestaria."
+      ]
     },
     {
       "id": "provisional:UE-C-presidencia",
@@ -160,7 +174,7 @@
     },
     {
       "id": "provisional:UE-C-MC",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Mayoría cualificada ordinaria del Consejo (todos los Estados participan)?",
       "back": "55 % de Estados, mínimo 15, y 65 % de población.",
       "block": "I",
@@ -171,7 +185,11 @@
       "sourceSession": "S-001.4",
       "priority": null,
       "explanation": "TUE 16.4",
-      "mnemonic": "LILA = 55 % de Estados; SAL = 65 % de población"
+      "mnemonic": "LILA = 55 % de Estados; SAL = 65 % de población",
+      "answerList": [
+        "55 % de Estados, mínimo 15",
+        "65 % de población."
+      ]
     },
     {
       "id": "provisional:UE-C-MCR",
@@ -218,7 +236,7 @@
     },
     {
       "id": "provisional:UE-COM-funciones",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Funciones esenciales de la Comisión?",
       "back": "Propone, ejecuta el presupuesto, gestiona programas y vigila el Derecho.",
       "block": "I",
@@ -228,7 +246,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 17.1–2"
+      "explanation": "TUE 17.1–2",
+      "answerList": [
+        "Propone",
+        "Ejecuta el presupuesto",
+        "Gestiona programas",
+        "Vigila el Derecho."
+      ]
     },
     {
       "id": "provisional:UE-COM-mandato",
@@ -246,7 +270,7 @@
     },
     {
       "id": "provisional:UE-COM-presidente",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién propone y quién elige al presidente?",
       "back": "Consejo Europeo por mayoría cualificada; Parlamento por mayoría de miembros.",
       "block": "I",
@@ -256,7 +280,11 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 17.7"
+      "explanation": "TUE 17.7",
+      "answerList": [
+        "Consejo Europeo por mayoría cualificada",
+        "Parlamento por mayoría de miembros."
+      ]
     },
     {
       "id": "provisional:UE-COM-lista",
@@ -274,7 +302,7 @@
     },
     {
       "id": "provisional:UE-COM-colegio",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién aprueba y quién nombra el colegio?",
       "back": "Parlamento aprueba; Consejo Europeo nombra por mayoría cualificada.",
       "block": "I",
@@ -284,7 +312,11 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 17.7"
+      "explanation": "TUE 17.7",
+      "answerList": [
+        "Parlamento aprueba",
+        "Consejo Europeo nombra por mayoría cualificada."
+      ]
     },
     {
       "id": "provisional:UE-COM-vicepresidentes",
@@ -344,7 +376,7 @@
     },
     {
       "id": "provisional:UE-PE-censura",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Mayoría para moción de censura?",
       "back": "Dos tercios de votos emitidos y mayoría de miembros.",
       "block": "I",
@@ -354,11 +386,15 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 234"
+      "explanation": "TFUE 234",
+      "answerList": [
+        "Dos tercios de votos emitidos",
+        "Mayoría de miembros."
+      ]
     },
     {
       "id": "provisional:UE-PE-límites",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Límites de composición?",
       "back": "750 más presidente; mínimo 6 y máximo 96 por Estado.",
       "block": "I",
@@ -368,7 +404,11 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 14.2"
+      "explanation": "TUE 14.2",
+      "answerList": [
+        "750 más presidente",
+        "Mínimo 6 y máximo 96 por Estado."
+      ]
     },
     {
       "id": "provisional:UE-PE-mandato",
@@ -526,7 +566,7 @@
     },
     {
       "id": "provisional:UE-BCE-CE",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Composición del Comité Ejecutivo?",
       "back": "Presidente, vicepresidente y cuatro miembros.",
       "block": "I",
@@ -536,7 +576,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 283.2"
+      "explanation": "TFUE 283.2",
+      "answerList": [
+        "Presidente",
+        "Vicepresidente",
+        "Cuatro miembros."
+      ]
     },
     {
       "id": "provisional:UE-BCE-nombramiento",
@@ -711,7 +756,7 @@
     },
     {
       "id": "provisional:S-001.5-T08",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuáles son las tres grandes categorías tradicionales de publicidad activa?",
       "back": "Institucional, organizativa y de planificación; relevancia jurídica; económica, presupuestaria y estadística.",
       "law": "Ley 19/2013",
@@ -721,7 +766,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "answerList": [
+        "Institucional, organizativa y de planificación",
+        "Relevancia jurídica",
+        "Económica, presupuestaria y estadística."
+      ]
     },
     {
       "id": "provisional:S-001.5-T09",
@@ -810,7 +860,7 @@
     },
     {
       "id": "provisional:S-001.5-T15",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuáles son los principios técnicos del Portal de la Transparencia?",
       "back": "Accesibilidad, interoperabilidad y reutilización.",
       "law": "Ley 19/2013",
@@ -820,7 +870,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "answerList": [
+        "Accesibilidad",
+        "Interoperabilidad",
+        "Reutilización."
+      ]
     },
     {
       "id": "provisional:S-001.5-T16",
@@ -950,7 +1005,7 @@
     },
     {
       "id": "provisional:S-001.5-T25",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuáles son las causas de inadmisión de solicitudes?",
       "back": "Información en elaboración o publicación general pendiente; auxiliar o de apoyo; necesidad de reelaboración; órgano sin información y competente desconocido; solicitudes manifiestamente repetitivas o abusivas no justificadas por la finalidad de transparencia.",
       "law": "Ley 19/2013",
@@ -960,7 +1015,14 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "answerList": [
+        "Información en elaboración o publicación general pendiente",
+        "auxiliar o de apoyo",
+        "necesidad de reelaboración",
+        "órgano sin información y competente desconocido",
+        "solicitudes manifiestamente repetitivas o abusivas no justificadas por la finalidad de transparencia."
+      ]
     },
     {
       "id": "provisional:S-001.5-T26",
@@ -1035,7 +1097,7 @@
     },
     {
       "id": "provisional:S-001.5-T31",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué resoluciones requieren motivación conforme al artículo 20.2?",
       "back": "Denegación, acceso parcial, modalidad distinta de la solicitada y concesión pese a oposición de terceros.",
       "law": "Ley 19/2013",
@@ -1045,7 +1107,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "answerList": [
+        "Denegación",
+        "Acceso parcial",
+        "Modalidad distinta de la solicitada",
+        "Concesión pese a oposición de terceros."
+      ]
     },
     {
       "id": "provisional:S-001.5-T32",
@@ -1273,7 +1341,7 @@
     },
     {
       "id": "provisional:S-001.5-T48",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuándo prescriben las infracciones y sanciones de buen gobierno?",
       "back": "Muy graves, cinco años; graves, tres años; leves, un año. Mismo patrón para infracciones y sanciones.",
       "law": "Ley 19/2013",
@@ -1284,11 +1352,17 @@
       "priority": "B",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.5",
-      "mnemonic": "5–3–1."
+      "mnemonic": "5–3–1.",
+      "answerList": [
+        "Muy graves, cinco años",
+        "Graves, tres años",
+        "Leves, un año."
+      ],
+      "answerNote": "Mismo patrón para infracciones y sanciones."
     },
     {
       "id": "l39-a21-ex-c",
-      "revision": 1,
+      "revision": 2,
       "front": "Excepciones al deber de resolver expresamente",
       "back": "Pacto/convenio; ejercicio de derechos sujeto solo a declaración responsable/comunicación.",
       "law": "Ley 39/2015",
@@ -1299,7 +1373,11 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "existing",
-      "mnemonic": "PACO declara y comunica"
+      "mnemonic": "PACO declara y comunica",
+      "answerList": [
+        "Pacto/convenio",
+        "ejercicio de derechos sujeto solo a declaración responsable/comunicación."
+      ]
     },
     {
       "id": "l39-a21-suple-c",
@@ -1376,7 +1454,7 @@
     },
     {
       "id": "provisional:S-001.2-B07",
-      "revision": 1,
+      "revision": 2,
       "front": "Tres causas de suspensión obligatoria",
       "back": "Requerimiento interadministrativo art. 39.5; actuaciones complementarias; recusación.",
       "law": "Ley 39/2015",
@@ -1387,7 +1465,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "Reyes compran relojes / NENE"
+      "mnemonic": "Reyes compran relojes / NENE",
+      "answerList": [
+        "Requerimiento interadministrativo art. 39.5",
+        "actuaciones complementarias",
+        "recusación."
+      ]
     },
     {
       "id": "l39-a22-inf-c",
@@ -1406,7 +1489,7 @@
     },
     {
       "id": "provisional:S-001.2-B09",
-      "revision": 1,
+      "revision": 2,
       "front": "Siete causas potestativas: reconocimiento",
       "back": "Subsanación, pronunciamiento UE preceptivo, procedimiento UE condicionante, informe preceptivo, pruebas/análisis propuestos por interesados, negociación pacto/convenio, pronunciamiento judicial indispensable.",
       "law": "Ley 39/2015",
@@ -1417,7 +1500,16 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "3-3-1"
+      "mnemonic": "3-3-1",
+      "answerList": [
+        "Subsanación",
+        "Pronunciamiento UE preceptivo",
+        "Procedimiento UE condicionante",
+        "Informe preceptivo",
+        "Pruebas/análisis propuestos por interesados",
+        "Negociación pacto/convenio",
+        "Pronunciamiento judicial indispensable."
+      ]
     },
     {
       "id": "l39-a23-doble-c",
@@ -1451,7 +1543,7 @@
     },
     {
       "id": "provisional:S-001.2-B12",
-      "revision": 1,
+      "revision": 2,
       "front": "Excepciones expresas al silencio positivo",
       "back": "Petición; transferencia de facultades dominio/servicio público; actividad dañina potencial para medio ambiente; responsabilidad patrimonial; impugnación de actos/disposiciones; revisión de oficio a solicitud.",
       "law": "Ley 39/2015",
@@ -1462,7 +1554,15 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "3-2-2"
+      "mnemonic": "3-2-2",
+      "answerList": [
+        "Petición",
+        "transferencia de facultades dominio/servicio público",
+        "actividad dañina potencial para medio ambiente",
+        "responsabilidad patrimonial",
+        "impugnación de actos/disposiciones",
+        "revisión de oficio a solicitud."
+      ]
     },
     {
       "id": "provisional:S-001.2-B13",
@@ -1481,7 +1581,7 @@
     },
     {
       "id": "provisional:S-001.2-B14",
-      "revision": 1,
+      "revision": 2,
       "front": "Resolución expresa posterior al silencio",
       "back": "Positivo: solo confirmatoria; negativo: sin vinculación al sentido del silencio.",
       "law": "Ley 39/2015",
@@ -1492,7 +1592,11 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "Positivo vincula; negativo no"
+      "mnemonic": "Positivo vincula; negativo no",
+      "answerList": [
+        "Positivo: solo confirmatoria",
+        "negativo: sin vinculación al sentido del silencio."
+      ]
     },
     {
       "id": "provisional:S-001.2-B15",
@@ -1511,7 +1615,7 @@
     },
     {
       "id": "provisional:S-001.2-B16",
-      "revision": 1,
+      "revision": 2,
       "front": "Falta de resolución de oficio: efectos",
       "back": "Favorables: desestimación de pretensiones de comparecidos; sancionadores/intervención desfavorable: caducidad y archivo.",
       "law": "Ley 39/2015",
@@ -1522,7 +1626,11 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "NILO"
+      "mnemonic": "NILO",
+      "answerList": [
+        "Favorables: desestimación de pretensiones de comparecidos",
+        "sancionadores/intervención desfavorable: caducidad y archivo."
+      ]
     },
     {
       "id": "provisional:S-001.2-B17",
@@ -1556,7 +1664,7 @@
     },
     {
       "id": "provisional:S-001.2-B19",
-      "revision": 1,
+      "revision": 2,
       "front": "Vencimiento por meses/años",
       "back": "Fecha equivalente a notificación/publicación/silencio; si falta día, último del mes; inhábil, siguiente hábil.",
       "law": "Ley 39/2015",
@@ -1567,7 +1675,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "MURO"
+      "mnemonic": "MURO",
+      "answerList": [
+        "Fecha equivalente a notificación/publicación/silencio",
+        "si falta día, último del mes",
+        "inhábil, siguiente hábil."
+      ]
     },
     {
       "id": "provisional:S-001.2-B20",
@@ -1670,7 +1783,7 @@
     },
     {
       "id": "l47-a40-clas-c",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Clasificaciones de gastos?",
       "back": "Orgánica, por programas y económica.",
       "law": "Ley 47/2003",
@@ -1681,11 +1794,16 @@
       "priority": "A",
       "sourceSession": "S-001.1",
       "referenceStatus": "existing",
-      "mnemonic": "OPE"
+      "mnemonic": "OPE",
+      "answerList": [
+        "Orgánica",
+        "Por programas",
+        "Económica."
+      ]
     },
     {
       "id": "l47-a41-clas-c",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Clasificaciones de ingresos?",
       "back": "Orgánica y económica.",
       "law": "Ley 47/2003",
@@ -1696,11 +1814,15 @@
       "priority": "A",
       "sourceSession": "S-001.1",
       "referenceStatus": "existing",
-      "mnemonic": "OE"
+      "mnemonic": "OE",
+      "answerList": [
+        "Orgánica",
+        "Económica."
+      ]
     },
     {
       "id": "provisional:S-001.1-B07",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué niveles económicos contiene 226.02?",
       "back": "Cap. 2, art. 22, concepto 226, subconcepto 226.02.",
       "law": "Ley 47/2003",
@@ -1711,7 +1833,13 @@
       "priority": "A",
       "sourceSession": "S-001.1",
       "referenceStatus": "provisional",
-      "mnemonic": "CACS 1235"
+      "mnemonic": "CACS 1235",
+      "answerList": [
+        "Cap. 2",
+        "Art. 22",
+        "Concepto 226",
+        "Subconcepto 226.02."
+      ]
     },
     {
       "id": "provisional:S-001.1-B08",
@@ -1771,7 +1899,7 @@
     },
     {
       "id": "provisional:S-001.1-B12",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Capítulo al recibir un préstamo y amortizarlo?",
       "back": "Ingreso 9 al recibir; gasto 9 al devolver principal.",
       "law": "Ley 47/2003",
@@ -1781,7 +1909,11 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "answerList": [
+        "Ingreso 9 al recibir",
+        "gasto 9 al devolver principal."
+      ]
     },
     {
       "id": "provisional:S-001.1-B13",
@@ -1813,7 +1945,7 @@
     },
     {
       "id": "provisional:S-001.1-B15",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Capítulo de transferencias para funcionamiento y para inversión?",
       "back": "4 corriente; 7 capital.",
       "law": "Ley 47/2003",
@@ -1823,7 +1955,11 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "answerList": [
+        "4 corriente",
+        "7 capital."
+      ]
     },
     {
       "id": "provisional:S-001.1-B16",
@@ -1901,7 +2037,7 @@
     },
     {
       "id": "provisional:S-001.3-B21",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Vinculación económica general del Estado?",
       "back": "Cap. 1 y 2: artículo; 6: capítulo; resto: concepto.",
       "law": "Ley 47/2003",
@@ -1911,11 +2047,16 @@
       "unit": "Especialidad y vinculación",
       "priority": "A",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "answerList": [
+        "Cap. 1 y 2: artículo",
+        "6: capítulo",
+        "resto: concepto."
+      ]
     },
     {
       "id": "provisional:S-001.3-B22",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Vinculación económica general de OO. AA.?",
       "back": "Cap. 1, 2 y 6: capítulo; resto: concepto.",
       "law": "Ley 47/2003",
@@ -1925,7 +2066,11 @@
       "unit": "Especialidad y vinculación",
       "priority": "A",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "answerList": [
+        "Cap. 1, 2 y 6: capítulo",
+        "resto: concepto."
+      ]
     },
     {
       "id": "provisional:S-001.3-B23",
@@ -2004,7 +2149,7 @@
     },
     {
       "id": "provisional:S-001.3-B28",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Vinculación por programas de Seguridad Social?",
       "back": "Grupo de programas; acción protectora no contributiva y universal: programa.",
       "law": "Ley 47/2003",
@@ -2014,7 +2159,11 @@
       "unit": "Especialidad y vinculación",
       "priority": "B",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "answerList": [
+        "Grupo de programas",
+        "acción protectora no contributiva y universal: programa."
+      ]
     },
     {
       "id": "provisional:S-001.3-B29",
@@ -2102,7 +2251,7 @@
     },
     {
       "id": "provisional:D-002/plazo-alzada",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Plazos de alzada contra acto expreso?",
       "back": "1 mes interposición, 3 meses resolución y notificación",
       "explanation": "LPAC 122; silencio generalmente negativo, excepción art. 24.1",
@@ -2112,7 +2261,11 @@
       "unit": "Recursos administrativos",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-002"
+      "sourceSession": "D-002",
+      "answerList": [
+        "1 mes interposición",
+        "3 meses resolución y notificación"
+      ]
     },
     {
       "id": "provisional:D-002/notificación",
@@ -2202,7 +2355,7 @@
     },
     {
       "id": "provisional:D-002/RC-A-D-OK",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Secuencia documental ordinaria de contrato estatal?",
       "back": "RC, A, D, OK",
       "explanation": "LGP 73, reglas 77–78: reserva, aprobación, compromiso, obligación/propuesta de pago",
@@ -2212,7 +2365,13 @@
       "unit": "Ejecución del gasto",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-002"
+      "sourceSession": "D-002",
+      "answerList": [
+        "RC",
+        "A",
+        "D",
+        "OK"
+      ]
     },
     {
       "id": "provisional:D-002/pago",
@@ -2300,7 +2459,7 @@
     },
     {
       "id": "provisional:05-refuerzo-11",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuándo prescriben las faltas disciplinarias muy graves, graves y leves?",
       "back": "Tres años, dos años y seis meses.",
       "block": "III",
@@ -2310,7 +2469,12 @@
       "explanation": "Faltas muy graves, graves y leves: tres años, dos años y seis meses. Sanciones: tres años, dos años y un año. La prescripción de faltas comienza con la comisión o cese si continuadas; la de sanciones con la firmeza.",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "answerList": [
+        "Muy graves: tres años",
+        "Graves: dos años",
+        "Leves: seis meses."
+      ]
     },
     {
       "id": "provisional:05-refuerzo-13",
@@ -2356,7 +2520,7 @@
     },
     {
       "id": "provisional:05-refuerzo-16",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién ejerce control externo y quién interno del sector público estatal?",
       "back": "Tribunal de Cuentas: externo; IGAE: interno.",
       "block": "IV",
@@ -2366,7 +2530,11 @@
       "explanation": "El Tribunal de Cuentas es el órgano supremo fiscalizador y ejerce control externo; la IGAE ejerce el control interno del sector público estatal.",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "answerList": [
+        "Tribunal de Cuentas: externo",
+        "IGAE: interno."
+      ]
     },
     {
       "id": "provisional:05-refuerzo-19",
@@ -2398,7 +2566,7 @@
     },
     {
       "id": "provisional:05-refuerzo-28",
-      "revision": 1,
+      "revision": 2,
       "front": "¿En qué capítulo se financia maquinaria propia y en cuál se subvenciona maquinaria ajena sin contraprestación?",
       "back": "Propia: capítulo 6; transferencia de capital a terceros: capítulo 7.",
       "block": "IV",
@@ -2408,7 +2576,11 @@
       "explanation": "Una transferencia sin contraprestación destinada a financiar capital de tercero se imputa al capítulo 7, no a inversión real propia (6).",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.6-T"
+      "sourceSession": "S-001.6-T",
+      "answerList": [
+        "Propia: capítulo 6",
+        "transferencia de capital a terceros: capítulo 7."
+      ]
     }
   ],
   "questions": [
