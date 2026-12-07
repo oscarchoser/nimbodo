@@ -1,0 +1,2 @@
+export function isArchived(study,id){return (study.archivedCards||[]).includes(id)}
+export function archiveCard(study,id,archive=true){const ids=new Set(study.archivedCards||[]);if(archive)ids.add(id);else ids.delete(id);const next={...study,archivedCards:[...ids]};if(archive&&study.session){const s=study.session;next.session={...s,queue:[...s.queue.slice(0,s.index),...s.queue.slice(s.index).filter(x=>x.card.id!==id)],revealed:s.queue[s.index]?.card.id===id?false:s.revealed}}return next}
