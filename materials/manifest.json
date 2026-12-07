@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 18,
+  "revision": 19,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -9926,6 +9926,134 @@
         ]
       },
       "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-002.1/01",
+      "revision": 1,
+      "title": "Transferencias: límites",
+      "block": "IV",
+      "unit": "Transferencias",
+      "law": "Ley 47/2003",
+      "article": "43, 44 y 52",
+      "session": "S-002.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.1_F01.png",
+      "sourceFilename": "S-002.1_F01.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Transferencias: límites",
+        "norma": "Ley 47/2003 · arts. 43, 44 y 52",
+        "sesion": "S-002.1",
+        "ficha": "01",
+        "secciones": [
+          {
+            "tipo": "pasos",
+            "titulo": "Orden de análisis",
+            "filas": [
+              "Comprueba la vinculación: si es el mismo crédito jurídico, no hay transferencia.",
+              "Comprueba límites económicos, secciones y créditos protegidos.",
+              "Busca excepciones y determina el órgano competente."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Restricciones",
+            "filas": [
+              "No desde operaciones financieras al resto, ni de capital a corrientes.",
+              "No entre secciones, salvo programa de contratación centralizada.",
+              "No minorar ESA: extraordinarios, suplementados o ampliados. Salvo ampliables de SS y sección 06.",
+              "SS: minorar ampliables solo para financiar otros ampliables."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "REPITE el CONVENIO",
+            "filas": [
+              "Reorganización, Patrimonio Histórico, desde Imprevistos, Traspaso a CCAA y convenios o acuerdos entre los sujetos del art. 52.2."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Nominativas y ESA",
+            "filas": [
+              "No crear ni aumentar nominativas salvo conformidad con LGS o subvenciones/aportaciones a otros entes públicos.",
+              "ESA protege frente a minorar, no frente a recibir."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.1/02",
+      "revision": 1,
+      "title": "Transferencias: quién autoriza",
+      "block": "IV",
+      "unit": "Transferencias",
+      "law": "Ley 47/2003",
+      "article": "61–63",
+      "session": "S-002.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.1_F02.png",
+      "sourceFilename": "S-002.1_F02.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Transferencias: quién autoriza",
+        "norma": "Ley 47/2003 · arts. 61–63",
+        "sesion": "S-002.1",
+        "ficha": "02",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Competencias",
+            "anchos": [
+              0.32,
+              0.68
+            ],
+            "filas": [
+              [
+                "Órgano",
+                "Regla"
+              ],
+              [
+                "Gobierno (61)",
+                "Entre secciones por reorganización. Iniciativa: ministros afectados; propuesta: Hacienda."
+              ],
+              [
+                "Hacienda (62)",
+                "Competencia residual; resuelve discrepancias remitidas por el titular."
+              ],
+              [
+                "Ministro (63)",
+                "Mismo programa o programas del mismo servicio; informe previo favorable de Intervención Delegada."
+              ],
+              [
+                "Director de OA",
+                "Como ministro, en su presupuesto. Avocación: comunicar a DGP."
+              ],
+              [
+                "Director de SS",
+                "Mismo capítulo y entidad; respetar límites de personal, protocolo y objetivos."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Creación de créditos",
+            "filas": [
+              "Ministros: capítulos 2 y 6, códigos existentes; respetar límites de personal y art. 43.2.",
+              "SS: capítulos 2 y 6, dentro de su competencia."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Seguridad Social",
+            "filas": [
+              "Si cambia de capítulo, el director no autoriza. Competencia residual del ministro competente en SS, con especialidad de INGESA.",
+              "De contributiva a no contributiva y universal: informe favorable de Hacienda, no autorización automática."
+            ]
+          }
+        ]
+      }
     }
   ],
   "mnemonics": [
