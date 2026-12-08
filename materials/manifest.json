@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 21,
+  "revision": 22,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -1649,12 +1649,12 @@
     },
     {
       "id": "provisional:S-001.2-B18",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es la regla general y el inicio del cómputo de los plazos administrativos expresados en días?",
-      "back": "Hábiles salvo ley/UE; desde día siguiente a notificación/publicación/silencio.",
+      "back": "Días hábiles: se excluyen sábados, domingos y festivos, salvo ley o Derecho de la UE en contrario. Cómputo desde el día siguiente a la notificación, publicación o silencio.",
       "law": "Ley 39/2015",
       "article": "30.2–3",
-      "explanation": "Excluir sábados, domingos y festivos; naturales deben constar en notificación.",
+      "explanation": "El inicio legal del cómputo y el primer día efectivamente computable pueden no coincidir. Si se fija en días naturales, debe indicarse en la notificación.",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "priority": "A",
@@ -2906,6 +2906,36 @@
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "S-002.1"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-B01",
+      "revision": 1,
+      "front": "¿Debe la Administración dictar resolución expresa cuando el interesado desiste de su solicitud?",
+      "back": "Sí. Debe declarar el desistimiento, indicando hechos y normas aplicables, sin resolver necesariamente el fondo.",
+      "article": "21.1",
+      "explanation": "El desistimiento no es una excepción al deber de resolver y notificar. La continuación del procedimiento puede proceder conforme al art. 94.4–5.",
+      "mnemonic": "PACO declara y comunica"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-B03",
+      "revision": 1,
+      "front": "¿La caducidad de un procedimiento sancionador impide iniciar otro por los mismos hechos?",
+      "back": "No, si la infracción no ha prescrito y procede legalmente. El expediente caducado no interrumpe la prescripción. Deben realizarse nuevamente alegaciones, proposición de prueba y audiencia.",
+      "article": "25.1.b y 95.3",
+      "explanation": "Pueden conservarse actos y trámites cuyo contenido hubiera sido idéntico; los tres trámites de defensa deben cumplimentarse de nuevo.",
+      "mnemonic": "NILO (art. 25)"
     }
   ],
   "questions": [
@@ -3994,7 +4024,7 @@
     },
     {
       "id": "provisional:S-001.2-C01",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿En cuál de los siguientes supuestos se exceptúa la obligación de dictar resolución expresa?",
       "options": [
         {
@@ -4023,7 +4053,11 @@
       "origin": "generated",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:excepciones-resolver",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
     },
     {
       "id": "provisional:S-001.2-C02",
@@ -4126,7 +4160,7 @@
     },
     {
       "id": "provisional:S-001.2-C05",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿En cuál de los siguientes supuestos deberá suspenderse el transcurso del plazo máximo para resolver y notificar?",
       "options": [
         {
@@ -4155,11 +4189,12 @@
       "origin": "generated",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "conceptId": "provisional:lpac:suspension-obligatoria"
     },
     {
       "id": "provisional:S-001.2-C06",
-      "revision": 1,
+      "revision": 2,
       "statement": "Cuando se suspenda el plazo máximo de resolución por la solicitud de un informe preceptivo, el plazo de suspensión no podrá exceder de:",
       "options": [
         {
@@ -4188,7 +4223,8 @@
       "origin": "generated",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "conceptId": "provisional:lpac:informe-preceptivo"
     },
     {
       "id": "provisional:S-001.2-C07",
@@ -4225,7 +4261,7 @@
     },
     {
       "id": "provisional:S-001.2-C08",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según el artículo 32, la ampliación ordinaria de plazos:",
       "options": [
         {
@@ -4254,7 +4290,8 @@
       "origin": "generated",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "conceptId": "provisional:lpac:ampliacion-ordinaria"
     },
     {
       "id": "provisional:S-001.2-C09",
@@ -4357,7 +4394,7 @@
     },
     {
       "id": "provisional:S-001.2-C12",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿En cuál de los siguientes procedimientos iniciados a solicitud del interesado establece expresamente el artículo 24.1 el silencio desestimatorio?",
       "options": [
         {
@@ -4386,7 +4423,11 @@
       "origin": "generated",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:silencio-responsabilidad",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
     },
     {
       "id": "provisional:S-001.2-C14",
@@ -4423,7 +4464,7 @@
     },
     {
       "id": "provisional:S-001.2-C15",
-      "revision": 1,
+      "revision": 2,
       "statement": "El certificado acreditativo del silencio administrativo deberá expedirse de oficio:",
       "options": [
         {
@@ -4452,7 +4493,8 @@
       "origin": "generated",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "conceptId": "provisional:lpac:certificado-silencio"
     },
     {
       "id": "provisional:TEST-S001.3-D3-1",
@@ -7930,6 +7972,302 @@
       "validity": "verified",
       "conceptId": "provisional:transferencias:SS-competencia",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-T01",
+      "revision": 1,
+      "statement": "En caso de desistimiento de la solicitud por el interesado, la Administración:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Queda eximida de dictar resolución expresa."
+        },
+        {
+          "id": "B",
+          "text": "Debe resolver sobre el fondo de la solicitud."
+        },
+        {
+          "id": "C",
+          "text": "Debe declarar la circunstancia concurrente, indicando los hechos y las normas aplicables."
+        },
+        {
+          "id": "D",
+          "text": "Solo debe dictar resolución si otro interesado lo solicita."
+        }
+      ],
+      "correct": "C",
+      "article": "21.1",
+      "explanation": "El desistimiento exige una resolución declarativa, no necesariamente sobre el fondo.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:desistimiento",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-T03",
+      "revision": 1,
+      "statement": "En relación con el certificado acreditativo del silencio administrativo, señale la respuesta correcta:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se expide exclusivamente a solicitud del interesado."
+        },
+        {
+          "id": "B",
+          "text": "Se expide de oficio en diez días hábiles por el órgano instructor."
+        },
+        {
+          "id": "C",
+          "text": "Su expedición determina el momento en que comienza a producir efectos el silencio."
+        },
+        {
+          "id": "D",
+          "text": "Se expide de oficio en quince días hábiles por el órgano competente para resolver."
+        }
+      ],
+      "correct": "D",
+      "article": "24.4 y 30",
+      "explanation": "El plazo de oficio se cuenta desde la expiración del plazo máximo para resolver; el certificado acredita, no constituye, el silencio.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:certificado-silencio",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-T04",
+      "revision": 1,
+      "statement": "¿En cuál de los siguientes supuestos debe suspenderse obligatoriamente el plazo máximo de resolución y notificación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando el órgano competente para resolver acuerde realizar actuaciones complementarias del artículo 87."
+        },
+        {
+          "id": "B",
+          "text": "Cuando se solicite un pronunciamiento preceptivo de un órgano de la Unión Europea."
+        },
+        {
+          "id": "C",
+          "text": "Cuando se soliciten informes preceptivos a otra Administración."
+        },
+        {
+          "id": "D",
+          "text": "Cuando se requiera al interesado para subsanar deficiencias."
+        }
+      ],
+      "correct": "A",
+      "article": "22.2.b",
+      "explanation": "Las actuaciones complementarias suspenden obligatoriamente desde la notificación del acuerdo motivado hasta su terminación; las otras causas son potestativas.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:suspension-obligatoria",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-T05",
+      "revision": 1,
+      "statement": "Una Administración solicita un informe preceptivo y acuerda suspender el plazo máximo de resolución. Transcurridos tres meses sin recibirlo:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe mantener la suspensión hasta recibir el informe."
+        },
+        {
+          "id": "B",
+          "text": "Debe declarar la caducidad del procedimiento."
+        },
+        {
+          "id": "C",
+          "text": "Debe proseguir el procedimiento."
+        },
+        {
+          "id": "D",
+          "text": "Puede ampliar automáticamente la suspensión otros tres meses."
+        }
+      ],
+      "correct": "C",
+      "article": "22.1.d",
+      "explanation": "La suspensión por informe preceptivo no puede superar tres meses; si no llega, continúa la tramitación.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:informe-preceptivo",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-T06",
+      "revision": 1,
+      "statement": "Un ciudadano solicita una ampliación ordinaria de plazo antes de su vencimiento. ¿Cuál de las siguientes afirmaciones es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La presentación de la solicitud suspende automáticamente el plazo."
+        },
+        {
+          "id": "B",
+          "text": "Tanto la petición como la decisión sobre la ampliación deben producirse antes del vencimiento."
+        },
+        {
+          "id": "C",
+          "text": "La Administración puede concederla después del vencimiento si fue solicitada a tiempo."
+        },
+        {
+          "id": "D",
+          "text": "La Administración debe concederla siempre que no perjudique derechos de terceros."
+        }
+      ],
+      "correct": "B",
+      "article": "32.3",
+      "explanation": "No cabe ampliar un plazo vencido, aunque se hubiese solicitado antes; la concesión no es automática.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:ampliacion-ordinaria",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-T08",
+      "revision": 1,
+      "statement": "En un procedimiento de revisión de oficio iniciado a solicitud del interesado, el vencimiento del plazo máximo sin resolución expresa permite, como regla legal:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Entender desestimada la solicitud."
+        },
+        {
+          "id": "B",
+          "text": "Entender estimada la solicitud."
+        },
+        {
+          "id": "C",
+          "text": "Considerar automáticamente nulo el acto objeto de revisión."
+        },
+        {
+          "id": "D",
+          "text": "Declarar la caducidad del procedimiento."
+        }
+      ],
+      "correct": "A",
+      "article": "24.1 y 106.5",
+      "explanation": "A solicitud del interesado, silencio desestimatorio; de oficio, caducidad tras seis meses sin resolución.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:revision-oficio-silencio",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-T09",
+      "revision": 1,
+      "statement": "En el caso de que un procedimiento haya terminado por caducidad, señale la afirmación correcta:",
+      "options": [
+        {
+          "id": "A",
+          "text": "La caducidad produce necesariamente la prescripción de las acciones."
+        },
+        {
+          "id": "B",
+          "text": "Los procedimientos caducados interrumpen la prescripción."
+        },
+        {
+          "id": "C",
+          "text": "La caducidad no produce por sí sola la prescripción, pero los procedimientos caducados no interrumpen su plazo."
+        },
+        {
+          "id": "D",
+          "text": "La caducidad impide iniciar cualquier nuevo procedimiento sobre los mismos hechos."
+        }
+      ],
+      "correct": "C",
+      "article": "95.3",
+      "explanation": "La caducidad no equivale a prescripción; cabe iniciar otro procedimiento si no ha prescrito y procede legalmente.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:caducidad-prescripcion",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "block": "III",
+      "unit": "Procedimiento administrativo",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-001.2 D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-001.2-D7-T10",
+      "revision": 1,
+      "statement": "Cuando se acuerda la tramitación de urgencia por razones de interés público:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se reducen todos los plazos del procedimiento a la mitad, sin excepciones."
+        },
+        {
+          "id": "B",
+          "text": "Se reducen a la mitad los plazos ordinarios, salvo los relativos a la presentación de solicitudes y recursos."
+        },
+        {
+          "id": "C",
+          "text": "Únicamente se reduce el plazo máximo para resolver y notificar."
+        },
+        {
+          "id": "D",
+          "text": "Se reducen los plazos ordinarios en un tercio, salvo los relativos a los recursos."
+        }
+      ],
+      "correct": "B",
+      "article": "33.1",
+      "explanation": "La urgencia reduce a la mitad los plazos ordinarios salvo presentación de solicitudes y recursos.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:urgencia",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "verifiedDate": "2026-12-08"
     }
   ],
