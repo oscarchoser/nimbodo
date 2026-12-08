@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 20,
+  "revision": 21,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -7857,6 +7857,80 @@
       "referenceStatus": "provisional",
       "priority": "A",
       "sourceSession": "S-002.1"
+    },
+    {
+      "id": "provisional:S-002.1/D+1/P2",
+      "revision": 1,
+      "statement": "Una entidad de la Seguridad Social quiere financiar gastos de mantenimiento de edificios con crédito sobrante destinado a inversiones reales. No concurre ninguna excepción. ¿Qué procede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La transferencia está permitida, pero debe autorizarla el ministro competente en Seguridad Social."
+        },
+        {
+          "id": "B",
+          "text": "La transferencia puede autorizarla el director si ambos créditos pertenecen al mismo programa."
+        },
+        {
+          "id": "C",
+          "text": "La transferencia está prohibida por la naturaleza económica de los créditos."
+        },
+        {
+          "id": "D",
+          "text": "La transferencia requiere informe favorable de Hacienda y autorización del director."
+        }
+      ],
+      "correct": "C",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "52.1.a",
+      "explanation": "El paso de capital a corriente está prohibido salvo excepción; la competencia del órgano no elimina la prohibición.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1 D+1",
+      "validity": "verified",
+      "conceptId": "provisional:transferencias:capital-corriente",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-08"
+    },
+    {
+      "id": "provisional:S-002.1/D+1/P4",
+      "revision": 1,
+      "statement": "El director de una entidad de la Seguridad Social pretende transferir crédito entre dos programas de su entidad. ¿Qué condición determina su competencia ordinaria, además de los restantes requisitos legales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que los programas pertenezcan al mismo servicio."
+        },
+        {
+          "id": "B",
+          "text": "Que los créditos pertenezcan a la misma clase de operaciones económicas."
+        },
+        {
+          "id": "C",
+          "text": "Que los créditos tengan carácter ampliable."
+        },
+        {
+          "id": "D",
+          "text": "Que los créditos pertenezcan al mismo capítulo."
+        }
+      ],
+      "correct": "D",
+      "block": "IV",
+      "unit": "Transferencias",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "63.3.c",
+      "explanation": "Mismo capítulo y misma entidad, respetando las demás restricciones legales.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-002.1 D+1",
+      "validity": "verified",
+      "conceptId": "provisional:transferencias:SS-competencia",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-08"
     }
   ],
   "visuals": [
@@ -10054,6 +10128,85 @@
           }
         ]
       }
+    },
+    {
+      "id": "provisional:S-002.1/D+1/F03",
+      "revision": 1,
+      "title": "Seguridad Social: quién autoriza",
+      "block": "IV",
+      "unit": "Transferencias",
+      "law": "Ley 47/2003",
+      "article": "52, 63.1 y 63.3.c",
+      "session": "S-002.1 D+1",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "path": "materials/visuals/S-002.1_D1_F03.png",
+      "sourceFilename": "S-002.1_D1_F03.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Seguridad Social: quién autoriza",
+        "norma": "Ley 47/2003 · arts. 52 y 63.1 y 63.3.c",
+        "sesion": "S-002.1 D+1",
+        "ficha": "03",
+        "secciones": [
+          {
+            "tipo": "pasos",
+            "titulo": "Dos decisiones distintas",
+            "filas": [
+              "Identifica origen y destino. Comprueba si la transferencia es legal (art. 52).",
+              "Comprueba quién puede autorizarla (art. 63). El director: mismo capítulo y misma entidad, aunque cambie el programa."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Ejemplos dentro del INSS",
+            "anchos": [
+              0.38,
+              0.31,
+              0.31
+            ],
+            "filas": [
+              [
+                "Origen → destino",
+                "¿Permitida?*",
+                "¿Director?*"
+              ],
+              [
+                "Cap. 2 → cap. 2",
+                "Sí",
+                "Sí"
+              ],
+              [
+                "Cap. 2 → cap. 6",
+                "Sí",
+                "No: ministro competente"
+              ],
+              [
+                "Cap. 6 → cap. 2",
+                "No",
+                "No"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Límites de la competencia",
+            "filas": [
+              "Sin afectar a personal, protocolo y representación ni desviar objetivos de programas.",
+              "Puede crear créditos nuevos de los capítulos 2 y 6 dentro de su competencia.",
+              "Avocación total o parcial por el ministro competente; Sanidad para INGESA."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Control adicional",
+            "filas": [
+              "De acción contributiva a no contributiva y universal: informe favorable de Hacienda, no autorización automática.",
+              "*Ejemplos sin otras restricciones, excepciones ni especialidades anuales."
+            ]
+          }
+        ]
+      }
     }
   ],
   "mnemonics": [
@@ -10459,9 +10612,9 @@
     },
     {
       "id": "provisional:S-002.1-M-tal-n",
-      "revision": 1,
+      "revision": 2,
       "word": "TALÓN",
-      "description": "Transferencias; T prefijo contextual, L5 N2.",
+      "description": "Transferencias, art. 52: TA es prefijo contextual sin valor numérico; L=5, N=2.",
       "article": "52",
       "law": "Ley 47/2003",
       "block": "IV",
@@ -10473,9 +10626,9 @@
     },
     {
       "id": "provisional:S-002.1-M-gesto",
-      "revision": 1,
+      "revision": 2,
       "word": "GESTO",
-      "description": "Gobierno; GE prefijo contextual, S6 T1.",
+      "description": "Gobierno, art. 61: GE es prefijo contextual sin valor numérico; S=6, T=1.",
       "article": "61",
       "law": "Ley 47/2003",
       "block": "IV",
@@ -10487,9 +10640,9 @@
     },
     {
       "id": "provisional:S-002.1-M-mismo",
-      "revision": 1,
+      "revision": 2,
       "word": "MISMO",
-      "description": "Ministros; MI prefijo contextual, S6 M3. Mismo programa o programas del mismo servicio.",
+      "description": "Ministros, art. 63: MI es prefijo contextual sin valor numérico; S=6, M=3. Mismo programa o programas del mismo servicio.",
       "article": "63",
       "law": "Ley 47/2003",
       "block": "IV",
