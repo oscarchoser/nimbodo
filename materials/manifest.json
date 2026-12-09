@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 23,
+  "revision": 24,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -1664,12 +1664,12 @@
     },
     {
       "id": "provisional:S-001.2-B19",
-      "revision": 4,
-      "front": "¿Cómo se determina el vencimiento de los plazos administrativos expresados en meses o años?",
-      "back": "Comienza el día siguiente a la notificación, publicación o silencio. Vence en el mismo ordinal del mes o año de vencimiento; si no existe, el último día del mes; si es inhábil, el siguiente hábil.",
+      "revision": 5,
+      "front": "¿Cómo se computan y vencen los plazos administrativos en días naturales, meses o años desde una notificación?",
+      "back": "Inicio: día siguiente. Días naturales: ese día es el primero y se cuentan todos los días. Meses o años: mismo ordinal de la notificación en el mes o año final; si no existe, último día del mes. Si el vencimiento es inhábil, siguiente hábil.",
       "law": "Ley 39/2015",
-      "article": "30.4–5",
-      "explanation": "El inicio al día siguiente no desplaza un día la fecha de vencimiento. Ejemplo: notificación el 15 de abril, un mes: vence el 15 de mayo si es hábil.",
+      "article": "30.3–5",
+      "explanation": "No tratar el día siguiente como día cero. Ejemplo: notificación 8 de mayo; diez días naturales vencen el 18 de mayo y un mes el 8 de junio, suponiendo hábiles los vencimientos. La misma regla de inicio se aplica a publicación y silencio.",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "priority": "A",
@@ -1677,10 +1677,10 @@
       "referenceStatus": "provisional",
       "mnemonic": "MURO",
       "answerList": [
-        "Inicio: día siguiente a la notificación, publicación o silencio.",
-        "Vencimiento: mismo ordinal del mes o año de vencimiento.",
-        "Si no existe día equivalente: último día del mes.",
-        "Si es inhábil: siguiente hábil."
+        "Inicio: día siguiente a la notificación.",
+        "Días naturales: contar ese día como primero y todos los siguientes.",
+        "Meses o años: mismo ordinal de la notificación en el período final; si no existe, último día del mes.",
+        "Vencimiento inhábil: siguiente hábil."
       ]
     },
     {
@@ -2977,11 +2977,11 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B03",
-      "revision": 1,
-      "front": "¿Qué basta para cumplir la obligación de notificar dentro del plazo máximo del procedimiento, sin que necesariamente se haya practicado la notificación?",
-      "back": "Texto íntegro e intento de notificación debidamente acreditado; por medios electrónicos, puesta a disposición en sede electrónica o DEHú.",
-      "article": "40.4 y 43.3",
-      "explanation": "El cumplimiento del plazo de la Administración no equivale al comienzo del plazo de recurso del interesado.",
+      "revision": 2,
+      "front": "¿Puede la Administración cursar una notificación dentro de los diez días hábiles desde que dicta el acto e incumplir el plazo máximo para resolver y notificar?",
+      "back": "Sí. Son obligaciones distintas: cursar en diez días hábiles no amplía el plazo máximo del procedimiento. A efectos de cumplir este último, basta el texto íntegro y el intento acreditado; en vía electrónica, la puesta a disposición dentro del plazo.",
+      "article": "21, 40.2, 40.4 y 43.3",
+      "explanation": "El cumplimiento temporal de la Administración no equivale al comienzo del plazo de recurso del interesado. Una resolución dictada en plazo no basta por sí sola.",
       "mnemonic": "Dos relojes"
     },
     {
@@ -8881,6 +8881,191 @@
       "conceptId": "provisional:lpac:publicacion-selectivos",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "verifiedDate": "2026-12-08"
+    },
+    {
+      "id": "provisional:S-002.2-D1-T02",
+      "revision": 1,
+      "statement": "Una notificación administrativa debe incluir un cheque a favor del obligado. Conforme a la Ley 39/2015:",
+      "options": [
+        {
+          "id": "A",
+          "text": "No podrá efectuarse por medios electrónicos."
+        },
+        {
+          "id": "B",
+          "text": "Podrá efectuarse electrónicamente si el interesado presta su consentimiento."
+        },
+        {
+          "id": "C",
+          "text": "Deberá efectuarse electrónicamente si el destinatario es una persona jurídica."
+        },
+        {
+          "id": "D",
+          "text": "Podrá efectuarse por cualquier medio a elección de la Administración."
+        }
+      ],
+      "correct": "A",
+      "article": "41.2.b",
+      "explanation": "La prohibición de notificar electrónicamente se aplica cuando la notificación incluye medios de pago a favor del obligado.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:prohibicion-notificacion-electronica",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "provisional:S-002.2-D1-T04",
+      "revision": 1,
+      "statement": "El primer intento de notificación en papel en el domicilio del interesado se realiza un jueves a las 11:30, sin que nadie se haga cargo. No existen festivos. ¿Cuál de los siguientes segundos intentos cumple todos los requisitos legales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Viernes a las 14:45."
+        },
+        {
+          "id": "B",
+          "text": "Martes siguiente a las 16:00."
+        },
+        {
+          "id": "C",
+          "text": "Miércoles siguiente a las 17:00."
+        },
+        {
+          "id": "D",
+          "text": "Lunes siguiente a las 14:30."
+        }
+      ],
+      "correct": "B",
+      "article": "42.2 y 30.2",
+      "explanation": "El martes es el tercer día hábil siguiente; cambia de franja respecto a las 15 horas y supera las tres horas de diferencia.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:segundo-intento",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "provisional:S-002.2-D1-T05",
+      "revision": 1,
+      "statement": "Un ciudadano que ha elegido recibir notificaciones en papel accede voluntariamente al contenido de una resolución en sede electrónica. ¿Qué consecuencia tiene dicho acceso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ninguna, porque ha elegido el papel."
+        },
+        {
+          "id": "B",
+          "text": "Únicamente tiene efectos informativos."
+        },
+        {
+          "id": "C",
+          "text": "La notificación electrónica se entiende practicada."
+        },
+        {
+          "id": "D",
+          "text": "Debe ratificar posteriormente su recepción mediante una notificación en papel."
+        }
+      ],
+      "correct": "C",
+      "article": "42.1 y 43.2",
+      "explanation": "El acceso identificado al contenido practica la notificación. La falta de acceso voluntario, por sí sola, no equivale a rechazo.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:acceso-voluntario",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "provisional:S-002.2-D1-T06",
+      "revision": 1,
+      "statement": "Cuando el interesado o su representante rechaza expresamente una notificación en su domicilio:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se deja constancia del rechazo, se considera efectuado el trámite y continúa el procedimiento."
+        },
+        {
+          "id": "B",
+          "text": "Debe realizarse obligatoriamente un segundo intento."
+        },
+        {
+          "id": "C",
+          "text": "Debe publicarse necesariamente un anuncio en el BOE."
+        },
+        {
+          "id": "D",
+          "text": "Se suspende el procedimiento durante diez días naturales."
+        }
+      ],
+      "correct": "A",
+      "article": "41.5",
+      "explanation": "Se documentan las circunstancias y el medio del intento; el rechazo expreso no equivale a ausencia del destinatario.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:rechazo-expreso",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "provisional:S-002.2-D1-T08",
+      "revision": 1,
+      "statement": "Cuando el órgano competente aprecia que la publicación íntegra de un acto administrativo puede lesionar derechos o intereses legítimos:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe renunciar a toda forma de publicación."
+        },
+        {
+          "id": "B",
+          "text": "Debe publicar una breve indicación del contenido y del lugar donde los interesados podrán comparecer dentro del plazo establecido para conocerlo íntegramente."
+        },
+        {
+          "id": "C",
+          "text": "Debe publicar íntegramente el acto previa autorización judicial."
+        },
+        {
+          "id": "D",
+          "text": "Debe sustituir necesariamente la publicación por una notificación electrónica."
+        }
+      ],
+      "correct": "B",
+      "article": "46",
+      "explanation": "La indicación se publica en el diario oficial correspondiente; la comparecencia permite conocer el acto íntegro y dejar constancia de dicho conocimiento.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:proteccion-publicacion",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-09"
     }
   ],
   "visuals": [
