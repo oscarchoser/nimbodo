@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 24,
+  "revision": 25,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -2150,12 +2150,12 @@
     },
     {
       "id": "provisional:S-001.3-B28",
-      "revision": 2,
-      "front": "¿Vinculación por programas de Seguridad Social?",
+      "revision": 3,
+      "front": "¿A qué nivel se especifican los créditos del presupuesto de la Seguridad Social en su clasificación por programas?",
       "back": "Grupo de programas; acción protectora no contributiva y universal: programa.",
       "law": "Ley 47/2003",
       "article": "44.3",
-      "explanation": "Regla de clasificación por programas, no económica.",
+      "explanation": "Regla programática, no económica ni de competencia para autorizar transferencias. NO CONTRIBUYE / PROPIO recuerda la excepción del art. 44.3.",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "priority": "B",
@@ -2164,7 +2164,8 @@
       "answerList": [
         "Grupo de programas",
         "acción protectora no contributiva y universal: programa."
-      ]
+      ],
+      "mnemonic": "NO-CONTRIBUYE-PROPIO"
     },
     {
       "id": "provisional:S-001.3-B29",
@@ -4687,7 +4688,7 @@
     },
     {
       "id": "provisional:TEST-S001.3-D3-4",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Qué disponibilidades líquidas están expresamente exceptuadas de la facultad de requerir su ingreso en el Tesoro prevista en la LGP?",
       "options": [
         {
@@ -4710,13 +4711,17 @@
       "correct": "A",
       "law": "Ley 47/2003",
       "article": "45",
-      "explanation": "LGP art. 45. Exclusión expresa de esas dos procedencias.",
+      "explanation": "La exclusión afecta a la facultad de requerir el ingreso en el Tesoro, no a la declaración de no disponibilidad de transferencias.",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "origin": "generated",
       "priority": "B",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:liquidez-excepcion",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
     },
     {
       "id": "provisional:TEST-S001.3-D3-5",
@@ -4786,7 +4791,7 @@
     },
     {
       "id": "provisional:TEST-S001.3-D3-7",
-      "revision": 1,
+      "revision": 2,
       "statement": "Los créditos de la Seguridad Social destinados a la acción protectora en su modalidad no contributiva y universal se especificarán, por programas, a nivel de:",
       "options": [
         {
@@ -4808,14 +4813,18 @@
       ],
       "correct": "D",
       "law": "Ley 47/2003",
-      "article": "44",
-      "explanation": "LGP art. 44.3. Excepción al grupo de programas.",
+      "article": "44.3",
+      "explanation": "Regla general: grupo de programas; excepción: acción protectora no contributiva y universal, a nivel de programa. No confundir con clasificación económica.",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "origin": "generated",
       "priority": "B",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:ss-especificacion-programatica",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
     },
     {
       "id": "provisional:TEST-S001.3-D3-8",
