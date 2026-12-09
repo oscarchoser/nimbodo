@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 25,
+  "revision": 26,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -2827,8 +2827,8 @@
     },
     {
       "id": "provisional:S-002.1/discrepancia",
-      "revision": 2,
-      "front": "¿Quién resuelve una modificación presupuestaria remitida en discrepancia por informe negativo de Intervención Delegada?",
+      "revision": 3,
+      "front": "¿Quién acuerda o deniega una modificación presupuestaria de competencia del titular de un ministerio u organismo autónomo si la Intervención Delegada informa negativamente y el titular la remite en discrepancia?",
       "back": "Ministro de Hacienda, que puede acordarla o denegarla.",
       "law": "Ley 47/2003",
       "article": "62.2",
@@ -3027,6 +3027,234 @@
       "back": "Notificación infructuosa: anuncio obligatorio en el BOE. Publicación de actos: diario oficial correspondiente; en procedimientos selectivos y competitivos, medio fijado por la convocatoria para las sucesivas publicaciones.",
       "article": "44 y 45",
       "explanation": "Los medios complementarios no sustituyen al BOE. Las publicaciones sucesivas en lugares distintos del señalado en la convocatoria carecen de validez."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B01",
+      "revision": 1,
+      "front": "¿Qué es una generación de crédito y qué la diferencia de una transferencia presupuestaria?",
+      "back": "Incrementa créditos por determinados ingresos adicionales o no previstos; la transferencia redistribuye dotaciones existentes.",
+      "article": "52.1 y 53.1",
+      "explanation": "Recibir dinero no autoriza automáticamente a gastar más."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B02",
+      "revision": 1,
+      "front": "Si el presupuesto inicial preveía 200.000 € de ingresos aptos para generar crédito y se obtienen 250.000 €, ¿qué importe adicional es susceptible de generación?",
+      "back": "50.000 €.",
+      "article": "53.1",
+      "explanation": "La generación responde al exceso sobre la previsión inicial."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B03",
+      "revision": 1,
+      "front": "¿Cuáles son los seis supuestos de ingresos que habilitan una generación de crédito en el régimen general de la LGP?",
+      "back": "A: aportaciones conjuntas; B: ventas de bienes y prestación de servicios; C: enajenación de inmovilizado; D: reembolsos de préstamos; E: ingresos legalmente afectados; F: reintegros de pagos indebidos con cargo al presupuesto corriente.",
+      "article": "53.2",
+      "explanation": "Enumeración legal del régimen general."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B04",
+      "revision": 1,
+      "front": "¿Qué finalidad deben tener las aportaciones que habilitan una generación de crédito conforme al artículo 53.2.a LGP?",
+      "back": "Financiar conjuntamente gastos comprendidos por su naturaleza en los fines u objetivos de las entidades correspondientes.",
+      "article": "53.2.a",
+      "explanation": "Comprobar también los aportantes y receptores comprendidos en la norma."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B05",
+      "revision": 1,
+      "front": "¿A qué gastos pueden destinarse las generaciones de crédito por venta de bienes o prestación de servicios?",
+      "back": "A gastos de la misma naturaleza que los originados por adquirir o producir los bienes o prestar el servicio.",
+      "article": "53.4",
+      "explanation": "No basta con pertenecer a un mismo capítulo."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B06",
+      "revision": 1,
+      "front": "¿Qué restricción de destino tienen las generaciones de crédito por enajenación de inmovilizado?",
+      "back": "Solo créditos correspondientes a operaciones de la misma naturaleza económica.",
+      "article": "53.4",
+      "explanation": "Vender un edificio no habilita por esta vía a financiar suministros."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B07",
+      "revision": 1,
+      "front": "¿A qué se destina una generación de crédito derivada del reembolso de un préstamo?",
+      "back": "Exclusivamente a conceder nuevos préstamos.",
+      "article": "53.4",
+      "explanation": "El reembolso del principal no comprende los intereses."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B08",
+      "revision": 1,
+      "front": "¿Qué distingue a un ingreso legalmente afectado que habilita una generación de crédito?",
+      "back": "Su destino a una actuación determinada viene establecido por ley.",
+      "article": "27.3 y 53.2.e",
+      "explanation": "La decisión voluntaria de un ministro no constituye afectación legal."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B09",
+      "revision": 1,
+      "front": "¿Qué reintegros de pagos indebidos pueden originar generaciones de crédito conforme al artículo 53.2.f LGP?",
+      "back": "Los de pagos realizados con cargo a créditos del presupuesto corriente.",
+      "article": "53.2.f",
+      "explanation": "No basta con recibir el reintegro durante el ejercicio actual."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B10",
+      "revision": 1,
+      "front": "¿Cuándo puede realizarse ordinariamente una generación de crédito conforme a la LGP?",
+      "back": "Una vez producido el ingreso efectivo que la justifica, dentro del ejercicio.",
+      "article": "53.2–3",
+      "explanation": "Distinguir las excepciones de los apartados 3 y 5."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B11",
+      "revision": 1,
+      "front": "¿Cuándo puede generarse crédito antes del ingreso efectivo según el artículo 53.3 LGP?",
+      "back": "En organismos autónomos o Seguridad Social, por aportación del art. 53.2.a, con derecho reconocido o compromiso firme, e ingreso previsto en el propio ejercicio.",
+      "article": "53.3",
+      "explanation": "Requisitos acumulativos, salvo la alternativa derecho reconocido/compromiso firme. Anticipar el cobro no permite anticipar el ejercicio."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B12",
+      "revision": 1,
+      "front": "¿Cuándo pueden los ingresos del ejercicio anterior generar crédito en el ejercicio corriente?",
+      "back": "Excepcionalmente, si se realizaron efectivamente durante su último trimestre y cumplen los demás requisitos.",
+      "article": "53.5",
+      "explanation": "Octubre a diciembre, no plazo móvil de 90 días. No restringida a OA y SS."
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B13",
+      "revision": 1,
+      "front": "¿Qué generaciones de crédito reserva la LGP al ministro de Hacienda en el presupuesto del Estado?",
+      "back": "B: bienes y servicios; C: inmovilizado; E: ingresos afectados.",
+      "article": "62.1.b",
+      "explanation": "Régimen general.",
+      "mnemonic": "BCE"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B14",
+      "revision": 1,
+      "front": "¿Qué generaciones de crédito autoriza ordinariamente el ministro del departamento en el presupuesto del Estado?",
+      "back": "A: aportaciones; D: reembolsos de préstamos; F: reintegros, previo informe favorable de Intervención Delegada.",
+      "article": "63.1.b",
+      "explanation": "Complemento de BCE.",
+      "mnemonic": "BCE"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B15",
+      "revision": 1,
+      "front": "¿Qué generaciones de crédito puede autorizar ordinariamente el presidente o director de un organismo autónomo en su presupuesto?",
+      "back": "A, B, D, E y F. C corresponde al ministro de Hacienda.",
+      "article": "62.1.b y 63.2",
+      "explanation": "Todas salvo C, sin perjuicio de avocación ministerial.",
+      "mnemonic": "BCE"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/B16",
+      "revision": 1,
+      "front": "¿Qué generaciones de crédito puede autorizar ordinariamente el presidente o director de una entidad de la Seguridad Social en su presupuesto?",
+      "back": "Todas salvo C, que corresponde al ministro competente en Seguridad Social; particularidad ministerial de Sanidad para INGESA.",
+      "article": "63.1 y 63.3.a",
+      "explanation": "No confundir la competencia residual en OA y SS; sin perjuicio de avocación.",
+      "mnemonic": "BCE"
     }
   ],
   "questions": [
@@ -9075,6 +9303,339 @@
       "conceptId": "provisional:lpac:proteccion-publicacion",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P02",
+      "revision": 1,
+      "statement": "¿Cuál de los siguientes ingresos adicionales no constituye por sí mismo uno de los supuestos de generación del artículo 53.2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reembolso del principal de un préstamo."
+        },
+        {
+          "id": "B",
+          "text": "Enajenación de inmovilizado."
+        },
+        {
+          "id": "C",
+          "text": "Mayor recaudación de un impuesto no afectado legalmente."
+        },
+        {
+          "id": "D",
+          "text": "Aportación para financiar conjuntamente gastos."
+        }
+      ],
+      "correct": "C",
+      "article": "53.2",
+      "explanation": "la mayor recaudación ordinaria no es por sí sola uno de los supuestos del art. 53.2.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-ingresos",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P04",
+      "revision": 1,
+      "statement": "Un ministerio ha reconocido el derecho a cobrar una aportación para financiar conjuntamente una actividad. Existe compromiso firme y previsión de ingreso en el propio ejercicio, pero todavía no ha cobrado. ¿Qué procede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Puede generar crédito por existir un compromiso firme."
+        },
+        {
+          "id": "B",
+          "text": "Puede generarlo si Hacienda autoriza excepcionalmente la operación conforme al artículo 53.3."
+        },
+        {
+          "id": "C",
+          "text": "Puede generarlo porque el derecho ya está reconocido."
+        },
+        {
+          "id": "D",
+          "text": "Debe esperar a que se produzca el ingreso efectivo."
+        }
+      ],
+      "correct": "D",
+      "article": "53.3",
+      "explanation": "art. 53.3; anticipación restringida a OA y SS.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-anticipacion",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P05",
+      "revision": 1,
+      "statement": "Un OA dispone en marzo de un compromiso firme de aportación para financiar conjuntamente una actividad comprendida en sus fines. Está previsto cobrar en julio del mismo ejercicio. ¿Puede generar crédito antes del ingreso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, porque el compromiso debe formalizarse durante el último trimestre."
+        },
+        {
+          "id": "B",
+          "text": "Sí, aunque todavía no se haya reconocido el derecho de cobro."
+        },
+        {
+          "id": "C",
+          "text": "No, porque se exige simultáneamente compromiso firme y reconocimiento del derecho."
+        },
+        {
+          "id": "D",
+          "text": "Sí, pero únicamente si el ingreso se produce durante el último trimestre."
+        }
+      ],
+      "correct": "B",
+      "article": "53.3",
+      "explanation": "art. 53.3; derecho reconocido o compromiso firme, con ingreso previsto en el propio ejercicio.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-anticipacion",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P06",
+      "revision": 1,
+      "statement": "Un ministerio recibió efectivamente en noviembre del ejercicio anterior ingresos adicionales por enajenación de inmovilizado. ¿Podría generar crédito con ellos en el ejercicio corriente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, excepcionalmente, respetando los restantes requisitos legales."
+        },
+        {
+          "id": "B",
+          "text": "No, porque la excepción del último trimestre solo se aplica a OA y SS."
+        },
+        {
+          "id": "C",
+          "text": "No, porque la excepción solo comprende aportaciones conjuntas."
+        },
+        {
+          "id": "D",
+          "text": "Sí, pero puede destinarlo indistintamente a cualquier operación económica."
+        }
+      ],
+      "correct": "A",
+      "article": "53.5 y 53.4",
+      "explanation": "arts. 53.5 y 53.4; respetar destino de igual naturaleza económica.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-ultimo-trimestre",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P07",
+      "revision": 1,
+      "statement": "Una entidad recibe durante el ejercicio corriente la devolución de un pago indebido realizado con cargo al presupuesto del ejercicio anterior. ¿Puede generar crédito específicamente al amparo del art. 53.2.f?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, siempre que la devolución se produzca antes del cierre del ejercicio corriente."
+        },
+        {
+          "id": "B",
+          "text": "Sí, si lo autoriza el ministro de Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "No, salvo que el reintegro se produzca durante el último trimestre."
+        },
+        {
+          "id": "D",
+          "text": "No, porque el pago indebido no se efectuó con cargo al presupuesto corriente."
+        }
+      ],
+      "correct": "D",
+      "article": "53.2.f",
+      "explanation": "art. 53.2.f; importa el presupuesto al que se imputó el pago indebido.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-reintegros",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P08",
+      "revision": 1,
+      "statement": "Un ministerio obtiene ingresos adicionales legalmente afectados a una finalidad determinada. ¿Quién tiene competencia ordinaria para autorizar la generación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministro del departamento."
+        },
+        {
+          "id": "B",
+          "text": "Gobierno."
+        },
+        {
+          "id": "C",
+          "text": "Ministro de Hacienda."
+        },
+        {
+          "id": "D",
+          "text": "Subsecretario."
+        }
+      ],
+      "correct": "C",
+      "article": "62.1.b",
+      "explanation": "art. 62.1.b.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-competencia-estado",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P09",
+      "revision": 1,
+      "statement": "El director de un OA pretende autorizar una generación derivada de ingresos adicionales por venta de bienes. Estos se destinarán a gastos de la misma naturaleza que los originados por dicha venta. ¿Es competente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, dentro de las competencias atribuidas respecto de su propio presupuesto."
+        },
+        {
+          "id": "B",
+          "text": "No, corresponde necesariamente a Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "No, corresponde exclusivamente al ministro de adscripción."
+        },
+        {
+          "id": "D",
+          "text": "Sí, únicamente si el ingreso se realizó en el último trimestre del ejercicio anterior."
+        }
+      ],
+      "correct": "A",
+      "article": "63.2, 53.2.b y 53.4",
+      "explanation": "art. 63.2, en relación con art. 53.2.b y 53.4.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-competencia-oa",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P10",
+      "revision": 1,
+      "statement": "El INSS recibe ingresos adicionales por venta de un inmueble y pretende generar crédito para nuevas inversiones reales. ¿Quién debe autorizar ordinariamente la generación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Director del INSS."
+        },
+        {
+          "id": "B",
+          "text": "Ministro de Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "Gobierno."
+        },
+        {
+          "id": "D",
+          "text": "Ministro competente en materia de Seguridad Social."
+        }
+      ],
+      "correct": "D",
+      "article": "63.1, 63.3.a y 62.1.b",
+      "explanation": "arts. 63.1, 63.3.a y 62.1.b.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-competencia-ss",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/EF/P11",
+      "revision": 1,
+      "statement": "Intervención Delegada emite informe negativo sobre una generación cuya autorización corresponde al titular de un departamento. Este remite el expediente en discrepancia. ¿Quién acuerda o deniega la modificación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IGAE."
+        },
+        {
+          "id": "B",
+          "text": "Ministro de Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "Consejo de Ministros."
+        },
+        {
+          "id": "D",
+          "text": "Titular del departamento sin intervención adicional."
+        }
+      ],
+      "correct": "B",
+      "article": "62.2",
+      "explanation": "art. 62.2.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:discrepancia",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-09"
     }
   ],
   "visuals": [
@@ -11679,6 +12240,258 @@
           }
         ]
       }
+    },
+    {
+      "id": "provisional:S-002.3/F01",
+      "revision": 1,
+      "title": "Ingresos y destino",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "article": "53.1, 2 y 4",
+      "session": "S-002.3",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "path": "materials/visuals/S-002.3_F01.png",
+      "sourceFilename": "S-002.3_F01.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Ingresos y destino",
+        "norma": "Art. 53.1, 2 y 4 LGP",
+        "sesion": "S-002.3",
+        "ficha": "01",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Qué es una generación",
+            "filas": [
+              "Incrementa créditos por ingresos no previstos o superiores a la previsión inicial. No redistribuye crédito como una transferencia."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Seis ingresos habilitantes",
+            "anchos": [
+              0.45,
+              0.55
+            ],
+            "filas": [
+              [
+                "Ingreso",
+                "Destino / condición"
+              ],
+              [
+                "A. Aportaciones",
+                "Cofinanciar gastos propios de los fines de la entidad"
+              ],
+              [
+                "B. Bienes y servicios",
+                "Gastos de la misma naturaleza que los originados"
+              ],
+              [
+                "C. Inmovilizado",
+                "Operaciones de la misma naturaleza económica"
+              ],
+              [
+                "D. Reembolso de préstamos",
+                "Solo nuevos préstamos"
+              ],
+              [
+                "E. Ingresos afectados",
+                "Actuación determinada por ley"
+              ],
+              [
+                "F. Pagos indebidos",
+                "Pago con cargo al presupuesto corriente"
+              ]
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "Los intereses no son reembolso del principal. La mayor recaudación tributaria ordinaria no basta."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.3/F02",
+      "revision": 1,
+      "title": "Cuándo generar crédito",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "article": "53.3 y 5",
+      "session": "S-002.3",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "path": "materials/visuals/S-002.3_F02.png",
+      "sourceFilename": "S-002.3_F02.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Cuándo generar crédito",
+        "norma": "Art. 53.3 y 5 LGP",
+        "sesion": "S-002.3",
+        "ficha": "02",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Regla general",
+            "filas": [
+              "Ingreso efectivo en el ejercicio en que se genera."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Antes de cobrar: excepción restringida",
+            "filas": [
+              "Solo organismos autónomos y Seguridad Social.",
+              "Solo aportaciones conjuntas (A).",
+              "Derecho reconocido O compromiso firme.",
+              "Ingreso previsto en el propio ejercicio."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Ejemplos: generación en 2026",
+            "anchos": [
+              0.64,
+              0.36
+            ],
+            "filas": [
+              [
+                "Situación",
+                "¿Puede?"
+              ],
+              [
+                "OA: compromiso marzo; cobro julio 2026",
+                "Sí"
+              ],
+              [
+                "OA: compromiso octubre; cobro febrero 2027",
+                "No"
+              ],
+              [
+                "Ministerio: compromiso; cobro aún pendiente",
+                "No"
+              ],
+              [
+                "Ingreso apto cobrado noviembre 2025",
+                "Sí, excepcionalmente"
+              ],
+              [
+                "Ingreso cobrado septiembre 2025",
+                "No por esta excepción"
+              ]
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Dos reglas distintas",
+            "filas": [
+              "Anticipar el cobro no permite anticipar el ejercicio.",
+              "Último trimestre anterior: ingreso efectivo, no mero compromiso."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.3/F03",
+      "revision": 1,
+      "title": "Quién autoriza la generación",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "article": "62 y 63",
+      "session": "S-002.3",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "path": "materials/visuals/S-002.3_F03.png",
+      "sourceFilename": "S-002.3_F03.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "titulo": "Quién autoriza la generación",
+        "norma": "Arts. 62 y 63 LGP",
+        "sesion": "S-002.3",
+        "ficha": "03",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Reparto ordinario",
+            "anchos": [
+              0.37,
+              0.21,
+              0.21,
+              0.21
+            ],
+            "filas": [
+              [
+                "Ingreso",
+                "Estado",
+                "OA",
+                "SS"
+              ],
+              [
+                "A. Aportaciones",
+                "Ministro",
+                "Director",
+                "Director"
+              ],
+              [
+                "B. Bienes y servicios",
+                "Hacienda",
+                "Director",
+                "Director"
+              ],
+              [
+                "C. Inmovilizado",
+                "Hacienda",
+                "Hacienda",
+                "Ministro SS"
+              ],
+              [
+                "D. Préstamos",
+                "Ministro",
+                "Director",
+                "Director"
+              ],
+              [
+                "E. Afectados",
+                "Hacienda",
+                "Director",
+                "Director"
+              ],
+              [
+                "F. Pagos indebidos",
+                "Ministro",
+                "Director",
+                "Director"
+              ]
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "BCE",
+            "filas": [
+              "Estado: Hacienda autoriza B, C y E.",
+              "OA y SS: director autoriza todos salvo C."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Control y especialidades",
+            "filas": [
+              "Art. 63.1: informe previo favorable de Intervención Delegada.",
+              "Art. 62.2: discrepancia de ministerio u OA remitida a Hacienda: acuerda o deniega.",
+              "OA: avocación ministerial comunicada a DGP.",
+              "INGESA: competencia ministerial correspondiente de Sanidad."
+            ]
+          }
+        ]
+      }
     }
   ],
   "mnemonics": [
@@ -12205,6 +13018,21 @@
       "word": "40–41 / 42–43 / 44–46",
       "description": "Reglas generales / medios de notificación / comunicación pública.",
       "article": "40–46",
+      "type": "conceptual",
+      "status": "pending"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/M01",
+      "revision": 1,
+      "word": "BCE",
+      "description": "Hacienda se queda con el BCE: en el Estado, B bienes y servicios, C enajenación de inmovilizado y E ingresos afectados. Ministro del departamento A/D/F; directores OA y SS todos salvo C.",
+      "article": "62.1.b y 63",
       "type": "conceptual",
       "status": "pending"
     }
