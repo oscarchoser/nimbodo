@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 29,
+  "revision": 30,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -205,9 +205,9 @@
     },
     {
       "id": "provisional:UE-C-MCR",
-      "revision": 2,
-      "front": "¿Qué porcentajes de Estados y población exige la mayoría cualificada reforzada del Consejo de la UE cuando participan todos los Estados miembros?",
-      "back": "72 % de Estados y 65 % de población, sin propuesta de Comisión ni Alto Representante.",
+      "revision": 3,
+      "front": "¿Qué mínimos de Estados y población exige la mayoría cualificada reforzada del Consejo de la UE cuando participan los 27 Estados miembros?",
+      "back": "72 % de Estados (al menos 20 de 27) y 65 % de población.",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TFUE",
@@ -215,7 +215,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 238.2",
+      "explanation": "Ambos requisitos son acumulativos. Se aplica cuando no existe propuesta de la Comisión ni del Alto Representante; no confundir con participación parcial.",
       "mnemonic": "FAENA = 72 % de Estados; SAL = 65 % de población",
       "trainingStatus": "taught"
     },
@@ -306,9 +306,9 @@
     },
     {
       "id": "provisional:UE-COM-lista",
-      "revision": 3,
-      "front": "¿Quién adopta la lista de candidatos a comisarios europeos?",
-      "back": "Consejo, de común acuerdo con presidente electo.",
+      "revision": 4,
+      "front": "¿Quién adopta la lista de candidatos a comisarios ordinarios de la Comisión Europea?",
+      "back": "Consejo de la UE, de común acuerdo con el presidente electo de la Comisión.",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE",
@@ -316,7 +316,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 17.7",
+      "explanation": "Adoptar la lista no equivale a nombrar el colegio: el Consejo Europeo lo nombra tras la aprobación parlamentaria.",
       "trainingStatus": "taught"
     },
     {
@@ -355,9 +355,9 @@
     },
     {
       "id": "provisional:UE-COM-cese",
-      "revision": 2,
-      "front": "¿Qué institución puede cesar judicialmente a un comisario europeo y a instancia de quién?",
-      "back": "Tribunal de Justicia, a instancia del Consejo por mayoría simple o de la Comisión.",
+      "revision": 3,
+      "front": "¿Quién puede solicitar y quién declarar judicialmente el cese de un comisario europeo?",
+      "back": "Consejo de la UE por mayoría simple o Comisión Europea pueden instarlo; el Tribunal de Justicia puede declararlo.",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TFUE",
@@ -365,7 +365,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 247",
+      "explanation": "Por falta grave o incumplimiento de las condiciones necesarias para ejercer sus funciones. Distinguir de la dimisión exigida por el presidente de la Comisión y de la censura parlamentaria colectiva.",
       "trainingStatus": "taught"
     },
     {
@@ -623,9 +623,9 @@
     },
     {
       "id": "provisional:UE-BCE-nombramiento",
-      "revision": 3,
-      "front": "¿Quién nombra a los miembros del Comité Ejecutivo del Banco Central Europeo?",
-      "back": "Consejo Europeo por mayoría cualificada.",
+      "revision": 4,
+      "front": "¿Quién recomienda, quién es consultado y quién nombra a los miembros del Comité Ejecutivo del Banco Central Europeo?",
+      "back": "El Consejo de la UE recomienda; se consulta al Parlamento Europeo y al Consejo de Gobierno del BCE; el Consejo Europeo nombra por mayoría cualificada.",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TFUE",
@@ -633,7 +633,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 283.2",
+      "explanation": "El Parlamento es consultado: no aprueba ni nombra.",
       "trainingStatus": "taught"
     },
     {
@@ -683,9 +683,9 @@
     },
     {
       "id": "provisional:UE-TC-mandatos",
-      "revision": 3,
-      "front": "¿Cuánto duran los mandatos de los miembros y del presidente del Tribunal de Cuentas de la UE?",
-      "back": "Seis y tres años, renovables.",
+      "revision": 4,
+      "front": "¿Cuánto duran los mandatos de los miembros y del presidente del Tribunal de Cuentas de la UE y qué límites tienen sus renovaciones?",
+      "back": "Miembros: seis años; presidente: tres años. Ambos renovables, sin máximo de renovaciones establecido por el tratado.",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TFUE",
@@ -693,7 +693,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 286.2",
+      "explanation": "No confundir con los ocho años no renovables del Comité Ejecutivo del BCE ni con los dos años y medio renovables una sola vez del presidente del Consejo Europeo.",
       "trainingStatus": "taught"
     },
     {
@@ -3473,7 +3473,7 @@
   "questions": [
     {
       "id": "provisional:S-001.4-D0-P08",
-      "revision": 1,
+      "revision": 2,
       "statement": "Durante la constitución de la Comisión, ¿a quién corresponde adoptar la lista de candidatos a miembros distintos de su presidente, de común acuerdo con el presidente electo?",
       "options": [
         {
@@ -3499,7 +3499,7 @@
       "origin": "generated",
       "law": "TUE",
       "article": "17.7.",
-      "explanation": "TUE 17.7.",
+      "explanation": "El Consejo de la UE adopta la lista de común acuerdo con el presidente electo. El Alto Representante tiene procedimiento específico. No confundir con el nombramiento final del colegio por el Consejo Europeo.",
       "referenceStatus": "provisional",
       "priority": null
     },
@@ -9954,6 +9954,321 @@
       "origin": "generated",
       "conceptId": "provisional:lgp:generacion-competencia-estado",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P02",
+      "revision": 1,
+      "statement": "Un miembro ordinario de la Comisión Europea ha dejado de reunir las condiciones necesarias para ejercer sus funciones. ¿Quién puede declarar judicialmente su cese?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Tribunal de Justicia, a instancia del Consejo por mayoría simple o de la Comisión."
+        },
+        {
+          "id": "B",
+          "text": "El Tribunal de Justicia, a instancia del Consejo por mayoría cualificada o del Parlamento."
+        },
+        {
+          "id": "C",
+          "text": "El Tribunal General, a instancia del presidente de la Comisión."
+        },
+        {
+          "id": "D",
+          "text": "El Tribunal de Justicia, exclusivamente a instancia del Consejo Europeo."
+        }
+      ],
+      "correct": "A",
+      "article": "247",
+      "explanation": "El Tribunal de Justicia decide a instancia del Consejo por mayoría simple o de la Comisión.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:com-cese",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P03",
+      "revision": 1,
+      "statement": "Un miembro del Tribunal de Cuentas Europeo está próximo a finalizar su mandato. ¿Cuál de las siguientes afirmaciones es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Su mandato es de seis años y puede renovarse una sola vez."
+        },
+        {
+          "id": "B",
+          "text": "Su mandato es de ocho años y no es renovable."
+        },
+        {
+          "id": "C",
+          "text": "Su mandato es de cinco años y puede renovarse."
+        },
+        {
+          "id": "D",
+          "text": "Su mandato es de seis años y es renovable, sin que el tratado establezca un límite de renovaciones."
+        }
+      ],
+      "correct": "D",
+      "article": "286.2",
+      "explanation": "Seis años renovables; el tratado no fija máximo de renovaciones.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:tc-mandato",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P04",
+      "revision": 1,
+      "statement": "Una moción de censura contra la Comisión obtiene 390 votos favorables y 210 contrarios en un Parlamento Europeo compuesto por 720 miembros. ¿Qué sucede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se aprueba, porque los votos favorables representan la mayoría de los miembros."
+        },
+        {
+          "id": "B",
+          "text": "Se rechaza, porque no alcanza los dos tercios de los votos emitidos."
+        },
+        {
+          "id": "C",
+          "text": "Se rechaza, porque necesita dos tercios del total de miembros."
+        },
+        {
+          "id": "D",
+          "text": "Se aprueba, porque supera la mayoría absoluta de los votos emitidos."
+        }
+      ],
+      "correct": "B",
+      "article": "234",
+      "explanation": "Se necesitan 400 votos de los 600 emitidos y mayoría de miembros. 390 no alcanza el primer requisito.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:pe-censura",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P05",
+      "revision": 1,
+      "statement": "¿Cuál es la secuencia correcta para el nombramiento de los miembros del Comité Ejecutivo del BCE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recomendación de la Comisión, consulta al Parlamento y nombramiento por el Consejo."
+        },
+        {
+          "id": "B",
+          "text": "Recomendación del Consejo Europeo, consulta al Parlamento y nombramiento por el Consejo de Gobierno del BCE."
+        },
+        {
+          "id": "C",
+          "text": "Recomendación del Consejo, consulta al Parlamento y al Consejo de Gobierno del BCE, y nombramiento por el Consejo Europeo."
+        },
+        {
+          "id": "D",
+          "text": "Recomendación del Consejo, aprobación del Parlamento y nombramiento por la Comisión."
+        }
+      ],
+      "correct": "C",
+      "article": "283.2",
+      "explanation": "El Consejo Europeo efectúa el nombramiento por mayoría cualificada.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:bce-nombramiento",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P06",
+      "revision": 1,
+      "statement": "El Consejo de la UE debe pronunciarse por mayoría cualificada sobre una iniciativa que no procede de la Comisión ni del Alto Representante. Participan los 27 Estados miembros. ¿Qué apoyo permite adoptar la decisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 Estados que representan el 64 % de la población."
+        },
+        {
+          "id": "B",
+          "text": "19 Estados que representan el 78 % de la población."
+        },
+        {
+          "id": "C",
+          "text": "18 Estados que representan el 72 % de la población."
+        },
+        {
+          "id": "D",
+          "text": "21 Estados que representan el 66 % de la población."
+        }
+      ],
+      "correct": "D",
+      "article": "238.2",
+      "explanation": "Al menos 20 Estados y 65 % de población, acumulativamente.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-mcr",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P07",
+      "revision": 1,
+      "statement": "Señala la afirmación INCORRECTA respecto a los mandatos de los miembros de las siguientes instituciones y órganos de la UE.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los jueces del Tribunal de Justicia son nombrados por seis años y pueden ser nuevamente designados."
+        },
+        {
+          "id": "B",
+          "text": "Los miembros del Comité Ejecutivo del BCE son nombrados por ocho años y pueden renovar su mandato una vez."
+        },
+        {
+          "id": "C",
+          "text": "Los miembros del Tribunal de Cuentas son nombrados por seis años y su mandato es renovable."
+        },
+        {
+          "id": "D",
+          "text": "El presidente del Tribunal de Cuentas es elegido por sus miembros por tres años, con mandato renovable."
+        }
+      ],
+      "correct": "B",
+      "article": "253, 283.2 y 286.2",
+      "explanation": "El mandato de ocho años del Comité Ejecutivo del BCE no es renovable.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:mandatos-contraste",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P08",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones distingue correctamente la constitución de la Comisión Europea de la designación del Comité Ejecutivo del BCE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Europeo nombra al colegio de comisarios y a los miembros del Comité Ejecutivo del BCE."
+        },
+        {
+          "id": "B",
+          "text": "El Consejo nombra al colegio de comisarios y el Consejo Europeo a los miembros del Comité Ejecutivo del BCE."
+        },
+        {
+          "id": "C",
+          "text": "El Parlamento nombra al colegio de comisarios y el Consejo a los miembros del Comité Ejecutivo del BCE."
+        },
+        {
+          "id": "D",
+          "text": "El Consejo Europeo nombra al colegio de comisarios y el Parlamento a los miembros del Comité Ejecutivo del BCE."
+        }
+      ],
+      "correct": "A",
+      "article": "283.2 y TUE 17.7",
+      "explanation": "El Consejo Europeo efectúa ambos nombramientos por mayoría cualificada.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:nombramientos-contraste",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P09",
+      "revision": 1,
+      "statement": "Respecto al Tribunal de Justicia, órgano jurisdiccional de la Unión Europea distinto del Tribunal General, señala la afirmación correcta.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dispone de dos jueces por Estado miembro y once abogados generales."
+        },
+        {
+          "id": "B",
+          "text": "Dispone de un juez por Estado miembro y ocho abogados generales."
+        },
+        {
+          "id": "C",
+          "text": "Dispone de un juez y un abogado general por Estado miembro."
+        },
+        {
+          "id": "D",
+          "text": "Dispone de un juez por Estado miembro y once abogados generales."
+        }
+      ],
+      "correct": "D",
+      "article": "TUE 19.2, TFUE 252 y Decisión 2013/336/UE",
+      "explanation": "Un juez por Estado miembro y once abogados generales, composición confirmada por CURIA.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:tj-composicion",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-P10",
+      "revision": 1,
+      "statement": "En un Parlamento Europeo de 720 miembros se emiten 510 votos, de los que 360 son favorables a una moción de censura contra la Comisión. ¿Cuál es la consecuencia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La moción se aprueba porque supera los dos tercios de los votos emitidos."
+        },
+        {
+          "id": "B",
+          "text": "La moción se aprueba porque alcanza la mitad de los miembros del Parlamento."
+        },
+        {
+          "id": "C",
+          "text": "La moción se rechaza porque los votos favorables no representan la mayoría de los miembros del Parlamento."
+        },
+        {
+          "id": "D",
+          "text": "La moción se rechaza porque los votos favorables no alcanzan los dos tercios de los votos emitidos."
+        }
+      ],
+      "correct": "C",
+      "article": "234",
+      "explanation": "Alcanza los dos tercios de votos emitidos (340), pero no la mayoría de miembros (361).",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:pe-censura",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
     }
   ],
   "visuals": [
