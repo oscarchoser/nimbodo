@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 27,
+  "revision": 28,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -3086,12 +3086,12 @@
     },
     {
       "id": "provisional:S-002.1/SS-contributiva",
-      "revision": 2,
-      "front": "¿Qué requisito específico exige incrementar créditos de acción protectora no contributiva y universal con baja en contributiva?",
+      "revision": 3,
+      "front": "¿Qué requisito específico exige una transferencia que incrementa créditos de acción protectora no contributiva y universal de la Seguridad Social con baja en créditos de modalidad contributiva?",
       "back": "Informe favorable del Ministerio de Hacienda.",
       "law": "Ley 47/2003",
-      "article": "63.1",
-      "explanation": "No confundir informe con autorización.",
+      "article": "63.1 y 63.3.c",
+      "explanation": "Informe, no autorización automática. Es independiente de la restricción de minoración de créditos ampliables de Seguridad Social (art. 52.1.d): como regla general, solo para financiar otros ampliables. Ambos requisitos pueden concurrir.",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
@@ -3233,11 +3233,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B01",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué es una generación de crédito y qué la diferencia de una transferencia presupuestaria?",
       "back": "Incrementa créditos por determinados ingresos adicionales o no previstos; la transferencia redistribuye dotaciones existentes.",
       "article": "52.1 y 53.1",
-      "explanation": "Recibir dinero no autoriza automáticamente a gastar más.",
+      "explanation": "Recibir dinero no autoriza automáticamente a gastar más. Contraste identificativo: el suplemento dota adicionalmente un crédito insuficiente y no ampliable si concurren los requisitos legales (arts. 55–57 LGP). La formación detallada de suplementos queda pendiente.",
       "trainingStatus": "taught"
     },
     {
@@ -3353,11 +3353,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B09",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué reintegros de pagos indebidos pueden originar generaciones de crédito presupuestario?",
       "back": "Los de pagos realizados con cargo a créditos del presupuesto corriente.",
       "article": "53.2.f",
-      "explanation": "No basta con recibir el reintegro durante el ejercicio actual.",
+      "explanation": "Importa el presupuesto del que salió el dinero, no solamente el ejercicio en que vuelve. Ejemplo: devolución en 2026 de un pago indebido imputado a 2025: no permite generar crédito por esta vía.",
       "trainingStatus": "taught"
     },
     {
@@ -8413,7 +8413,7 @@
     },
     {
       "id": "provisional:S-002.1-final-P15",
-      "revision": 1,
+      "revision": 2,
       "statement": "Se pretende incrementar los créditos destinados a la acción protectora no contributiva y universal de la Seguridad Social con cargo a créditos de su modalidad contributiva. ¿Qué requisito específico establece la LGP?",
       "options": [
         {
@@ -8439,7 +8439,7 @@
       "origin": "generated",
       "law": "Ley 47/2003",
       "article": "63.1",
-      "explanation": "Informe favorable de Hacienda, no autorización automática.",
+      "explanation": "Informe favorable de Hacienda, no autorización automática. No confundir con la restricción independiente de minoración de ampliables del art. 52.1.d.",
       "referenceStatus": "provisional",
       "priority": "A",
       "sourceSession": "S-002.1"
@@ -9849,6 +9849,111 @@
       "conceptId": "provisional:lgp:discrepancia",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
       "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "provisional:S-002.3/D1/P04",
+      "revision": 1,
+      "statement": "Un organismo autónomo recibe en abril de 2026 el reintegro de un pago indebido que efectuó en diciembre de 2025 con cargo al presupuesto de aquel ejercicio. ¿Puede generar crédito en 2026 por el supuesto de reintegros de pagos indebidos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, porque el pago indebido se efectuó durante el último trimestre."
+        },
+        {
+          "id": "B",
+          "text": "Sí, porque el reintegro se ha recibido efectivamente en el ejercicio corriente."
+        },
+        {
+          "id": "C",
+          "text": "No, porque el pago indebido se efectuó con cargo al presupuesto anterior."
+        },
+        {
+          "id": "D",
+          "text": "Sí, siempre que lo autorice el ministro de Hacienda."
+        }
+      ],
+      "correct": "C",
+      "article": "53.2.f",
+      "explanation": "El presupuesto al que se imputó el pago indebido debe ser el corriente; no basta con cobrar el reintegro en este ejercicio. La excepción temporal del último trimestre no convierte un pago anterior en corriente.",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:generacion-reintegros",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-002.3/D1/P06",
+      "revision": 1,
+      "statement": "Un ministerio obtuvo efectivamente en octubre de 2025 ingresos adicionales legalmente afectados. Pretende generar crédito en 2026 para la finalidad establecida por ley. ¿Qué procede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Puede realizarse excepcionalmente y corresponde autorizarla a Hacienda."
+        },
+        {
+          "id": "B",
+          "text": "No puede realizarse porque el ingreso corresponde al ejercicio anterior."
+        },
+        {
+          "id": "C",
+          "text": "Puede realizarse, pero corresponde autorizarla al ministro del departamento."
+        },
+        {
+          "id": "D",
+          "text": "Solo podría realizarse si el receptor fuera un organismo autónomo."
+        }
+      ],
+      "correct": "A",
+      "article": "53.2.e, 53.5 y 62.1.b",
+      "explanation": "Excepción del último trimestre anterior, respetando los demás requisitos legales. Hacienda autoriza las generaciones por ingresos legalmente afectados en el Estado.",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:generacion-competencia-estado",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-002.3/D1/P10",
+      "revision": 1,
+      "statement": "Un ministerio obtiene efectivamente ingresos superiores a los previstos por la prestación de servicios. Necesita aumentar los créditos destinados a gastos de la misma naturaleza que los originados por dichos servicios. En el régimen general, ¿qué modificación procede y quién la autoriza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Transferencia de crédito autorizada por el ministro del departamento."
+        },
+        {
+          "id": "B",
+          "text": "Generación de crédito autorizada por Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "Suplemento de crédito autorizado por el ministro del departamento."
+        },
+        {
+          "id": "D",
+          "text": "Generación de crédito autorizada por el ministro del departamento."
+        }
+      ],
+      "correct": "B",
+      "article": "53.2.b, 53.4 y 62.1.b",
+      "explanation": "Generación por prestación de servicios, con destino de la misma naturaleza y competencia de Hacienda. No confundir con suplemento ni transferencia.",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:generacion-competencia-estado",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
     }
   ],
   "visuals": [
