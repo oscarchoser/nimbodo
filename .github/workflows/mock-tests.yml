@@ -8,6 +8,10 @@ on:
       - 'app-0.6.8.js'
       - 'app-0.6.9.js'
       - 'app-0.6.10.js'
+      - 'app-0.6.11.js'
+      - 'core-0.6.11.js'
+      - 'study-0.6.11.js'
+      - 'training-status.mjs'
       - 'core-0.6.10.js'
       - 'study-0.6.10.js'
       - 'core-0.6.9.js'
@@ -34,6 +38,10 @@ on:
       - 'app-0.6.8.js'
       - 'app-0.6.9.js'
       - 'app-0.6.10.js'
+      - 'app-0.6.11.js'
+      - 'core-0.6.11.js'
+      - 'study-0.6.11.js'
+      - 'training-status.mjs'
       - 'core-0.6.10.js'
       - 'study-0.6.10.js'
       - 'core-0.6.9.js'
@@ -63,5 +71,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --experimental-default-type=module --check app-0.6.10.js && node --experimental-default-type=module --check core-0.6.10.js && node --experimental-default-type=module --check study-0.6.10.js && node --check sw.js
+      - run: node --experimental-default-type=module --check app-0.6.11.js && node --experimental-default-type=module --check core-0.6.11.js && node --experimental-default-type=module --check study-0.6.11.js && node --check sw.js
       - run: node --test tests/*.test.mjs
