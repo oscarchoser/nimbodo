@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 30,
+  "revision": 31,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -205,19 +205,24 @@
     },
     {
       "id": "provisional:UE-C-MCR",
-      "revision": 3,
-      "front": "¿Qué mínimos de Estados y población exige la mayoría cualificada reforzada del Consejo de la UE cuando participan los 27 Estados miembros?",
-      "back": "72 % de Estados (al menos 20 de 27) y 65 % de población.",
+      "revision": 4,
+      "front": "Con los 27 Estados miembros, ¿cuántos Estados favorables se necesitan en el Consejo de la UE para la mayoría simple, la cualificada ordinaria y la cualificada reforzada?",
+      "back": "Simple: 14. Cualificada ordinaria: 15 (55 %). Cualificada reforzada: 20 (72 %). En ambas cualificadas se exige además al menos el 65 % de población.",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TFUE",
-      "article": "238.2",
+      "article": "TUE 16.4; TFUE 238.1–3",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "Ambos requisitos son acumulativos. Se aplica cuando no existe propuesta de la Comisión ni del Alto Representante; no confundir con participación parcial.",
+      "explanation": "Patrón auxiliar 14-15-20. La mayoría cualificada ordinaria opera cuando el Consejo actúa a propuesta de la Comisión o del Alto Representante; la reforzada, cuando no actúa a propuesta de ninguno de ellos. Requisitos acumulativos, sin perjuicio de la regla de minoría de bloqueo aplicable. No extrapolar al régimen de participación parcial.",
       "mnemonic": "FAENA = 72 % de Estados; SAL = 65 % de población",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "answerList": [
+        "Simple: 14 Estados.",
+        "Cualificada ordinaria: 15 Estados (55 %) y 65 % de población.",
+        "Cualificada reforzada: 20 Estados (72 %) y 65 % de población."
+      ]
     },
     {
       "id": "provisional:UE-C-bloqueo",
@@ -355,7 +360,7 @@
     },
     {
       "id": "provisional:UE-COM-cese",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Quién puede solicitar y quién declarar judicialmente el cese de un comisario europeo?",
       "back": "Consejo de la UE por mayoría simple o Comisión Europea pueden instarlo; el Tribunal de Justicia puede declararlo.",
       "block": "I",
@@ -365,7 +370,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "Por falta grave o incumplimiento de las condiciones necesarias para ejercer sus funciones. Distinguir de la dimisión exigida por el presidente de la Comisión y de la censura parlamentaria colectiva.",
+      "explanation": "Por falta grave o incumplimiento de las condiciones necesarias para ejercer sus funciones. Distinguir de la dimisión exigida por el presidente de la Comisión y de la censura parlamentaria colectiva. El Consejo necesita mayoría SIMPLE para instar el cese judicial; no mayoría cualificada. El Consejo solicita y el Tribunal de Justicia decide.",
       "trainingStatus": "taught"
     },
     {
@@ -3633,7 +3638,7 @@
     },
     {
       "id": "provisional:S-001.4-D3-P06",
-      "revision": 1,
+      "revision": 2,
       "statement": "Si el Consejo desea solicitar judicialmente el cese de un comisario por falta grave, ¿cómo debe actuar?",
       "options": [
         {
@@ -3659,9 +3664,10 @@
       "origin": "generated",
       "law": "TFUE",
       "article": "247.",
-      "explanation": "TFUE 247.",
+      "explanation": "El Consejo debe actuar por mayoría simple para instar el cese ante el Tribunal de Justicia. La Comisión también puede solicitarlo. No confundir mayoría simple con mayoría cualificada.",
       "referenceStatus": "provisional",
-      "priority": null
+      "priority": null,
+      "conceptId": "provisional:ue:com-cese"
     },
     {
       "id": "provisional:S-001.4-D3-P07",
@@ -10269,6 +10275,216 @@
       "origin": "generated",
       "conceptId": "provisional:ue:pe-censura",
       "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016E%2FTXT-20200301"
+    },
+    {
+      "id": "provisional:S-001.4-D7-MICRO-P01",
+      "revision": 1,
+      "statement": "En el procedimiento de designación de los miembros del Comité Ejecutivo del BCE, ¿qué papel desempeña el Parlamento Europeo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elige a los candidatos propuestos por el Consejo."
+        },
+        {
+          "id": "B",
+          "text": "Aprueba la lista de candidatos antes de su nombramiento."
+        },
+        {
+          "id": "C",
+          "text": "Es consultado antes del nombramiento."
+        },
+        {
+          "id": "D",
+          "text": "Recomienda los candidatos al Consejo Europeo."
+        }
+      ],
+      "correct": "C",
+      "article": "283.2",
+      "explanation": "El Parlamento Europeo es consultado; el Consejo recomienda y el Consejo Europeo nombra.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7 MICROTEST",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:bce-nombramiento",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-001.4-D7-MICRO-P02",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones sobre la constitución de la Comisión Europea es INCORRECTA?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Europeo propone al candidato a presidente."
+        },
+        {
+          "id": "B",
+          "text": "El Consejo adopta la lista de los demás candidatos de común acuerdo con el presidente electo."
+        },
+        {
+          "id": "C",
+          "text": "El Parlamento somete al colegio a un voto de aprobación."
+        },
+        {
+          "id": "D",
+          "text": "El Consejo efectúa el nombramiento definitivo de la Comisión."
+        }
+      ],
+      "correct": "D",
+      "article": "17.7",
+      "explanation": "El nombramiento definitivo corresponde al Consejo Europeo.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7 MICROTEST",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:com-nombramiento",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-001.4-D7-MICRO-P05",
+      "revision": 1,
+      "statement": "Un miembro del Tribunal de Cuentas de la Unión Europea ha ejercido dos mandatos completos consecutivos. Según el TFUE, ¿podría ser nombrado para un tercer mandato?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, porque el mandato únicamente puede renovarse una vez."
+        },
+        {
+          "id": "B",
+          "text": "Sí, pero solo si ha transcurrido un mandato desde su último cese."
+        },
+        {
+          "id": "C",
+          "text": "Sí, porque el tratado no establece un máximo de renovaciones."
+        },
+        {
+          "id": "D",
+          "text": "No, porque el límite total de permanencia es de doce años."
+        }
+      ],
+      "correct": "C",
+      "article": "286.2",
+      "explanation": "El mandato de seis años es renovable sin máximo de renovaciones fijado por el tratado.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7 MICROTEST",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:tc-mandato",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-001.4-D7-MICRO-P06",
+      "revision": 1,
+      "statement": "El Consejo de la UE debe adoptar por mayoría cualificada una decisión que no procede de una propuesta de la Comisión ni del Alto Representante. Participan los 27 Estados miembros. ¿Cuál es el número mínimo de Estados favorables si se cumple el requisito de población?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 Estados."
+        },
+        {
+          "id": "B",
+          "text": "18 Estados."
+        },
+        {
+          "id": "C",
+          "text": "19 Estados."
+        },
+        {
+          "id": "D",
+          "text": "20 Estados."
+        }
+      ],
+      "correct": "D",
+      "article": "238.2",
+      "explanation": "El 72 % de 27 equivale a 19,44; se necesitan al menos 20 Estados.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7 MICROTEST",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-mcr",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-001.4-D7-MICRO-P07",
+      "revision": 1,
+      "statement": "En el Consejo de la UE, 17 de los 27 Estados miembros, que representan el 68 % de la población, votan a favor de una decisión. ¿En qué supuesto sería suficiente este apoyo, aplicando las reglas de mayoría cualificada con participación de todos los Estados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En la mayoría ordinaria, pero no en la reforzada."
+        },
+        {
+          "id": "B",
+          "text": "En ambas mayorías."
+        },
+        {
+          "id": "C",
+          "text": "En la mayoría reforzada, pero no en la ordinaria."
+        },
+        {
+          "id": "D",
+          "text": "En ninguna de las dos."
+        }
+      ],
+      "correct": "A",
+      "article": "TUE 16.4 y TFUE 238.2",
+      "explanation": "Supera los mínimos ordinarios, pero no alcanza los 20 Estados exigidos en el régimen reforzado.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7 MICROTEST",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-mcr",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-001.4-D7-MICRO-P08",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes relaciones entre órgano competente y nombramiento de miembros de instituciones de la UE es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consejo Europeo — miembros del Tribunal de Cuentas."
+        },
+        {
+          "id": "B",
+          "text": "Consejo Europeo — miembros del Comité Ejecutivo del BCE."
+        },
+        {
+          "id": "C",
+          "text": "Consejo — jueces del Tribunal de Justicia."
+        },
+        {
+          "id": "D",
+          "text": "Parlamento Europeo — colegio de comisarios."
+        }
+      ],
+      "correct": "B",
+      "article": "283.2",
+      "explanation": "El Consejo Europeo nombra a los miembros del Comité Ejecutivo del BCE.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+7 MICROTEST",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:nombramientos-contraste",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es"
     }
   ],
   "visuals": [
