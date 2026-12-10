@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": 26,
+  "revision": 27,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién compone el Consejo Europeo?",
       "back": "Jefes de Estado o Gobierno, su presidente y presidente de la Comisión.",
       "block": "I",
@@ -20,11 +20,12 @@
         "Jefes de Estado o Gobierno",
         "Su presidente",
         "Presidente de la Comisión."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-CE-AR",
-      "revision": 2,
+      "revision": 3,
       "front": "¿El Alto Representante de la Unión es miembro del Consejo Europeo?",
       "back": "No; participa en los trabajos.",
       "block": "I",
@@ -34,11 +35,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 15.2"
+      "explanation": "TUE 15.2",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-CE-función",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué función tiene el Consejo Europeo?",
       "back": "Impulso y orientación política general. No legisla.",
       "block": "I",
@@ -48,11 +50,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 15.1"
+      "explanation": "TUE 15.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-CE-reuniones",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Con qué frecuencia se reúne ordinariamente el Consejo Europeo?",
       "back": "Dos veces por semestre.",
       "block": "I",
@@ -63,11 +66,12 @@
       "sourceSession": "S-001.4",
       "priority": null,
       "explanation": "TUE 15.3",
-      "mnemonic": "Cuatro estaciones: dos reuniones por semestre"
+      "mnemonic": "Cuatro estaciones: dos reuniones por semestre",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-CE-presidente",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cómo se elige al presidente del Consejo Europeo y cuánto dura su mandato?",
       "back": "Consejo Europeo, mayoría cualificada, 2,5 años renovables una vez.",
       "block": "I",
@@ -82,11 +86,12 @@
         "Consejo Europeo",
         "Mayoría cualificada",
         "2,5 años renovables una vez."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-CE-voto",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué miembros del Consejo Europeo no participan en sus votaciones?",
       "back": "Su presidente y el presidente de la Comisión.",
       "block": "I",
@@ -96,11 +101,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 235"
+      "explanation": "TFUE 235",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-CE-mayoría",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es la regla general de decisión del Consejo Europeo?",
       "back": "Consenso.",
       "block": "I",
@@ -110,11 +116,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 15.4"
+      "explanation": "TUE 15.4",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-C-función",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué funciones comparte el Consejo de la Unión Europea con el Parlamento Europeo?",
       "back": "Legislativa y presupuestaria.",
       "block": "I",
@@ -128,11 +135,12 @@
       "answerList": [
         "Legislativa",
         "Presupuestaria."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-C-presidencia",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuánto dura la presidencia rotatoria de las formaciones del Consejo de la UE?",
       "back": "Seis meses.",
       "block": "I",
@@ -142,11 +150,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 16.9 y decisiones de presidencia"
+      "explanation": "TUE 16.9 y decisiones de presidencia",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-C-exteriores",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién preside la formación de Asuntos Exteriores del Consejo de la UE?",
       "back": "Alto Representante.",
       "block": "I",
@@ -156,12 +165,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 18.3"
+      "explanation": "TUE 18.3",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-C-COREPER",
-      "revision": 1,
-      "front": "¿Qué hace COREPER?",
+      "revision": 2,
+      "front": "¿Qué función desempeña el Comité de Representantes Permanentes (COREPER) en el Consejo de la Unión Europea?",
       "back": "Prepara los trabajos del Consejo.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -170,12 +180,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 240"
+      "explanation": "TFUE 240",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-C-MC",
-      "revision": 2,
-      "front": "¿Mayoría cualificada ordinaria del Consejo (todos los Estados participan)?",
+      "revision": 3,
+      "front": "¿Qué porcentajes de Estados y población exige la mayoría cualificada ordinaria del Consejo de la UE cuando participan todos los Estados miembros?",
       "back": "55 % de Estados, mínimo 15, y 65 % de población.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -189,12 +200,13 @@
       "answerList": [
         "55 % de Estados, mínimo 15",
         "65 % de población."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-C-MCR",
-      "revision": 1,
-      "front": "¿Mayoría cualificada reforzada del Consejo cuando participan todos los Estados?",
+      "revision": 2,
+      "front": "¿Qué porcentajes de Estados y población exige la mayoría cualificada reforzada del Consejo de la UE cuando participan todos los Estados miembros?",
       "back": "72 % de Estados y 65 % de población, sin propuesta de Comisión ni Alto Representante.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -204,11 +216,12 @@
       "sourceSession": "S-001.4",
       "priority": null,
       "explanation": "TFUE 238.2",
-      "mnemonic": "FAENA = 72 % de Estados; SAL = 65 % de población"
+      "mnemonic": "FAENA = 72 % de Estados; SAL = 65 % de población",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-C-bloqueo",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué requisitos tiene la minoría de bloqueo por población en el Consejo de la UE?",
       "back": "Al menos cuatro Estados y más del 35 % de población.",
       "block": "I",
@@ -218,11 +231,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 16.4"
+      "explanation": "TUE 16.4",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-C-abstención",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Impide una abstención adoptar una decisión unánime en el Consejo de la UE?",
       "back": "No, si el miembro está presente o representado.",
       "block": "I",
@@ -232,12 +246,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 238.4"
+      "explanation": "TFUE 238.4",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-COM-funciones",
-      "revision": 2,
-      "front": "¿Funciones esenciales de la Comisión?",
+      "revision": 3,
+      "front": "¿Cuáles son las funciones esenciales de la Comisión Europea?",
       "back": "Propone, ejecuta el presupuesto, gestiona programas y vigila el Derecho.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -252,12 +267,13 @@
         "Ejecuta el presupuesto",
         "Gestiona programas",
         "Vigila el Derecho."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-COM-mandato",
-      "revision": 1,
-      "front": "¿Mandato de la Comisión?",
+      "revision": 2,
+      "front": "¿Cuánto dura el mandato de la Comisión Europea?",
       "back": "Cinco años.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -266,11 +282,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 17.3"
+      "explanation": "TUE 17.3",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-COM-presidente",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Quién propone y quién elige al presidente de la Comisión Europea?",
       "back": "Consejo Europeo por mayoría cualificada; Parlamento por mayoría de miembros.",
       "block": "I",
@@ -284,11 +301,12 @@
       "answerList": [
         "Consejo Europeo por mayoría cualificada",
         "Parlamento por mayoría de miembros."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-COM-lista",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién adopta la lista de candidatos a comisarios europeos?",
       "back": "Consejo, de común acuerdo con presidente electo.",
       "block": "I",
@@ -298,11 +316,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 17.7"
+      "explanation": "TUE 17.7",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-COM-colegio",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Quién aprueba y quién nombra a la Comisión Europea como colegio?",
       "back": "Parlamento aprueba; Consejo Europeo nombra por mayoría cualificada.",
       "block": "I",
@@ -316,11 +335,12 @@
       "answerList": [
         "Parlamento aprueba",
         "Consejo Europeo nombra por mayoría cualificada."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-COM-vicepresidentes",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién nombra a los vicepresidentes ordinarios de la Comisión Europea?",
       "back": "Presidente de la Comisión.",
       "block": "I",
@@ -330,12 +350,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 17.6"
+      "explanation": "TUE 17.6",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-COM-cese",
-      "revision": 1,
-      "front": "¿Quién puede cesar judicialmente a un comisario?",
+      "revision": 2,
+      "front": "¿Qué institución puede cesar judicialmente a un comisario europeo y a instancia de quién?",
       "back": "Tribunal de Justicia, a instancia del Consejo por mayoría simple o de la Comisión.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -344,12 +365,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 247"
+      "explanation": "TFUE 247",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-COM-acuerdos",
-      "revision": 1,
-      "front": "¿Cómo adopta acuerdos la Comisión?",
+      "revision": 2,
+      "front": "¿Con qué mayoría adopta acuerdos la Comisión Europea?",
       "back": "Mayoría de sus miembros.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -358,11 +380,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 250"
+      "explanation": "TFUE 250",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-PE-general",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es la mayoría general para adoptar acuerdos en el Parlamento Europeo?",
       "back": "Mayoría de votos emitidos.",
       "block": "I",
@@ -372,11 +395,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 231"
+      "explanation": "TFUE 231",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-PE-censura",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué mayoría exige el Parlamento Europeo para aprobar una moción de censura contra la Comisión?",
       "back": "Dos tercios de votos emitidos y mayoría de miembros.",
       "block": "I",
@@ -390,11 +414,12 @@
       "answerList": [
         "Dos tercios de votos emitidos",
         "Mayoría de miembros."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-PE-límites",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuáles son los límites de composición del Parlamento Europeo establecidos en el TUE?",
       "back": "750 más presidente; mínimo 6 y máximo 96 por Estado.",
       "block": "I",
@@ -408,12 +433,13 @@
       "answerList": [
         "750 más presidente",
         "Mínimo 6 y máximo 96 por Estado."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-PE-mandato",
-      "revision": 1,
-      "front": "¿Mandato de eurodiputados?",
+      "revision": 2,
+      "front": "¿Cuánto dura el mandato de los diputados del Parlamento Europeo?",
       "back": "Cinco años.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -422,11 +448,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 14.3"
+      "explanation": "TUE 14.3",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-PLO-conciliación",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuándo interviene la conciliación en el procedimiento legislativo ordinario de la UE?",
       "back": "Después de segunda lectura y antes de tercera, si procede.",
       "block": "I",
@@ -436,11 +463,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 294"
+      "explanation": "TFUE 294",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-PLO-firma",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién firma los actos adoptados mediante el procedimiento legislativo ordinario de la UE?",
       "back": "Presidentes del Parlamento y del Consejo.",
       "block": "I",
@@ -450,12 +478,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 297"
+      "explanation": "TFUE 297",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TJ-jueces",
-      "revision": 1,
-      "front": "¿Composición del Tribunal de Justicia?",
+      "revision": 2,
+      "front": "¿Cómo se compone el Tribunal de Justicia de la Unión Europea en cuanto a jueces?",
       "back": "Un juez por Estado; actualmente 27.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -464,11 +493,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 19.2"
+      "explanation": "TUE 19.2",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TJ-AG",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuántos abogados generales tiene el Tribunal de Justicia de la Unión Europea?",
       "back": "Once.",
       "block": "I",
@@ -478,12 +508,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 252 y Decisión 2013/336/UE"
+      "explanation": "TFUE 252 y Decisión 2013/336/UE",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TG-jueces",
-      "revision": 1,
-      "front": "¿Composición del Tribunal General?",
+      "revision": 2,
+      "front": "¿Cuántos jueces corresponden a cada Estado miembro en el Tribunal General de la Unión Europea?",
       "back": "Dos jueces por Estado; 54 puestos.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -492,11 +523,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "Protocolo 3, art. 48"
+      "explanation": "Protocolo 3, art. 48",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TJ-nombramiento",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién nombra a los jueces y abogados generales del Tribunal de Justicia de la UE?",
       "back": "Gobiernos de los Estados miembros de común acuerdo.",
       "block": "I",
@@ -506,11 +538,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 253–254"
+      "explanation": "TFUE 253–254",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TJ-comité",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuántos miembros tiene el comité que evalúa la idoneidad de los candidatos a jueces y abogados generales de la UE?",
       "back": "Siete; uno propuesto por Parlamento.",
       "block": "I",
@@ -520,12 +553,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 255"
+      "explanation": "TFUE 255",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TJ-mandatos",
-      "revision": 1,
-      "front": "¿Duración del mandato de jueces y abogados generales y del presidente del Tribunal de Justicia?",
+      "revision": 2,
+      "front": "¿Cuánto duran los mandatos de jueces, abogados generales y presidente del Tribunal de Justicia de la UE? ¿Son renovables?",
       "back": "Seis años para jueces y abogados generales; tres para el presidente del Tribunal de Justicia. Renovables.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -534,12 +568,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 253–254"
+      "explanation": "TFUE 253–254",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-SEBC-objetivo",
-      "revision": 1,
-      "front": "¿Objetivo principal del SEBC?",
+      "revision": 2,
+      "front": "¿Cuál es el objetivo principal del Sistema Europeo de Bancos Centrales (SEBC)?",
       "back": "Estabilidad de precios.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -548,12 +583,13 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 127.1"
+      "explanation": "TFUE 127.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-SEBC-diferencia",
-      "revision": 1,
-      "front": "¿SEBC frente a Eurosistema?",
+      "revision": 2,
+      "front": "¿Qué diferencia existe entre el Sistema Europeo de Bancos Centrales (SEBC) y el Eurosistema?",
       "back": "Todos los bancos centrales nacionales de la UE frente a los de Estados del euro; ambos incluyen BCE.",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -562,11 +598,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 282"
+      "explanation": "TFUE 282",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-BCE-CE",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cómo se compone el Comité Ejecutivo del Banco Central Europeo?",
       "back": "Presidente, vicepresidente y cuatro miembros.",
       "block": "I",
@@ -581,11 +618,12 @@
         "Presidente",
         "Vicepresidente",
         "Cuatro miembros."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-BCE-nombramiento",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién nombra a los miembros del Comité Ejecutivo del Banco Central Europeo?",
       "back": "Consejo Europeo por mayoría cualificada.",
       "block": "I",
@@ -595,11 +633,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 283.2"
+      "explanation": "TFUE 283.2",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-BCE-mandato",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuánto dura el mandato de los miembros del Comité Ejecutivo del Banco Central Europeo y es renovable?",
       "back": "Ocho años no renovables.",
       "block": "I",
@@ -609,11 +648,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 283.2"
+      "explanation": "TFUE 283.2",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TC-función",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué función desempeña el Tribunal de Cuentas de la Unión Europea?",
       "back": "Fiscalización externa de ingresos y gastos.",
       "block": "I",
@@ -623,11 +663,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 285–287"
+      "explanation": "TFUE 285–287",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TC-nombramiento",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién nombra a los miembros del Tribunal de Cuentas de la Unión Europea?",
       "back": "Consejo, previa consulta al Parlamento.",
       "block": "I",
@@ -637,11 +678,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 286.2"
+      "explanation": "TFUE 286.2",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TC-mandatos",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuánto duran los mandatos de los miembros y del presidente del Tribunal de Cuentas de la UE?",
       "back": "Seis y tres años, renovables.",
       "block": "I",
@@ -651,11 +693,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 286.2"
+      "explanation": "TFUE 286.2",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T01",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué diferencia existe entre publicidad activa y derecho de acceso?",
       "back": "La publicidad activa implica publicar sin solicitud previa; el derecho de acceso permite solicitar información pública.",
       "law": "Ley 19/2013",
@@ -665,12 +708,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T02",
-      "revision": 2,
-      "front": "¿Qué obligaciones generales tienen los sujetos del artículo 2 de la Ley de Transparencia?",
+      "revision": 3,
+      "front": "¿Qué dos grandes obligaciones de transparencia tienen las Administraciones públicas y demás sujetos sometidos al régimen general del título I de la Ley de Transparencia?",
       "back": "Publicidad activa y tramitación de solicitudes de acceso.",
       "law": "Ley 19/2013",
       "article": "Art. 2 y título I.",
@@ -680,11 +724,12 @@
       "priority": "B",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.5",
-      "mnemonic": "Publicar y responder."
+      "mnemonic": "Publicar y responder.",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T03",
-      "revision": 1,
+      "revision": 2,
       "front": "¿A qué obligaciones están sometidos partidos políticos, sindicatos y organizaciones empresariales por su propia condición?",
       "back": "Publicidad activa.",
       "law": "Ley 19/2013",
@@ -695,12 +740,13 @@
       "priority": "B",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.5",
-      "mnemonic": "Publicar, no suministrar únicamente."
+      "mnemonic": "Publicar, no suministrar únicamente.",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T04",
-      "revision": 2,
-      "front": "¿Qué obligación tienen los sujetos del artículo 4 de la Ley de Transparencia?",
+      "revision": 3,
+      "front": "¿Qué obligación de suministro de información establece la Ley de Transparencia para quienes prestan servicios públicos o ejercen potestades administrativas y para los adjudicatarios de contratos públicos?",
       "back": "Suministrar información necesaria a la Administración correspondiente, previo requerimiento. Los adjudicatarios quedan obligados en los términos del contrato.",
       "law": "Ley 19/2013",
       "article": "Art. 4.",
@@ -709,11 +755,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T05",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué umbrales de ayudas públicas determinan la obligación de publicidad activa de una entidad privada?",
       "back": "Más de 100.000 euros en un año, o al menos el 40 % de ingresos anuales y un mínimo de 5.000 euros.",
       "law": "Ley 19/2013",
@@ -724,12 +771,13 @@
       "priority": "B",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.5",
-      "mnemonic": "Dos puertas."
+      "mnemonic": "Dos puertas.",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T06",
-      "revision": 2,
-      "front": "¿Qué porcentaje de participación pública incluye a una sociedad mercantil en el ámbito del artículo 2 de la Ley de Transparencia?",
+      "revision": 3,
+      "front": "¿Qué porcentaje de participación pública directa o indirecta determina que una sociedad mercantil quede sometida al régimen general de transparencia?",
       "back": "Superior al 50 %, directa o indirectamente.",
       "law": "Ley 19/2013",
       "article": "Art. 2.1.g.",
@@ -738,12 +786,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T07",
-      "revision": 2,
-      "front": "¿Respecto de qué actividades quedan sometidos a la Ley de Transparencia los órganos constitucionales del artículo 2.1.f?",
+      "revision": 3,
+      "front": "¿Respecto de qué actividades quedan sometidos a la Ley de Transparencia los órganos constitucionales incluidos en su ámbito de aplicación?",
       "back": "Actividades sujetas a derecho administrativo.",
       "law": "Ley 19/2013",
       "article": "Art. 2.1.f.",
@@ -752,11 +801,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T08",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuáles son las tres grandes categorías tradicionales de publicidad activa?",
       "back": "Institucional, organizativa y de planificación; relevancia jurídica; económica, presupuestaria y estadística.",
       "law": "Ley 19/2013",
@@ -771,11 +821,12 @@
         "Institucional, organizativa y de planificación",
         "Relevancia jurídica",
         "Económica, presupuestaria y estadística."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T09",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué categoría de publicidad activa se incluyen las retribuciones e indemnizaciones de altos cargos?",
       "back": "Información económica, presupuestaria y estadística.",
       "law": "Ley 19/2013",
@@ -786,11 +837,12 @@
       "priority": "B",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.5",
-      "mnemonic": "Quién es, institucional; cuánto cobra, económica."
+      "mnemonic": "Quién es, institucional; cuánto cobra, económica.",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T10",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Es obligatorio publicar toda la información activa en formatos reutilizables?",
       "back": "No. La ley establece su utilización preferente.",
       "law": "Ley 19/2013",
@@ -800,11 +852,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T11",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Con qué periodicidad puede publicarse la información sobre contratos menores?",
       "back": "Trimestralmente.",
       "law": "Ley 19/2013",
@@ -814,11 +867,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T12",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué calificación recibe el incumplimiento reiterado de las obligaciones de publicidad activa?",
       "back": "Infracción grave a efectos del régimen disciplinario correspondiente.",
       "law": "Ley 19/2013",
@@ -828,11 +882,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T13",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién controla el cumplimiento de las obligaciones de publicidad activa de la AGE?",
       "back": "Consejo de Transparencia y Buen Gobierno.",
       "law": "Ley 19/2013",
@@ -842,11 +897,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T14",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué información adicional incluirá el Portal de la Transparencia?",
       "back": "Información de la AGE cuyo acceso se solicite con mayor frecuencia, en los términos reglamentariamente establecidos.",
       "law": "Ley 19/2013",
@@ -856,11 +912,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T15",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuáles son los principios técnicos del Portal de la Transparencia?",
       "back": "Accesibilidad, interoperabilidad y reutilización.",
       "law": "Ley 19/2013",
@@ -875,11 +932,12 @@
         "Accesibilidad",
         "Interoperabilidad",
         "Reutilización."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T16",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién puede ejercer el derecho de acceso y necesita motivar la solicitud?",
       "back": "Todas las personas; no es obligatorio motivarla.",
       "law": "Ley 19/2013",
@@ -889,11 +947,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T17",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué se considera información pública?",
       "back": "Contenidos o documentos que obren en poder de sujetos incluidos en la ley y hayan sido elaborados o adquiridos en el ejercicio de sus funciones, cualquiera que sea su formato o soporte.",
       "law": "Ley 19/2013",
@@ -903,11 +962,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T18",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué normativa regula el acceso de un interesado a documentos de su procedimiento en curso?",
       "back": "La normativa reguladora del procedimiento correspondiente.",
       "law": "Ley 19/2013",
@@ -917,11 +977,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T19",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cómo deben aplicarse los límites al derecho de acceso?",
       "back": "De manera justificada y proporcionada, atendiendo a las circunstancias concretas y especialmente a la concurrencia de un interés público o privado superior que justifique el acceso.",
       "law": "Ley 19/2013",
@@ -931,11 +992,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T20",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuándo procede conceder acceso parcial a información pública conforme a la Ley de Transparencia?",
       "back": "Cuando un límite del artículo 14 solo afecta a parte de la información, salvo que el resultado quede distorsionado o carezca de sentido. Debe informarse de la omisión.",
       "law": "Ley 19/2013",
@@ -945,11 +1007,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T21",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuál es la regla general para acceder a datos meramente identificativos relacionados con la actividad pública?",
       "back": "Conceder el acceso salvo que prevalezcan la protección de datos personales u otros derechos constitucionalmente protegidos.",
       "law": "Ley 19/2013",
@@ -959,11 +1022,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T22",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué exige la Ley de Transparencia para conceder acceso a información pública con datos de ideología, afiliación sindical, religión y creencias?",
       "back": "Consentimiento expreso y por escrito, salvo que el afectado los haya hecho manifiestamente públicos antes de la solicitud.",
       "law": "Ley 19/2013",
@@ -973,11 +1037,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T23",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué exige la Ley de Transparencia para conceder acceso a información pública con datos de salud no disociados?",
       "back": "Consentimiento expreso del afectado o amparo en norma con rango de ley.",
       "law": "Ley 19/2013",
@@ -987,12 +1052,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T24",
-      "revision": 2,
-      "front": "¿Qué efecto tiene la disociación de datos personales en el régimen de acceso a información pública del artículo 15 de la Ley de Transparencia?",
+      "revision": 3,
+      "front": "¿Qué efecto tiene anonimizar los datos personales de la información solicitada de modo que no pueda identificarse a las personas afectadas?",
       "back": "No resultan aplicables las restricciones de los apartados anteriores del artículo 15.",
       "law": "Ley 19/2013",
       "article": "Art. 15.4.",
@@ -1001,11 +1067,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T25",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuáles son las causas de inadmisión de solicitudes de acceso a información pública?",
       "back": "Información en elaboración o publicación general pendiente; auxiliar o de apoyo; necesidad de reelaboración; órgano sin información y competente desconocido; solicitudes manifiestamente repetitivas o abusivas no justificadas por la finalidad de transparencia.",
       "law": "Ley 19/2013",
@@ -1022,11 +1089,12 @@
         "necesidad de reelaboración",
         "órgano sin información y competente desconocido",
         "solicitudes manifiestamente repetitivas o abusivas no justificadas por la finalidad de transparencia."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T26",
-      "revision": 2,
+      "revision": 3,
       "front": "En una solicitud de acceso a información pública, ¿qué debe hacer el órgano que carece de la información pero conoce al competente?",
       "back": "Remitir la solicitud e informar al solicitante.",
       "law": "Ley 19/2013",
@@ -1036,12 +1104,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T27",
-      "revision": 1,
-      "front": "¿Qué plazo se concede para concretar una solicitud de información insuficientemente identificada?",
+      "revision": 2,
+      "front": "¿Qué plazo se concede para concretar una solicitud de acceso a información pública insuficientemente identificada y qué ocurre si no se concreta?",
       "back": "10 días hábiles. Si no responde, se le tendrá por desistido. Se informa de la suspensión del plazo para resolver.",
       "law": "Ley 19/2013",
       "article": "Art. 19.2 y art. 30 de la Ley 39/2015.",
@@ -1050,11 +1119,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T28",
-      "revision": 2,
+      "revision": 3,
       "front": "En una solicitud de acceso a información pública, ¿qué plazo tienen los terceros identificados cuyos derechos o intereses puedan verse afectados para alegar?",
       "back": "15 días hábiles. Se informa al solicitante de la suspensión del plazo para resolver.",
       "law": "Ley 19/2013",
@@ -1064,11 +1134,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T29",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es el plazo para resolver y notificar una solicitud de acceso a información pública?",
       "back": "Un mes desde su recepción por el órgano competente para resolver, ampliable por otro mes por volumen o complejidad, previa notificación.",
       "law": "Ley 19/2013",
@@ -1078,11 +1149,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T30",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué sentido tiene el silencio administrativo en una solicitud de acceso a información pública?",
       "back": "Negativo. Subsiste la obligación de resolver expresamente.",
       "law": "Ley 19/2013",
@@ -1093,12 +1165,13 @@
       "priority": "B",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.5",
-      "mnemonic": "Administración que no responde, desestimación presunta."
+      "mnemonic": "Administración que no responde, desestimación presunta.",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T31",
-      "revision": 3,
-      "front": "¿Qué resoluciones de acceso a información pública deben motivarse según el artículo 20.2 de la Ley de Transparencia?",
+      "revision": 4,
+      "front": "¿Qué tipos de resoluciones sobre solicitudes de acceso a información pública deben motivarse por denegación, condiciones de acceso u oposición de terceros?",
       "back": "Denegación, acceso parcial, modalidad distinta de la solicitada y concesión pese a oposición de terceros.",
       "law": "Ley 19/2013",
       "article": "Art. 20.2. Las inadmisiones se motivan conforme al art. 18.",
@@ -1113,11 +1186,12 @@
         "Acceso parcial",
         "Modalidad distinta de la solicitada",
         "Concesión pese a oposición de terceros."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T32",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cómo se califica el incumplimiento reiterado de la obligación de resolver en plazo solicitudes de acceso a información pública?",
       "back": "Infracción grave a efectos del régimen disciplinario correspondiente.",
       "law": "Ley 19/2013",
@@ -1127,11 +1201,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T33",
-      "revision": 2,
+      "revision": 3,
       "front": "En materia de acceso a información pública, ¿cuál es el plazo máximo de formalización cuando no puede facilitarse la información al notificar?",
       "back": "10 días hábiles, sin perjuicio de la excepción por oposición de terceros.",
       "law": "Ley 19/2013",
@@ -1141,11 +1216,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T34",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es la modalidad preferente de acceso a información pública?",
       "back": "Electrónica, salvo imposibilidad o elección expresa de otro medio por el solicitante.",
       "law": "Ley 19/2013",
@@ -1155,11 +1231,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T35",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Es gratuito el acceso a la información pública?",
       "back": "Sí, aunque la expedición de copias o transposición a formato diferente del original puede dar lugar a exacciones.",
       "law": "Ley 19/2013",
@@ -1169,11 +1246,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T36",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuándo se entrega la información si hubo oposición de un tercero?",
       "back": "Cuando transcurra el plazo de recurso contencioso-administrativo sin interposición o cuando el recurso se resuelva confirmando el derecho de acceso.",
       "law": "Ley 19/2013",
@@ -1183,11 +1261,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T37",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué carácter tiene la reclamación ante el CTBG?",
       "back": "Potestativa, previa a la impugnación judicial si se utiliza y sustitutiva de los recursos administrativos.",
       "law": "Ley 19/2013",
@@ -1197,12 +1276,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T38",
-      "revision": 1,
-      "front": "¿Cuál es el plazo para reclamar contra una resolución expresa de acceso?",
+      "revision": 2,
+      "front": "¿Cuál es el plazo para presentar una reclamación ante el Consejo de Transparencia y Buen Gobierno contra una resolución expresa de acceso a información pública?",
       "back": "Un mes desde el día siguiente a la notificación.",
       "law": "Ley 19/2013",
       "article": "Art. 24.2.",
@@ -1211,11 +1291,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T39",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es el plazo para resolver y notificar una reclamación en materia de acceso a información pública y qué sentido tiene su silencio?",
       "back": "Tres meses; silencio negativo.",
       "law": "Ley 19/2013",
@@ -1225,12 +1306,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T40",
-      "revision": 2,
-      "front": "¿Qué recurso cabe contra resoluciones de acceso a información pública de los órganos del artículo 2.1.f de la Ley de Transparencia?",
+      "revision": 3,
+      "front": "¿Qué vía de impugnación cabe contra las resoluciones de acceso a información pública dictadas por órganos constitucionales como el Congreso, el Senado o el Tribunal Constitucional?",
       "back": "Únicamente recurso contencioso-administrativo.",
       "law": "Ley 19/2013",
       "article": "Art. 23.2.",
@@ -1239,11 +1321,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T41",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuál es la naturaleza jurídica del CTBG?",
       "back": "Autoridad Administrativa Independiente.",
       "law": "Real Decreto 615/2024",
@@ -1253,11 +1336,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T42",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué órganos enumera la Ley 19/2013 para el CTBG?",
       "back": "Comisión de Transparencia y Buen Gobierno y Presidencia.",
       "law": "Ley 19/2013",
@@ -1267,11 +1351,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T43",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuánto dura el mandato de la Presidencia del CTBG?",
       "back": "Cinco años no renovables.",
       "law": "Ley 19/2013",
@@ -1281,11 +1366,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T44",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué órgano y mayoría refrendan el nombramiento de la Presidencia del CTBG?",
       "back": "Comisión correspondiente del Congreso, por mayoría absoluta, en el plazo de un mes natural.",
       "law": "Ley 19/2013",
@@ -1295,12 +1381,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T45",
-      "revision": 2,
-      "front": "¿Se aplica el título II (buen gobierno) de la Ley de Transparencia a cualquier funcionario por su mera condición?",
+      "revision": 3,
+      "front": "¿Se aplica el régimen de buen gobierno de la Ley de Transparencia a cualquier funcionario por su mera condición?",
       "back": "No. Tiene un ámbito específico referido a miembros del Gobierno, altos cargos y asimilados incluidos en el artículo 25.",
       "law": "Ley 19/2013",
       "article": "Art. 25.",
@@ -1309,11 +1396,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T46",
-      "revision": 2,
+      "revision": 3,
       "front": "En los principios de buen gobierno de la Ley de Transparencia, ¿guardar la debida reserva es un principio general o de actuación?",
       "back": "De actuación.",
       "law": "Ley 19/2013",
@@ -1323,12 +1411,13 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T47",
-      "revision": 2,
-      "front": "¿Qué calificación tienen las infracciones económico-presupuestarias del artículo 28 de la Ley de Transparencia cuando sean culpables?",
+      "revision": 3,
+      "front": "¿Qué calificación tienen las infracciones económico-presupuestarias tipificadas en el régimen de buen gobierno de la Ley de Transparencia cuando sean culpables?",
       "back": "Muy graves.",
       "law": "Ley 19/2013",
       "article": "Art. 28.",
@@ -1337,11 +1426,12 @@
       "unit": "Transparencia",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.5-T48",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuándo prescriben las infracciones y sanciones de buen gobierno?",
       "back": "Muy graves, cinco años; graves, tres años; leves, un año. Mismo patrón para infracciones y sanciones.",
       "law": "Ley 19/2013",
@@ -1358,11 +1448,12 @@
         "Graves, tres años",
         "Leves, un año."
       ],
-      "answerNote": "Mismo patrón para infracciones y sanciones."
+      "answerNote": "Mismo patrón para infracciones y sanciones.",
+      "trainingStatus": "taught"
     },
     {
       "id": "l39-a21-ex-c",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué excepciones al deber de resolver expresamente establece la Ley 39/2015?",
       "back": "Pacto/convenio; ejercicio de derechos sujeto solo a declaración responsable/comunicación.",
       "law": "Ley 39/2015",
@@ -1377,11 +1468,12 @@
       "answerList": [
         "Pacto/convenio",
         "ejercicio de derechos sujeto solo a declaración responsable/comunicación."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "l39-a21-suple-c",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es el plazo máximo para resolver y notificar un procedimiento administrativo si su norma reguladora no lo fija?",
       "back": "3 meses.",
       "law": "Ley 39/2015",
@@ -1391,11 +1483,12 @@
       "unit": "Procedimiento administrativo",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "existing"
+      "referenceStatus": "existing",
+      "trainingStatus": "taught"
     },
     {
       "id": "l39-a21-max-c",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es el límite general del plazo máximo para resolver y notificar un procedimiento administrativo?",
       "back": "6 meses; superior por norma con rango de ley o Derecho UE.",
       "law": "Ley 39/2015",
@@ -1405,11 +1498,12 @@
       "unit": "Procedimiento administrativo",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "existing"
+      "referenceStatus": "existing",
+      "trainingStatus": "taught"
     },
     {
       "id": "l39-a21-oficio-c",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Desde cuándo se computa el plazo máximo para resolver y notificar un procedimiento iniciado de oficio?",
       "back": "Fecha del acuerdo de iniciación.",
       "law": "Ley 39/2015",
@@ -1420,11 +1514,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "existing",
-      "mnemonic": "NOTA"
+      "mnemonic": "NOTA",
+      "trainingStatus": "taught"
     },
     {
       "id": "l39-a21-solic-c",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Desde cuándo se computa el plazo máximo para resolver y notificar un procedimiento iniciado a solicitud del interesado?",
       "back": "Entrada en registro electrónico de Administración u organismo competente para tramitar.",
       "law": "Ley 39/2015",
@@ -1435,12 +1530,13 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "existing",
-      "mnemonic": "NOTA"
+      "mnemonic": "NOTA",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B06",
-      "revision": 2,
-      "front": "En un procedimiento iniciado a solicitud del interesado, ¿en qué plazo debe comunicársele la información del artículo 21.4 de la Ley 39/2015 y qué debe incluir?",
+      "revision": 3,
+      "front": "En un procedimiento iniciado a solicitud del interesado, ¿en qué plazo debe la Administración comunicarle el plazo máximo de resolución, los efectos del silencio y la fecha de recepción en el registro competente?",
       "back": "10 días hábiles siguientes a recepción en registro competente: plazo máximo, efectos del silencio y fecha de recepción por órgano competente.",
       "law": "Ley 39/2015",
       "article": "21.4 y 30",
@@ -1450,11 +1546,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "TORO"
+      "mnemonic": "TORO",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B07",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuáles son las tres causas de suspensión obligatoria del plazo máximo para resolver y notificar según la Ley 39/2015?",
       "back": "Requerimiento interadministrativo art. 39.5; actuaciones complementarias; recusación.",
       "law": "Ley 39/2015",
@@ -1470,11 +1567,12 @@
         "Requerimiento interadministrativo art. 39.5",
         "actuaciones complementarias",
         "recusación."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "l39-a22-inf-c",
-      "revision": 2,
+      "revision": 3,
       "front": "Si se solicita un informe preceptivo en un procedimiento administrativo, ¿es obligatoria la suspensión del plazo máximo para resolver y cuál es su límite?",
       "back": "Potestativa; máximo 3 meses; si no llega, continúa.",
       "law": "Ley 39/2015",
@@ -1485,11 +1583,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "existing",
-      "mnemonic": "NENE"
+      "mnemonic": "NENE",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B09",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuáles son las siete causas potestativas de suspensión del plazo máximo para resolver y notificar de la Ley 39/2015?",
       "back": "Subsanación, pronunciamiento UE preceptivo, procedimiento UE condicionante, informe preceptivo, pruebas/análisis propuestos por interesados, negociación pacto/convenio, pronunciamiento judicial indispensable.",
       "law": "Ley 39/2015",
@@ -1509,11 +1608,12 @@
         "Pruebas/análisis propuestos por interesados",
         "Negociación pacto/convenio",
         "Pronunciamiento judicial indispensable."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "l39-a23-doble-c",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué requisito y límite tiene la ampliación excepcional del plazo máximo para resolver y notificar un procedimiento administrativo?",
       "back": "Agotar medios personales y materiales; máximo +100 % del plazo original.",
       "law": "Ley 39/2015",
@@ -1524,12 +1624,13 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "existing",
-      "mnemonic": "NEMO agotado"
+      "mnemonic": "NEMO agotado",
+      "trainingStatus": "taught"
     },
     {
       "id": "l39-a32-mitad-c",
-      "revision": 2,
-      "front": "¿Qué límite y requisitos tiene la ampliación ordinaria de plazos de trámites administrativos del artículo 32 de la Ley 39/2015?",
+      "revision": 3,
+      "front": "¿Qué límite y requisitos tiene la ampliación ordinaria de los plazos de trámites administrativos, distinta de la ampliación excepcional del plazo máximo para resolver?",
       "back": "Hasta +50 % salvo precepto contrario; circunstancias aconsejan, sin perjuicio a terceros.",
       "law": "Ley 39/2015",
       "article": "32.1–3 y 35.1.e",
@@ -1539,12 +1640,13 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "existing",
-      "mnemonic": "MANO"
+      "mnemonic": "MANO",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B12",
-      "revision": 3,
-      "front": "¿Cuáles son las excepciones expresamente enumeradas al silencio positivo en el artículo 24.1 de la Ley 39/2015?",
+      "revision": 4,
+      "front": "¿En qué materias establece expresamente la Ley 39/2015 silencio desestimatorio para procedimientos iniciados a solicitud del interesado?",
       "back": "Petición; transferencia de facultades dominio/servicio público; actividad dañina potencial para medio ambiente; responsabilidad patrimonial; impugnación de actos/disposiciones; revisión de oficio a solicitud.",
       "law": "Ley 39/2015",
       "article": "24.1",
@@ -1562,11 +1664,12 @@
         "responsabilidad patrimonial",
         "impugnación de actos/disposiciones",
         "revisión de oficio a solicitud."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B13",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué supuesto puede operar el doble silencio positivo en un recurso administrativo?",
       "back": "Alzada contra desestimación presunta de solicitud; segundo silencio estimatorio en principio.",
       "law": "Ley 39/2015",
@@ -1577,11 +1680,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "3-2-2"
+      "mnemonic": "3-2-2",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B14",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué sentido puede tener la resolución expresa posterior al silencio administrativo según sea este positivo o negativo?",
       "back": "Positivo: solo confirmatoria; negativo: sin vinculación al sentido del silencio.",
       "law": "Ley 39/2015",
@@ -1596,11 +1700,12 @@
       "answerList": [
         "Positivo: solo confirmatoria",
         "negativo: sin vinculación al sentido del silencio."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B15",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué plazo debe expedirse el certificado acreditativo del silencio administrativo y desde cuándo se computa?",
       "back": "15 días hábiles de oficio desde expiración; a petición, desde día siguiente a entrada en registro competente para resolver.",
       "law": "Ley 39/2015",
@@ -1611,11 +1716,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "TELA"
+      "mnemonic": "TELA",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B16",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué efectos tiene la falta de resolución en plazo de un procedimiento iniciado de oficio?",
       "back": "Favorables: desestimación de pretensiones de comparecidos; sancionadores/intervención desfavorable: caducidad y archivo.",
       "law": "Ley 39/2015",
@@ -1630,11 +1736,12 @@
       "answerList": [
         "Favorables: desestimación de pretensiones de comparecidos",
         "sancionadores/intervención desfavorable: caducidad y archivo."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B17",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cómo se computan los plazos administrativos expresados en horas y cuál es su duración máxima?",
       "back": "Hábiles salvo ley/UE; máximo 24 horas, desde hora y minuto de notificación/publicación.",
       "law": "Ley 39/2015",
@@ -1645,11 +1752,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "MURO"
+      "mnemonic": "MURO",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B18",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuál es la regla general y el inicio del cómputo de los plazos administrativos expresados en días?",
       "back": "Días hábiles: se excluyen sábados, domingos y festivos, salvo ley o Derecho de la UE en contrario. Cómputo desde el día siguiente a la notificación, publicación o silencio.",
       "law": "Ley 39/2015",
@@ -1660,11 +1768,12 @@
       "priority": "A",
       "sourceSession": "S-001.2",
       "referenceStatus": "provisional",
-      "mnemonic": "MURO"
+      "mnemonic": "MURO",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B19",
-      "revision": 5,
+      "revision": 6,
       "front": "¿Cómo se computan y vencen los plazos administrativos en días naturales, meses o años desde una notificación?",
       "back": "Inicio: día siguiente. Días naturales: ese día es el primero y se cuentan todos los días. Meses o años: mismo ordinal de la notificación en el mes o año final; si no existe, último día del mes. Si el vencimiento es inhábil, siguiente hábil.",
       "law": "Ley 39/2015",
@@ -1681,11 +1790,12 @@
         "Días naturales: contar ese día como primero y todos los siguientes.",
         "Meses o años: mismo ordinal de la notificación en el período final; si no existe, último día del mes.",
         "Vencimiento inhábil: siguiente hábil."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B20",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué calendario de días inhábiles se aplica si discrepan los del interesado y del órgano administrativo? ¿Y en el registro electrónico?",
       "back": "Inhábil si lo es en residencia del interesado o sede órgano. En registro electrónico, solo calendario de sede electrónica.",
       "law": "Ley 39/2015",
@@ -1695,11 +1805,12 @@
       "unit": "Procedimiento administrativo",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B21",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuándo se considera presentada una solicitud en el registro electrónico en día inhábil a efectos de un plazo en días hábiles del interesado?",
       "back": "Para interesado con plazo en días hábiles, primera hora del siguiente hábil, salvo recepción permitida por norma.",
       "law": "Ley 39/2015",
@@ -1709,11 +1820,12 @@
       "unit": "Procedimiento administrativo",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.2-B22",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué efecto tiene la tramitación de urgencia sobre los plazos administrativos y qué excepciones existen?",
       "back": "Mitad de plazos ordinarios, salvo presentación de solicitudes y recursos.",
       "law": "Ley 39/2015",
@@ -1723,12 +1835,13 @@
       "unit": "Procedimiento administrativo",
       "priority": "A",
       "sourceSession": "S-001.2",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "l47-a32-def-c",
-      "revision": 1,
-      "front": "PGE: ¿qué expresan?",
+      "revision": 2,
+      "front": "¿Qué expresan los Presupuestos Generales del Estado (PGE)?",
       "back": "Derechos y obligaciones a liquidar en el ejercicio, de forma cifrada, conjunta y sistemática, de cada órgano y entidad del sector público estatal.",
       "law": "Ley 47/2003",
       "article": "32",
@@ -1738,11 +1851,12 @@
       "priority": "A",
       "sourceSession": "S-001.1",
       "referenceStatus": "existing",
-      "mnemonic": "CIclista CON SIStema"
+      "mnemonic": "CIclista CON SIStema",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B02",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué regla general establece la LGP sobre el destino de los recursos públicos?",
       "back": "Satisfacer las obligaciones propias, salvo afectación por ley.",
       "law": "Ley 47/2003",
@@ -1752,11 +1866,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B03",
-      "revision": 2,
+      "revision": 3,
       "front": "En la ejecución presupuestaria, ¿recaudar más ingresos implica disponer automáticamente de más crédito de gasto?",
       "back": "No automáticamente.",
       "law": "Ley 47/2003",
@@ -1766,12 +1881,13 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B04",
-      "revision": 1,
-      "front": "¿Quién determina la estructura de PGE y anexos?",
+      "revision": 2,
+      "front": "¿Quién determina la estructura de los Presupuestos Generales del Estado y de sus anexos?",
       "back": "Ministerio de Hacienda.",
       "law": "Ley 47/2003",
       "article": "39",
@@ -1780,11 +1896,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "l47-a40-clas-c",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuáles son las clasificaciones del presupuesto de gastos de los PGE?",
       "back": "Orgánica, por programas y económica.",
       "law": "Ley 47/2003",
@@ -1800,11 +1917,12 @@
         "Orgánica",
         "Por programas",
         "Económica."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "l47-a41-clas-c",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuáles son las clasificaciones del presupuesto de ingresos de los PGE?",
       "back": "Orgánica y económica.",
       "law": "Ley 47/2003",
@@ -1819,11 +1937,12 @@
       "answerList": [
         "Orgánica",
         "Económica."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B07",
-      "revision": 3,
+      "revision": 4,
       "front": "En la clasificación económica del presupuesto de gastos, ¿qué niveles identifica la aplicación económica 226.02?",
       "back": "Cap. 2, art. 22, concepto 226, subconcepto 226.02.",
       "law": "Ley 47/2003",
@@ -1840,11 +1959,12 @@
         "Art. 22",
         "Concepto 226",
         "Subconcepto 226.02."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B08",
-      "revision": 3,
+      "revision": 4,
       "front": "¿En qué capítulo del presupuesto de ingresos se imputan los intereses y dividendos cobrados?",
       "back": "Ingresos 5: ingresos patrimoniales.",
       "law": "Ley 47/2003",
@@ -1854,11 +1974,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B09",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué capítulo del presupuesto de gastos se imputa el pago de intereses?",
       "back": "Gastos 3: gastos financieros.",
       "law": "Ley 47/2003",
@@ -1868,11 +1989,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B10",
-      "revision": 3,
+      "revision": 4,
       "front": "¿En qué capítulo del presupuesto de ingresos se imputa la recuperación del principal de un préstamo concedido?",
       "back": "Ingresos 8: activos financieros.",
       "law": "Ley 47/2003",
@@ -1882,11 +2004,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B11",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué capítulo del presupuesto de gastos se imputa la concesión de un préstamo?",
       "back": "Gastos 8: activos financieros.",
       "law": "Ley 47/2003",
@@ -1896,11 +2019,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B12",
-      "revision": 3,
+      "revision": 4,
       "front": "¿En qué capítulos presupuestarios se imputan la recepción de un préstamo y la devolución de su principal?",
       "back": "Ingreso 9 al recibir; gasto 9 al devolver principal.",
       "law": "Ley 47/2003",
@@ -1914,11 +2038,12 @@
       "answerList": [
         "Ingreso 9 al recibir",
         "gasto 9 al devolver principal."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B13",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué capítulo del presupuesto de ingresos se imputa la venta de acciones?",
       "back": "Ingresos 8: activos financieros.",
       "law": "Ley 47/2003",
@@ -1928,11 +2053,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B14",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué capítulos del presupuesto de gastos se imputan la compra de un ascensor y su mantenimiento ordinario?",
       "back": "Gasto 6 (inversión) y 2 (mantenimiento).",
       "law": "Ley 47/2003",
@@ -1942,11 +2068,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B15",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué capítulos de la clasificación económica corresponden a transferencias para funcionamiento y para inversión?",
       "back": "4 corriente; 7 capital.",
       "law": "Ley 47/2003",
@@ -1960,11 +2087,12 @@
       "answerList": [
         "4 corriente",
         "7 capital."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-B16",
-      "revision": 2,
+      "revision": 3,
       "front": "¿A qué corresponde el capítulo 5 de gastos del presupuesto del Estado?",
       "back": "Fondo de Contingencia de ejecución presupuestaria.",
       "law": "Ley 47/2003",
@@ -1974,11 +2102,12 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "sourceSession": "S-001.1",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B17",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué limita la especialidad cualitativa de los créditos presupuestarios?",
       "back": "La finalidad autorizada del crédito.",
       "law": "Ley 47/2003",
@@ -1989,11 +2118,12 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
-      "mnemonic": "KEN 42"
+      "mnemonic": "KEN 42",
+      "trainingStatus": "taught"
     },
     {
       "id": "l47-a46-lim-c",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué limita la especialidad cuantitativa de los créditos presupuestarios?",
       "back": "No comprometer gasto ni obligaciones por encima del crédito autorizado.",
       "law": "Ley 47/2003",
@@ -2004,11 +2134,12 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "existing",
-      "mnemonic": "CASIO 46"
+      "mnemonic": "CASIO 46",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B19",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué limita la especialidad temporal de los créditos presupuestarios?",
       "back": "Prestaciones del propio ejercicio, con salvedades del art. 34.2 y 3.",
       "law": "Ley 47/2003",
@@ -2019,12 +2150,13 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
-      "mnemonic": "CUBA 49"
+      "mnemonic": "CUBA 49",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B20",
-      "revision": 1,
-      "front": "¿Qué ocurre con créditos no afectados a obligaciones reconocidas al cierre?",
+      "revision": 2,
+      "front": "¿Qué ocurre al cierre del ejercicio con los créditos presupuestarios que no están afectados al cumplimiento de obligaciones ya reconocidas?",
       "back": "Anulación de pleno derecho, sin perjuicio del art. 58.",
       "law": "Ley 47/2003",
       "article": "49.2",
@@ -2034,12 +2166,13 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
-      "mnemonic": "CUBA 49"
+      "mnemonic": "CUBA 49",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B21",
-      "revision": 2,
-      "front": "¿Vinculación económica general del Estado?",
+      "revision": 3,
+      "front": "¿A qué nivel de la clasificación económica vinculan con carácter general los créditos de los capítulos 1, 2, 6 y restantes del presupuesto del Estado?",
       "back": "Cap. 1 y 2: artículo; 6: capítulo; resto: concepto.",
       "law": "Ley 47/2003",
       "article": "43.1",
@@ -2053,12 +2186,13 @@
         "Cap. 1 y 2: artículo",
         "6: capítulo",
         "resto: concepto."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B22",
-      "revision": 2,
-      "front": "¿Vinculación económica general de OO. AA.?",
+      "revision": 3,
+      "front": "¿A qué nivel de la clasificación económica vinculan con carácter general los créditos de los capítulos 1, 2, 6 y restantes del presupuesto de los organismos autónomos?",
       "back": "Cap. 1, 2 y 6: capítulo; resto: concepto.",
       "law": "Ley 47/2003",
       "article": "44.1",
@@ -2071,12 +2205,13 @@
       "answerList": [
         "Cap. 1, 2 y 6: capítulo",
         "resto: concepto."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B23",
-      "revision": 2,
-      "front": "¿A qué nivel económico vinculan los créditos con vinculación específica agrupados en la mnemotecnia PALACE?",
+      "revision": 3,
+      "front": "¿A qué nivel vinculan los créditos presupuestarios sujetos a las excepciones legales de vinculación económica específica?",
       "back": "El que corresponda a su concreta clasificación económica.",
       "law": "Ley 47/2003",
       "article": "43.2, 44.2",
@@ -2086,12 +2221,13 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
-      "mnemonic": "PALACE"
+      "mnemonic": "PALACE",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B24",
-      "revision": 2,
-      "front": "¿Qué excepción de vinculación específica de PALACE se recoge solo para el presupuesto del Estado?",
+      "revision": 3,
+      "front": "¿Qué categoría de gastos con vinculación económica específica se contempla en el presupuesto del Estado, pero no en el de los organismos autónomos?",
       "back": "Gastos reservados.",
       "law": "Ley 47/2003",
       "article": "43.2 a), 44.2 a)",
@@ -2101,11 +2237,12 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
-      "mnemonic": "PALACE P"
+      "mnemonic": "PALACE P",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B25",
-      "revision": 2,
+      "revision": 3,
       "front": "En la vinculación específica de créditos presupuestarios, ¿qué transferencias se exceptúan de la regla de destinatario identificado?",
       "back": "Corrientes o de capital al exterior.",
       "law": "Ley 47/2003",
@@ -2116,11 +2253,12 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
-      "mnemonic": "PALACE C"
+      "mnemonic": "PALACE C",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B26",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué créditos ampliables vinculan específicamente?",
       "back": "Los declarados ampliables conforme al art. 54.",
       "law": "Ley 47/2003",
@@ -2131,11 +2269,12 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
-      "mnemonic": "PALACE A"
+      "mnemonic": "PALACE A",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B27",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué créditos extraordinarios vinculan específicamente?",
       "back": "Los concedidos durante el ejercicio.",
       "law": "Ley 47/2003",
@@ -2146,11 +2285,12 @@
       "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
-      "mnemonic": "PALACE E"
+      "mnemonic": "PALACE E",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B28",
-      "revision": 3,
+      "revision": 4,
       "front": "¿A qué nivel se especifican los créditos del presupuesto de la Seguridad Social en su clasificación por programas?",
       "back": "Grupo de programas; acción protectora no contributiva y universal: programa.",
       "law": "Ley 47/2003",
@@ -2165,12 +2305,13 @@
         "Grupo de programas",
         "acción protectora no contributiva y universal: programa."
       ],
-      "mnemonic": "NO-CONTRIBUYE-PROPIO"
+      "mnemonic": "NO-CONTRIBUYE-PROPIO",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B29",
-      "revision": 2,
-      "front": "¿Quién puede declarar no disponibles las transferencias presupuestarias innecesarias por la liquidez del destinatario, según el artículo 45 LGP?",
+      "revision": 3,
+      "front": "¿Quién puede declarar no disponibles las transferencias corrientes o de capital destinadas a entidades del sector público estatal cuando su liquidez las hace innecesarias?",
       "back": "Ministro de Hacienda.",
       "law": "Ley 47/2003",
       "article": "45",
@@ -2179,12 +2320,13 @@
       "unit": "Especialidad y vinculación",
       "priority": "B",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B30",
-      "revision": 2,
-      "front": "Según el artículo 45 LGP, además de declarar no disponibles transferencias, ¿qué facultad tiene el ministro de Hacienda sobre la liquidez innecesaria?",
+      "revision": 3,
+      "front": "Además de declarar no disponibles transferencias innecesarias, ¿qué puede exigir el ministro de Hacienda a una entidad del sector público estatal que dispone de liquidez sobrante?",
       "back": "Requerir ingreso total o parcial en el Tesoro de liquidez innecesaria.",
       "law": "Ley 47/2003",
       "article": "45",
@@ -2193,12 +2335,13 @@
       "unit": "Especialidad y vinculación",
       "priority": "B",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B31",
-      "revision": 2,
-      "front": "Según el artículo 45 LGP, ¿qué disponibilidades líquidas se exceptúan del requerimiento de ingreso en el Tesoro?",
+      "revision": 3,
+      "front": "¿Qué disponibilidades líquidas de las entidades del sector público estatal quedan exceptuadas del requerimiento de Hacienda de ingresarlas en el Tesoro?",
       "back": "Cotizaciones sociales y conceptos de recaudación conjunta.",
       "law": "Ley 47/2003",
       "article": "45",
@@ -2207,12 +2350,13 @@
       "unit": "Especialidad y vinculación",
       "priority": "B",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B32",
-      "revision": 2,
-      "front": "Para ingresar disponibilidades líquidas innecesarias en el Tesoro conforme al artículo 45 LGP, ¿qué requisito existe si la entidad tiene órgano colegiado de administración?",
+      "revision": 3,
+      "front": "Si Hacienda requiere el ingreso en el Tesoro de liquidez innecesaria de una entidad del sector público estatal con órgano colegiado de administración, ¿qué acuerdo se exige?",
       "back": "Debe acordar previamente el ingreso.",
       "law": "Ley 47/2003",
       "article": "45",
@@ -2221,12 +2365,13 @@
       "unit": "Especialidad y vinculación",
       "priority": "B",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.3-B33",
-      "revision": 2,
-      "front": "¿Qué modificación presupuestaria regula el artículo 58 de la Ley General Presupuestaria?",
+      "revision": 3,
+      "front": "¿Cómo se denomina la modificación presupuestaria que permite trasladar determinados remanentes de crédito del ejercicio anterior al presupuesto corriente?",
       "back": "Incorporaciones de crédito.",
       "law": "Ley 47/2003",
       "article": "58",
@@ -2235,12 +2380,13 @@
       "unit": "Especialidad y vinculación",
       "priority": "A",
       "sourceSession": "S-001.3",
-      "referenceStatus": "provisional"
+      "referenceStatus": "provisional",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:D-002/alzada",
-      "revision": 1,
-      "front": "¿Qué recurso ordinario procede contra acto no final de vía y ante quién?",
+      "revision": 2,
+      "front": "¿Qué recurso administrativo ordinario procede contra un acto que no pone fin a la vía administrativa y ante qué órgano puede interponerse?",
       "back": "Alzada, ante autor o superior; resuelve superior",
       "explanation": "LPAC 121; la reposición exige acto que agote vía",
       "law": "Ley 39/2015",
@@ -2249,12 +2395,13 @@
       "unit": "Recursos administrativos",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-002"
+      "sourceSession": "D-002",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:D-002/plazo-alzada",
-      "revision": 2,
-      "front": "¿Plazos de alzada contra acto expreso?",
+      "revision": 3,
+      "front": "¿Qué plazos tiene el recurso de alzada contra un acto expreso para su interposición y para resolver y notificar?",
       "back": "1 mes interposición, 3 meses resolución y notificación",
       "explanation": "LPAC 122; silencio generalmente negativo, excepción art. 24.1",
       "law": "Ley 39/2015",
@@ -2267,11 +2414,12 @@
       "answerList": [
         "1 mes interposición",
         "3 meses resolución y notificación"
-      ]
+      ],
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:D-002/notificación",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuándo se entiende rechazada una notificación electrónica obligatoria o expresamente elegida por el interesado?",
       "back": "Tras diez días naturales desde su puesta a disposición sin acceder al contenido.",
       "explanation": "Art. 43.2: el acceso produce efectos aunque sea voluntario y se haya elegido papel; en ese caso, la falta de acceso no implica por sí sola rechazo presunto. Distinguir las incidencias técnicas y materiales en el régimen aplicable.",
@@ -2282,12 +2430,13 @@
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "D-002",
-      "mnemonic": "10 hábiles frente a 10 naturales"
+      "mnemonic": "10 hábiles frente a 10 naturales",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:D-002/aviso",
-      "revision": 1,
-      "front": "¿Invalida la notificación la falta de aviso electrónico?",
+      "revision": 2,
+      "front": "¿Invalida por sí sola la falta de aviso por correo electrónico o SMS una notificación administrativa electrónica correctamente practicada?",
       "back": "No",
       "explanation": "LPAC 41.6; aviso distinto de notificación",
       "law": "Ley 39/2015",
@@ -2296,11 +2445,12 @@
       "unit": "Notificaciones",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-002"
+      "sourceSession": "D-002",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.6-P/suspensión",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Durante qué intervalo puede suspenderse el plazo máximo para resolver por un requerimiento de subsanación correctamente acordado?",
       "back": "Desde notificación hasta cumplimiento o vencimiento del plazo concedido",
       "explanation": "LPAC 22.1.a; tiempo efectivo transcurrido, no sumar automáticamente todo el plazo hábil",
@@ -2311,11 +2461,12 @@
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.6-P",
-      "mnemonic": "NENE"
+      "mnemonic": "NENE",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.6-P/arrendamiento",
-      "revision": 2,
+      "revision": 3,
       "front": "En un organismo autónomo, ¿puede agregarse el crédito del concepto 202 (arrendamientos de edificios) al resto de créditos corrientes para determinar la disponibilidad jurídica?",
       "back": "No, vinculación específica",
       "explanation": "LGP 44.2.b; también Estado 43.2.b",
@@ -2326,11 +2477,12 @@
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.6-P",
-      "mnemonic": "PALACE"
+      "mnemonic": "PALACE",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:D-002/transferencias",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Permite la LGP, como regla general, transferir crédito de operaciones de capital a operaciones corrientes?",
       "back": "No",
       "explanation": "LGP 52.1.a, excepciones 52.2",
@@ -2340,11 +2492,12 @@
       "unit": "Modificaciones presupuestarias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-002"
+      "sourceSession": "D-002",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:D-002/competencias",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién autoriza, en régimen general, una transferencia de crédito dentro de un programa que afecta a gastos de personal?",
       "back": "Hacienda, en régimen general si no reservada al Consejo de Ministros",
       "explanation": "LGP 62–63; distinguir ordinaria autorizable por titular del ministerio",
@@ -2354,11 +2507,12 @@
       "unit": "Modificaciones presupuestarias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-002"
+      "sourceSession": "D-002",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:D-002/RC-A-D-OK",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuál es la secuencia ordinaria de documentos contables en la ejecución del gasto de un contrato del Estado?",
       "back": "RC, A, D, OK",
       "explanation": "LGP 73, reglas 77–78: reserva, aprobación, compromiso, obligación/propuesta de pago",
@@ -2374,11 +2528,12 @@
         "A",
         "D",
         "OK"
-      ]
+      ],
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:D-002/pago",
-      "revision": 2,
+      "revision": 3,
       "front": "En la ejecución presupuestaria, ¿cabe pagar íntegramente un servicio antes de su prestación si no existe derecho a pago anticipado?",
       "back": "No",
       "explanation": "LGP 73.4; LCSP 198, acreditar prestación o derecho al cobro",
@@ -2388,11 +2543,12 @@
       "unit": "Ejecución del gasto",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-002"
+      "sourceSession": "D-002",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-01",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuáles son los órganos superiores de la organización central de la AGE?",
       "back": "Ministros y secretarios de Estado.",
       "block": "I",
@@ -2402,11 +2558,12 @@
       "explanation": "Ministros y secretarios de Estado son los órganos superiores; subsecretarios y directores generales son directivos.",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-06",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué naturaleza jurídica tiene la AEPD?",
       "back": "Autoridad administrativa independiente de ámbito estatal.",
       "block": "II",
@@ -2416,11 +2573,12 @@
       "explanation": "La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia; su nombre no la convierte en agencia estatal.",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-07",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién aprueba el Plan de Igualdad de la AGE y cuándo?",
       "back": "El Gobierno, al inicio de cada legislatura.",
       "block": "II",
@@ -2430,11 +2588,12 @@
       "explanation": "El Gobierno aprueba el plan al inicio de cada legislatura, con los objetivos y medidas en el ámbito de la AGE y sus organismos públicos.",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-08",
-      "revision": 1,
+      "revision": 2,
       "front": "¿A qué grado corresponde la dependencia severa?",
       "back": "Grado II.",
       "block": "II",
@@ -2444,11 +2603,12 @@
       "explanation": "Grado II: dependencia severa. La regulación vigente contempla también el grado III+ de dependencia extrema; no altera la respuesta.",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-10",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Hasta cuándo puede declararse lesivo un acto favorable anulable?",
       "back": "Cuatro años desde que se dictó el acto; después procede impugnación judicial.",
       "block": "III",
@@ -2458,11 +2618,12 @@
       "explanation": "La declaración de lesividad de acto favorable anulable debe adoptarse dentro de cuatro años desde que se dictó, con audiencia; después se impugna ante lo contencioso. El procedimiento caduca a los seis meses (107.3).",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-11",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuándo prescriben las faltas disciplinarias muy graves, graves y leves?",
       "back": "Tres años, dos años y seis meses.",
       "block": "III",
@@ -2477,11 +2638,12 @@
         "Muy graves: tres años",
         "Graves: dos años",
         "Leves: seis meses."
-      ]
+      ],
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-13",
-      "revision": 1,
+      "revision": 2,
       "front": "Si el gasto es inaplazable y el crédito adecuado existe pero es insuficiente y no ampliable, sin otra modificación posible, ¿qué figura procede?",
       "back": "Suplemento de crédito. Si no existe crédito, extraordinario.",
       "block": "IV",
@@ -2491,11 +2653,12 @@
       "explanation": "El suplemento atiende gasto inaplazable con crédito existente insuficiente y no ampliable, si no cabe dotarlo por las otras figuras del art. 51. El extraordinario presupone inexistencia de crédito.",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-14",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuál es el límite global ordinario del anticipo de caja fija de un ministerio u organismo autónomo?",
       "back": "7 % del capítulo 2 del presupuesto vigente, salvo excepciones legales.",
       "block": "IV",
@@ -2505,11 +2668,12 @@
       "explanation": "El límite global ordinario es 7 % de los créditos vigentes del capítulo de gastos corrientes en bienes y servicios del ministerio u organismo. Esta tarjeta es independiente de la pregunta histórica anulada; existen excepciones legales. Excepciones del art. 78.3: hasta 14 % para la Agencia Española de Cooperación Internacional y régimen particular del art. 23 del programa 222A del Interior (hasta el 10 % de esos créditos, exclusivamente para ese artículo).",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-15",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuál es el plazo general de rendición de pagos a justificar?",
       "back": "Tres meses; seis en expropiaciones y extranjero. En régimen ordinario, desde percepción de fondos (también mes siguiente a inversión).",
       "block": "IV",
@@ -2519,11 +2683,12 @@
       "explanation": "Regla general de tres meses para rendir cuenta, seis meses en expropiaciones y pagos en el extranjero. Ampliaciones excepcionales a seis y doce meses respectivamente, según el artículo. En régimen ordinario del RD 640/1987, cuenta dentro del mes siguiente a la inversión y en todo caso tres meses desde la percepción de fondos.",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "D-001"
+      "sourceSession": "D-001",
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-16",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién ejerce control externo y quién interno del sector público estatal?",
       "back": "Tribunal de Cuentas: externo; IGAE: interno.",
       "block": "IV",
@@ -2537,11 +2702,12 @@
       "answerList": [
         "Tribunal de Cuentas: externo",
         "IGAE: interno."
-      ]
+      ],
+      "trainingStatus": "pending"
     },
     {
       "id": "provisional:05-refuerzo-19",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién nombra al alto representante de la Unión y con qué requisitos?",
       "back": "Consejo Europeo por mayoría cualificada, con aprobación del presidente de la Comisión.",
       "block": "I",
@@ -2551,11 +2717,12 @@
       "explanation": "El Consejo Europeo nombra al alto representante por mayoría cualificada, con aprobación del presidente de la Comisión.",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.6-T"
+      "sourceSession": "S-001.6-T",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:05-refuerzo-24",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué sucede con el plazo de resolución si se promueve recusación durante el procedimiento?",
       "back": "Suspensión obligatoria desde su planteamiento hasta resolución por el superior jerárquico del recusado.",
       "block": "III",
@@ -2565,11 +2732,12 @@
       "explanation": "La recusación promovida por interesados durante la tramitación impone suspensión desde su planteamiento hasta la resolución por el superior jerárquico del recusado.",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.6-T"
+      "sourceSession": "S-001.6-T",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:05-refuerzo-28",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué capítulo se financia maquinaria propia y en cuál se subvenciona maquinaria ajena sin contraprestación?",
       "back": "Propia: capítulo 6; transferencia de capital a terceros: capítulo 7.",
       "block": "IV",
@@ -2583,11 +2751,12 @@
       "answerList": [
         "Propia: capítulo 6",
         "transferencia de capital a terceros: capítulo 7."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-001.1-D7-Dietas",
-      "revision": 1,
+      "revision": 2,
       "front": "¿En qué capítulo de gastos se imputan las dietas de funcionarios por comisiones de servicio?",
       "back": "Capítulo 2: gastos corrientes en bienes y servicios.",
       "block": "IV",
@@ -2597,11 +2766,12 @@
       "explanation": "Compensan gastos ocasionados por el servicio, no son retribuciones ordinarias del trabajo.",
       "priority": null,
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.1 D+7"
+      "sourceSession": "S-001.1 D+7",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/concepto",
-      "revision": 1,
+      "revision": 2,
       "front": "¿En qué consiste una transferencia de crédito?",
       "back": "Traspasar dotaciones entre créditos, incluso creando nuevos créditos.",
       "law": "Ley 47/2003",
@@ -2612,11 +2782,12 @@
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "S-002.1",
-      "mnemonic": "TALÓN"
+      "mnemonic": "TALÓN",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/vinculacion",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Es necesaria una transferencia entre aplicaciones pertenecientes al mismo crédito jurídicamente vinculante?",
       "back": "No, si existe crédito disponible suficiente al nivel de vinculación.",
       "law": "Ley 47/2003",
@@ -2626,11 +2797,12 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/cascada",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué transferencias están restringidas por su naturaleza económica?",
       "back": "Desde operaciones financieras al resto y desde capital a corrientes.",
       "law": "Ley 47/2003",
@@ -2645,11 +2817,12 @@
       "answerList": [
         "Desde operaciones financieras al resto.",
         "Desde capital a corrientes."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/ESA",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué créditos no pueden minorarse ordinariamente mediante transferencias?",
       "back": "Extraordinarios, suplementados o ampliados durante el ejercicio.",
       "law": "Ley 47/2003",
@@ -2665,11 +2838,12 @@
         "Extraordinarios.",
         "Suplementados durante el ejercicio.",
         "Ampliados durante el ejercicio."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/ESA-excepciones",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué créditos se exceptúan de la prohibición ordinaria de minorar mediante transferencias créditos extraordinarios, suplementados o ampliados durante el ejercicio (ESA)?",
       "back": "Créditos ampliables de la Seguridad Social y créditos de la sección 06, Deuda Pública.",
       "law": "Ley 47/2003",
@@ -2683,11 +2857,12 @@
       "answerList": [
         "Créditos ampliables de la Seguridad Social.",
         "Créditos de la sección 06, Deuda Pública."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/contratacion-centralizada",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué excepción particular permite transferir entre distintas secciones?",
       "back": "Créditos del programa de contratación centralizada.",
       "law": "Ley 47/2003",
@@ -2697,11 +2872,12 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/SS-ampliables",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Para qué pueden minorarse ordinariamente los créditos ampliables de Seguridad Social?",
       "back": "Para financiar otros créditos ampliables.",
       "law": "Ley 47/2003",
@@ -2711,12 +2887,13 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/REPITE",
-      "revision": 2,
-      "front": "¿Qué circunstancias exceptúan las restricciones a las transferencias de crédito del artículo 52.1 LGP?",
+      "revision": 3,
+      "front": "¿Qué circunstancias excepcionales permiten inaplicar las restricciones generales a las transferencias de crédito previstas en la LGP?",
       "back": "Reorganizaciones administrativas; traspaso de competencias a CCAA; convenios y acuerdos de colaboración entre los sujetos previstos; Patrimonio Histórico Español; transferencias desde el programa de imprevistos.",
       "law": "Ley 47/2003",
       "article": "52.2",
@@ -2733,11 +2910,12 @@
         "Convenios y acuerdos de colaboración entre los sujetos previstos.",
         "Cumplimiento de la Ley del Patrimonio Histórico Español.",
         "Transferencias desde el programa de imprevistos."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/nominativas",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuándo pueden crearse o incrementarse subvenciones nominativas mediante transferencia?",
       "back": "Cuando sean conformes con la LGS o sean subvenciones o aportaciones a otros entes del sector público.",
       "law": "Ley 47/2003",
@@ -2751,11 +2929,12 @@
       "answerList": [
         "Conformidad con la LGS.",
         "Subvenciones o aportaciones a otros entes del sector público."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/Gobierno",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién interviene en las transferencias entre secciones por reorganización?",
       "back": "Iniciativa de ministros afectados, propuesta de Hacienda y autorización del Gobierno.",
       "law": "Ley 47/2003",
@@ -2771,11 +2950,12 @@
         "Iniciativa: ministros afectados.",
         "Propuesta: Hacienda.",
         "Autorización: Gobierno."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/Hacienda",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién autoriza las transferencias permitidas no reservadas al Gobierno ni atribuibles al ministro afectado?",
       "back": "Ministro de Hacienda.",
       "law": "Ley 47/2003",
@@ -2785,12 +2965,13 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/ministros",
-      "revision": 2,
-      "front": "¿Dentro de qué ámbito presupuestario pueden los ministros autorizar ordinariamente transferencias de crédito según el artículo 63 LGP?",
+      "revision": 3,
+      "front": "¿Dentro de qué ámbito presupuestario pueden los ministros autorizar ordinariamente transferencias de crédito en el presupuesto del Estado?",
       "back": "Mismo programa o programas del mismo servicio.",
       "law": "Ley 47/2003",
       "article": "63.1.a",
@@ -2804,11 +2985,12 @@
       "answerList": [
         "Mismo programa.",
         "Programas del mismo servicio."
-      ]
+      ],
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/creditos-nuevos",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué créditos nuevos pueden crear ordinariamente los ministros mediante transferencias?",
       "back": "Bienes corrientes y servicios e inversiones reales, con códigos económicos previamente contemplados.",
       "law": "Ley 47/2003",
@@ -2823,11 +3005,12 @@
         "Bienes corrientes y servicios.",
         "Inversiones reales."
       ],
-      "answerNote": "Con códigos económicos previamente contemplados."
+      "answerNote": "Con códigos económicos previamente contemplados.",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/discrepancia",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Quién acuerda o deniega una modificación presupuestaria de competencia del titular de un ministerio u organismo autónomo si la Intervención Delegada informa negativamente y el titular la remite en discrepancia?",
       "back": "Ministro de Hacienda, que puede acordarla o denegarla.",
       "law": "Ley 47/2003",
@@ -2837,11 +3020,12 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/OA",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué competencias tienen los directores de organismos autónomos respecto de las transferencias de su presupuesto?",
       "back": "Las atribuidas a los ministros por el art. 63, referidas a su presupuesto.",
       "law": "Ley 47/2003",
@@ -2851,11 +3035,12 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/avocacion",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué trámite exige la avocación ministerial de competencias presupuestarias de directores de organismos autónomos?",
       "back": "Comunicar el acuerdo a la Dirección General de Presupuestos.",
       "law": "Ley 47/2003",
@@ -2865,11 +3050,12 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/SS-competencia",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué ámbito ordinario tienen los directores de entidades de Seguridad Social para autorizar transferencias?",
       "back": "Mismo capítulo y entidad.",
       "law": "Ley 47/2003",
@@ -2880,11 +3066,12 @@
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "S-002.1",
-      "mnemonic": "MISMO capítulo"
+      "mnemonic": "MISMO capítulo",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/SS-residual",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Quién ejerce generalmente en Seguridad Social las competencias residuales atribuidas a Hacienda en el presupuesto estatal?",
       "back": "Ministro competente en Seguridad Social.",
       "law": "Ley 47/2003",
@@ -2894,11 +3081,12 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:S-002.1/SS-contributiva",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué requisito específico exige incrementar créditos de acción protectora no contributiva y universal con baja en contributiva?",
       "back": "Informe favorable del Ministerio de Hacienda.",
       "law": "Ley 47/2003",
@@ -2908,7 +3096,8 @@
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "trainingStatus": "taught"
     },
     {
       "block": "III",
@@ -2918,12 +3107,13 @@
       "sourceSession": "S-001.2 D+7",
       "referenceStatus": "provisional",
       "id": "provisional:S-001.2-D7-B01",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Debe la Administración dictar resolución expresa cuando el interesado desiste de su solicitud?",
       "back": "Sí. Debe declarar el desistimiento, indicando hechos y normas aplicables, sin resolver necesariamente el fondo.",
       "article": "21.1",
       "explanation": "El desistimiento no es una excepción al deber de resolver y notificar. La continuación del procedimiento puede proceder conforme al art. 94.4–5.",
-      "mnemonic": "PACO declara y comunica"
+      "mnemonic": "PACO declara y comunica",
+      "trainingStatus": "taught"
     },
     {
       "block": "III",
@@ -2933,12 +3123,13 @@
       "sourceSession": "S-001.2 D+7",
       "referenceStatus": "provisional",
       "id": "provisional:S-001.2-D7-B03",
-      "revision": 1,
+      "revision": 2,
       "front": "¿La caducidad de un procedimiento sancionador impide iniciar otro por los mismos hechos?",
       "back": "No, si la infracción no ha prescrito y procede legalmente. El expediente caducado no interrumpe la prescripción. Deben realizarse nuevamente alegaciones, proposición de prueba y audiencia.",
       "article": "25.1.b y 95.3",
       "explanation": "Pueden conservarse actos y trámites cuyo contenido hubiera sido idéntico; los tres trámites de defensa deben cumplimentarse de nuevo.",
-      "mnemonic": "NILO (art. 25)"
+      "mnemonic": "NILO (art. 25)",
+      "trainingStatus": "taught"
     },
     {
       "block": "III",
@@ -2948,12 +3139,13 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B01",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué elementos debe contener una notificación administrativa completa según la Ley 39/2015?",
       "back": "Texto íntegro de la resolución; si pone fin a la vía administrativa; recursos procedentes en vía administrativa y judicial, órgano ante el que interponerlos y plazo.",
       "article": "40.2",
       "explanation": "Decisión, situación y defensa. El interesado puede ejercer cualquier otro recurso que estime procedente.",
-      "mnemonic": "Decisión · situación · defensa"
+      "mnemonic": "Decisión · situación · defensa",
+      "trainingStatus": "taught"
     },
     {
       "block": "III",
@@ -2963,12 +3155,13 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B02",
-      "revision": 1,
+      "revision": 2,
       "front": "¿En qué plazo debe cursarse una notificación administrativa desde que se dicta el acto?",
       "back": "Diez días hábiles desde la fecha en que se dicta el acto, sin ampliar el plazo máximo de resolución y notificación.",
       "article": "40.2 y 21 y 30.2",
       "explanation": "No confundir con los diez días naturales del rechazo electrónico.",
-      "mnemonic": "10 hábiles frente a 10 naturales"
+      "mnemonic": "10 hábiles frente a 10 naturales",
+      "trainingStatus": "taught"
     },
     {
       "block": "III",
@@ -2978,12 +3171,13 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B03",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Puede la Administración cursar una notificación dentro de los diez días hábiles desde que dicta el acto e incumplir el plazo máximo para resolver y notificar?",
       "back": "Sí. Son obligaciones distintas: cursar en diez días hábiles no amplía el plazo máximo del procedimiento. A efectos de cumplir este último, basta el texto íntegro y el intento acreditado; en vía electrónica, la puesta a disposición dentro del plazo.",
       "article": "21, 40.2, 40.4 y 43.3",
       "explanation": "El cumplimiento temporal de la Administración no equivale al comienzo del plazo de recurso del interesado. Una resolución dictada en plazo no basta por sí sola.",
-      "mnemonic": "Dos relojes"
+      "mnemonic": "Dos relojes",
+      "trainingStatus": "taught"
     },
     {
       "block": "III",
@@ -2993,11 +3187,12 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B04",
-      "revision": 1,
-      "front": "¿Desde cuándo surte efectos una notificación administrativa que contiene el texto íntegro pero omite otros requisitos del artículo 40.2?",
+      "revision": 2,
+      "front": "¿Desde cuándo surte efectos una notificación administrativa que contiene el texto íntegro de la resolución pero omite otros requisitos obligatorios, como los recursos procedentes?",
       "back": "Desde que el interesado realiza actuaciones que demuestren conocimiento del contenido y alcance del acto o interpone un recurso procedente.",
       "article": "40.3",
-      "explanation": "No se retrotraen automáticamente los efectos a la recepción inicial."
+      "explanation": "No se retrotraen automáticamente los efectos a la recepción inicial.",
+      "trainingStatus": "taught"
     },
     {
       "block": "III",
@@ -3007,12 +3202,13 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B05",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué condiciones debe cumplir el segundo intento de notificación en papel en el domicilio del interesado cuando nadie se hace cargo del primero?",
       "back": "Una sola repetición dentro de los tres días hábiles siguientes, en franja horaria contraria respecto a las 15:00, con al menos tres horas de diferencia entre las horas de los intentos.",
       "article": "42.2 y 30.2",
       "explanation": "Si fracasa también, anuncio conforme al artículo 44.",
-      "mnemonic": "14 · 3 · 15 · 3"
+      "mnemonic": "14 · 3 · 15 · 3",
+      "trainingStatus": "taught"
     },
     {
       "block": "III",
@@ -3022,11 +3218,12 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B08",
-      "revision": 1,
-      "front": "¿En qué medio se realiza la notificación infructuosa del artículo 44 y la publicación de actos administrativos del artículo 45?",
+      "revision": 2,
+      "front": "¿En qué medio debe anunciarse una notificación administrativa infructuosa y en qué medio deben publicarse ordinariamente los actos administrativos?",
       "back": "Notificación infructuosa: anuncio obligatorio en el BOE. Publicación de actos: diario oficial correspondiente; en procedimientos selectivos y competitivos, medio fijado por la convocatoria para las sucesivas publicaciones.",
       "article": "44 y 45",
-      "explanation": "Los medios complementarios no sustituyen al BOE. Las publicaciones sucesivas en lugares distintos del señalado en la convocatoria carecen de validez."
+      "explanation": "Los medios complementarios no sustituyen al BOE. Las publicaciones sucesivas en lugares distintos del señalado en la convocatoria carecen de validez.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3036,11 +3233,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B01",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué es una generación de crédito y qué la diferencia de una transferencia presupuestaria?",
       "back": "Incrementa créditos por determinados ingresos adicionales o no previstos; la transferencia redistribuye dotaciones existentes.",
       "article": "52.1 y 53.1",
-      "explanation": "Recibir dinero no autoriza automáticamente a gastar más."
+      "explanation": "Recibir dinero no autoriza automáticamente a gastar más.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3050,11 +3248,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B02",
-      "revision": 1,
+      "revision": 2,
       "front": "Si el presupuesto inicial preveía 200.000 € de ingresos aptos para generar crédito y se obtienen 250.000 €, ¿qué importe adicional es susceptible de generación?",
       "back": "50.000 €.",
       "article": "53.1",
-      "explanation": "La generación responde al exceso sobre la previsión inicial."
+      "explanation": "La generación responde al exceso sobre la previsión inicial.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3064,11 +3263,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B03",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuáles son los seis supuestos de ingresos que habilitan una generación de crédito en el régimen general de la LGP?",
       "back": "A: aportaciones conjuntas; B: ventas de bienes y prestación de servicios; C: enajenación de inmovilizado; D: reembolsos de préstamos; E: ingresos legalmente afectados; F: reintegros de pagos indebidos con cargo al presupuesto corriente.",
       "article": "53.2",
-      "explanation": "Enumeración legal del régimen general."
+      "explanation": "Enumeración legal del régimen general.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3078,11 +3278,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B04",
-      "revision": 1,
-      "front": "¿Qué finalidad deben tener las aportaciones que habilitan una generación de crédito conforme al artículo 53.2.a LGP?",
+      "revision": 2,
+      "front": "¿Qué finalidad deben tener las aportaciones conjuntas que permiten generar crédito presupuestario?",
       "back": "Financiar conjuntamente gastos comprendidos por su naturaleza en los fines u objetivos de las entidades correspondientes.",
       "article": "53.2.a",
-      "explanation": "Comprobar también los aportantes y receptores comprendidos en la norma."
+      "explanation": "Comprobar también los aportantes y receptores comprendidos en la norma.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3092,11 +3293,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B05",
-      "revision": 1,
+      "revision": 2,
       "front": "¿A qué gastos pueden destinarse las generaciones de crédito por venta de bienes o prestación de servicios?",
       "back": "A gastos de la misma naturaleza que los originados por adquirir o producir los bienes o prestar el servicio.",
       "article": "53.4",
-      "explanation": "No basta con pertenecer a un mismo capítulo."
+      "explanation": "No basta con pertenecer a un mismo capítulo.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3106,11 +3308,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B06",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué restricción de destino tienen las generaciones de crédito por enajenación de inmovilizado?",
       "back": "Solo créditos correspondientes a operaciones de la misma naturaleza económica.",
       "article": "53.4",
-      "explanation": "Vender un edificio no habilita por esta vía a financiar suministros."
+      "explanation": "Vender un edificio no habilita por esta vía a financiar suministros.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3120,11 +3323,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B07",
-      "revision": 1,
+      "revision": 2,
       "front": "¿A qué se destina una generación de crédito derivada del reembolso de un préstamo?",
       "back": "Exclusivamente a conceder nuevos préstamos.",
       "article": "53.4",
-      "explanation": "El reembolso del principal no comprende los intereses."
+      "explanation": "El reembolso del principal no comprende los intereses.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3134,11 +3338,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B08",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué distingue a un ingreso legalmente afectado que habilita una generación de crédito?",
       "back": "Su destino a una actuación determinada viene establecido por ley.",
       "article": "27.3 y 53.2.e",
-      "explanation": "La decisión voluntaria de un ministro no constituye afectación legal."
+      "explanation": "La decisión voluntaria de un ministro no constituye afectación legal.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3148,11 +3353,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B09",
-      "revision": 1,
-      "front": "¿Qué reintegros de pagos indebidos pueden originar generaciones de crédito conforme al artículo 53.2.f LGP?",
+      "revision": 2,
+      "front": "¿Qué reintegros de pagos indebidos pueden originar generaciones de crédito presupuestario?",
       "back": "Los de pagos realizados con cargo a créditos del presupuesto corriente.",
       "article": "53.2.f",
-      "explanation": "No basta con recibir el reintegro durante el ejercicio actual."
+      "explanation": "No basta con recibir el reintegro durante el ejercicio actual.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3162,11 +3368,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B10",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuándo puede realizarse ordinariamente una generación de crédito conforme a la LGP?",
       "back": "Una vez producido el ingreso efectivo que la justifica, dentro del ejercicio.",
       "article": "53.2–3",
-      "explanation": "Distinguir las excepciones de los apartados 3 y 5."
+      "explanation": "Distinguir las excepciones de los apartados 3 y 5.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3176,11 +3383,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B11",
-      "revision": 1,
-      "front": "¿Cuándo puede generarse crédito antes del ingreso efectivo según el artículo 53.3 LGP?",
+      "revision": 2,
+      "front": "¿En qué condiciones excepcionales puede generarse crédito presupuestario antes de recibir efectivamente el ingreso?",
       "back": "En organismos autónomos o Seguridad Social, por aportación del art. 53.2.a, con derecho reconocido o compromiso firme, e ingreso previsto en el propio ejercicio.",
       "article": "53.3",
-      "explanation": "Requisitos acumulativos, salvo la alternativa derecho reconocido/compromiso firme. Anticipar el cobro no permite anticipar el ejercicio."
+      "explanation": "Requisitos acumulativos, salvo la alternativa derecho reconocido/compromiso firme. Anticipar el cobro no permite anticipar el ejercicio.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3190,11 +3398,12 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B12",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Cuándo pueden los ingresos del ejercicio anterior generar crédito en el ejercicio corriente?",
       "back": "Excepcionalmente, si se realizaron efectivamente durante su último trimestre y cumplen los demás requisitos.",
       "article": "53.5",
-      "explanation": "Octubre a diciembre, no plazo móvil de 90 días. No restringida a OA y SS."
+      "explanation": "Octubre a diciembre, no plazo móvil de 90 días. No restringida a OA y SS.",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3204,12 +3413,13 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B13",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué generaciones de crédito reserva la LGP al ministro de Hacienda en el presupuesto del Estado?",
       "back": "B: bienes y servicios; C: inmovilizado; E: ingresos afectados.",
       "article": "62.1.b",
       "explanation": "Régimen general.",
-      "mnemonic": "BCE"
+      "mnemonic": "BCE",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3219,12 +3429,13 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B14",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué generaciones de crédito autoriza ordinariamente el ministro del departamento en el presupuesto del Estado?",
       "back": "A: aportaciones; D: reembolsos de préstamos; F: reintegros, previo informe favorable de Intervención Delegada.",
       "article": "63.1.b",
       "explanation": "Complemento de BCE.",
-      "mnemonic": "BCE"
+      "mnemonic": "BCE",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3234,12 +3445,13 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B15",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué generaciones de crédito puede autorizar ordinariamente el presidente o director de un organismo autónomo en su presupuesto?",
       "back": "A, B, D, E y F. C corresponde al ministro de Hacienda.",
       "article": "62.1.b y 63.2",
       "explanation": "Todas salvo C, sin perjuicio de avocación ministerial.",
-      "mnemonic": "BCE"
+      "mnemonic": "BCE",
+      "trainingStatus": "taught"
     },
     {
       "block": "IV",
@@ -3249,12 +3461,13 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B16",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué generaciones de crédito puede autorizar ordinariamente el presidente o director de una entidad de la Seguridad Social en su presupuesto?",
       "back": "Todas salvo C, que corresponde al ministro competente en Seguridad Social; particularidad ministerial de Sanidad para INGESA.",
       "article": "63.1 y 63.3.a",
       "explanation": "No confundir la competencia residual en OA y SS; sin perjuicio de avocación.",
-      "mnemonic": "BCE"
+      "mnemonic": "BCE",
+      "trainingStatus": "taught"
     }
   ],
   "questions": [
