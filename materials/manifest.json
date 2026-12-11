@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 33,
+  "revision": 34,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -10840,6 +10840,154 @@
       "priority": null,
       "origin": "generated",
       "conceptId": "provisional:ue:mandatos-contraste"
+    },
+    {
+      "id": "provisional:S-001.5-D7-P4",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes conductas constituye un principio de actuación en materia de buen gobierno según la Ley 19/2013?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mantener una conducta digna y tratar correctamente a los ciudadanos."
+        },
+        {
+          "id": "B",
+          "text": "Asumir la responsabilidad de las decisiones propias."
+        },
+        {
+          "id": "C",
+          "text": "Comunicar a los órganos competentes las actuaciones irregulares conocidas."
+        },
+        {
+          "id": "D",
+          "text": "Ejercer las funciones respetando el principio de imparcialidad."
+        }
+      ],
+      "correct": "C",
+      "article": "26.2.b.3.º",
+      "explanation": "Comunicar irregularidades es un principio de actuación; las otras tres conductas son principios generales.",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "priority": "B",
+      "sourceSession": "S-001.5 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:transparencia:buen-gobierno-principios",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "validity": "verified",
+      "verifiedDate": "2026-12-11"
+    },
+    {
+      "id": "provisional:S-001.5-D7-P7",
+      "revision": 1,
+      "statement": "Se solicita un documento que contiene información sobre las creencias religiosas de una persona. Antes de facilitarlo, se disocian los datos de manera que resulte imposible identificar a la persona afectada. ¿Qué consecuencia tiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sigue siendo imprescindible su consentimiento expreso y escrito."
+        },
+        {
+          "id": "B",
+          "text": "Solo puede autorizarse el acceso mediante una norma con rango de ley."
+        },
+        {
+          "id": "C",
+          "text": "La disociación no altera las restricciones aplicables a los datos personales."
+        },
+        {
+          "id": "D",
+          "text": "Dejan de aplicarse las restricciones de los apartados anteriores del artículo 15, sin perjuicio de otros límites que procedan."
+        }
+      ],
+      "correct": "D",
+      "article": "15.4",
+      "explanation": "La disociación que impide identificar a los afectados excluye las restricciones de los apartados 1 a 3 del artículo 15; no elimina otros límites aplicables.",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "priority": "B",
+      "sourceSession": "S-001.5 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:transparencia:acceso-disociacion",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "validity": "verified",
+      "verifiedDate": "2026-12-11"
+    },
+    {
+      "id": "provisional:S-001.5-D7-P10",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes conductas pertenece a los principios GENERALES de buen gobierno según la Ley 19/2013?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Guardar la debida reserva sobre las informaciones conocidas por razón del cargo."
+        },
+        {
+          "id": "B",
+          "text": "Poner en conocimiento de los órganos competentes las actuaciones irregulares."
+        },
+        {
+          "id": "C",
+          "text": "No utilizar la posición institucional para obtener ventajas personales."
+        },
+        {
+          "id": "D",
+          "text": "Asumir la responsabilidad de las decisiones propias y de los organismos que se dirigen."
+        }
+      ],
+      "correct": "D",
+      "article": "26.2.a.7.º",
+      "explanation": "Asumir responsabilidad es principio general. Reserva, comunicación de irregularidades y prohibición de ventajas personales son principios de actuación.",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "priority": "B",
+      "sourceSession": "S-001.5 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:transparencia:buen-gobierno-principios",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "validity": "verified",
+      "verifiedDate": "2026-12-11"
+    },
+    {
+      "id": "provisional:S-001.5-D7-P11",
+      "revision": 1,
+      "statement": "Un tercero afectado se opone expresamente a la divulgación de determinada información pública. La Administración concede el acceso pese a dicha oposición. ¿Qué actuación resulta correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Motivar la resolución y aplazar la entrega hasta que transcurra el plazo de recurso contencioso-administrativo sin interposición o se confirme judicialmente el derecho de acceso."
+        },
+        {
+          "id": "B",
+          "text": "Motivar la resolución y entregar necesariamente la información en diez días hábiles."
+        },
+        {
+          "id": "C",
+          "text": "Aplazar la entrega, pero sin necesidad de motivar la resolución por ser favorable."
+        },
+        {
+          "id": "D",
+          "text": "Denegar obligatoriamente el acceso por existir oposición de un tercero."
+        }
+      ],
+      "correct": "A",
+      "article": "20.2 y 22.2",
+      "explanation": "La resolución debe motivarse e indicar expresamente el aplazamiento del acceso. No se aplica sin más el plazo ordinario de formalización.",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "priority": "B",
+      "sourceSession": "S-001.5 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:transparencia:acceso-oposicion-terceros",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "validity": "verified",
+      "verifiedDate": "2026-12-11"
     }
   ],
   "visuals": [
