@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 31,
+  "revision": 32,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "id": "provisional:UE-CE-función",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué función tiene el Consejo Europeo?",
       "back": "Impulso y orientación política general. No legisla.",
       "block": "I",
@@ -50,7 +50,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 15.1",
+      "explanation": "El Consejo Europeo impulsa y orienta políticamente, sin legislar. El Consejo de la UE ejerce funciones legislativa y presupuestaria con el Parlamento, define políticas y coordina.",
       "trainingStatus": "taught"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "id": "provisional:UE-CE-presidente",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Cómo se elige al presidente del Consejo Europeo y cuánto dura su mandato?",
       "back": "Consejo Europeo, mayoría cualificada, 2,5 años renovables una vez.",
       "block": "I",
@@ -81,7 +81,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 15.5",
+      "explanation": "Distinguir la elección por mayoría cualificada del consenso como regla general de decisión. Patrón: 2,5 + 2,5 = 5.",
       "answerList": [
         "Consejo Europeo",
         "Mayoría cualificada",
@@ -185,7 +185,7 @@
     },
     {
       "id": "provisional:UE-C-MC",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué porcentajes de Estados y población exige la mayoría cualificada ordinaria del Consejo de la UE cuando participan todos los Estados miembros?",
       "back": "55 % de Estados, mínimo 15, y 65 % de población.",
       "block": "I",
@@ -195,7 +195,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 16.4",
+      "explanation": "Con 27 Estados, mayoría simple: 14, sin umbral de población. La norma determina qué mayoría se exige; no se sustituye por otra porque falten votos. En ordinaria rige la excepción de minoría de bloqueo de al menos cuatro Estados no favorables.",
       "mnemonic": "LILA = 55 % de Estados; SAL = 65 % de población",
       "answerList": [
         "55 % de Estados, mínimo 15",
@@ -205,7 +205,7 @@
     },
     {
       "id": "provisional:UE-C-MCR",
-      "revision": 4,
+      "revision": 5,
       "front": "Con los 27 Estados miembros, ¿cuántos Estados favorables se necesitan en el Consejo de la UE para la mayoría simple, la cualificada ordinaria y la cualificada reforzada?",
       "back": "Simple: 14. Cualificada ordinaria: 15 (55 %). Cualificada reforzada: 20 (72 %). En ambas cualificadas se exige además al menos el 65 % de población.",
       "block": "I",
@@ -215,7 +215,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "Patrón auxiliar 14-15-20. La mayoría cualificada ordinaria opera cuando el Consejo actúa a propuesta de la Comisión o del Alto Representante; la reforzada, cuando no actúa a propuesta de ninguno de ellos. Requisitos acumulativos, sin perjuicio de la regla de minoría de bloqueo aplicable. No extrapolar al régimen de participación parcial.",
+      "explanation": "Patrón 14-15-20. Cuando corresponde mayoría cualificada y no hay propuesta de Comisión ni Alto Representante, se aplica la reforzada: 72 % de Estados y 65 % de población. No extrapolar mínimos absolutos a participación parcial. En ordinaria, distinguir la regla especial de bloqueo.",
       "mnemonic": "FAENA = 72 % de Estados; SAL = 65 % de población",
       "trainingStatus": "taught",
       "answerList": [
@@ -226,9 +226,9 @@
     },
     {
       "id": "provisional:UE-C-bloqueo",
-      "revision": 3,
-      "front": "¿Qué requisitos tiene la minoría de bloqueo por población en el Consejo de la UE?",
-      "back": "Al menos cuatro Estados y más del 35 % de población.",
+      "revision": 4,
+      "front": "En una votación por mayoría cualificada ordinaria del Consejo de la UE con los 27 Estados, ¿bastan tres Estados no favorables que representan más del 35 % de población para bloquear?",
+      "back": "No. La minoría de bloqueo por población requiere al menos cuatro Estados y más del 35 % de población. Si solo tres Estados no votan a favor, se considera alcanzada la mayoría cualificada.",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE",
@@ -236,7 +236,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 16.4",
+      "explanation": "Contar todos los Estados no favorables, incluidas abstenciones, no solo votos en contra. También puede impedirse la aprobación por falta del mínimo de Estados favorables.",
       "trainingStatus": "taught"
     },
     {
@@ -292,7 +292,7 @@
     },
     {
       "id": "provisional:UE-COM-presidente",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Quién propone y quién elige al presidente de la Comisión Europea?",
       "back": "Consejo Europeo por mayoría cualificada; Parlamento por mayoría de miembros.",
       "block": "I",
@@ -302,7 +302,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TUE 17.7",
+      "explanation": "Si el candidato no obtiene la mayoría requerida, el Consejo Europeo propone otro por mayoría cualificada en el plazo de un mes desde ese resultado. No equivale a treinta días.",
       "answerList": [
         "Consejo Europeo por mayoría cualificada",
         "Parlamento por mayoría de miembros."
@@ -311,7 +311,7 @@
     },
     {
       "id": "provisional:UE-COM-lista",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Quién adopta la lista de candidatos a comisarios ordinarios de la Comisión Europea?",
       "back": "Consejo de la UE, de común acuerdo con el presidente electo de la Comisión.",
       "block": "I",
@@ -321,7 +321,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "Adoptar la lista no equivale a nombrar el colegio: el Consejo Europeo lo nombra tras la aprobación parlamentaria.",
+      "explanation": "Patrón de espejo: Consejo Europeo propone presidente; Parlamento elige; Consejo adopta lista con presidente electo; Parlamento aprueba colegio; Consejo Europeo nombra por mayoría cualificada.",
       "trainingStatus": "taught"
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "id": "provisional:UE-COM-cese",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Quién puede solicitar y quién declarar judicialmente el cese de un comisario europeo?",
       "back": "Consejo de la UE por mayoría simple o Comisión Europea pueden instarlo; el Tribunal de Justicia puede declararlo.",
       "block": "I",
@@ -370,7 +370,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "Por falta grave o incumplimiento de las condiciones necesarias para ejercer sus funciones. Distinguir de la dimisión exigida por el presidente de la Comisión y de la censura parlamentaria colectiva. El Consejo necesita mayoría SIMPLE para instar el cese judicial; no mayoría cualificada. El Consejo solicita y el Tribunal de Justicia decide.",
+      "explanation": "Por falta grave o incumplimiento de las condiciones necesarias. Consejo por mayoría simple o Comisión instan; Tribunal de Justicia decide. Solicitar no equivale a decidir. Diferenciar dimisión exigida por presidente de Comisión y censura parlamentaria colectiva.",
       "trainingStatus": "taught"
     },
     {
@@ -563,7 +563,7 @@
     },
     {
       "id": "provisional:UE-TJ-mandatos",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuánto duran los mandatos de jueces, abogados generales y presidente del Tribunal de Justicia de la UE? ¿Son renovables?",
       "back": "Seis años para jueces y abogados generales; tres para el presidente del Tribunal de Justicia. Renovables.",
       "block": "I",
@@ -573,7 +573,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 253–254",
+      "explanation": "Patrón 6-3 renovables: jueces y abogados generales del TJ, jueces del TG y miembros del Tribunal de Cuentas seis años; presidentes de los tres, tres años. TJ y TG: renovación parcial cada tres años.",
       "trainingStatus": "taught"
     },
     {
@@ -628,7 +628,7 @@
     },
     {
       "id": "provisional:UE-BCE-nombramiento",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Quién recomienda, quién es consultado y quién nombra a los miembros del Comité Ejecutivo del Banco Central Europeo?",
       "back": "El Consejo de la UE recomienda; se consulta al Parlamento Europeo y al Consejo de Gobierno del BCE; el Consejo Europeo nombra por mayoría cualificada.",
       "block": "I",
@@ -638,7 +638,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "El Parlamento es consultado: no aprueba ni nombra.",
+      "explanation": "Contraste: Parlamento aprueba el colegio de comisarios, pero solo es consultado en el BCE. Consejo Europeo nombra en ambos procedimientos por mayoría cualificada.",
       "trainingStatus": "taught"
     },
     {
@@ -673,7 +673,7 @@
     },
     {
       "id": "provisional:UE-TC-nombramiento",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Quién nombra a los miembros del Tribunal de Cuentas de la Unión Europea?",
       "back": "Consejo, previa consulta al Parlamento.",
       "block": "I",
@@ -683,12 +683,12 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "TFUE 286.2",
+      "explanation": "No confundir Consejo de la UE, que nombra a los miembros del Tribunal de Cuentas previa consulta parlamentaria, con Consejo Europeo, que nombra Comisión y Comité Ejecutivo BCE.",
       "trainingStatus": "taught"
     },
     {
       "id": "provisional:UE-TC-mandatos",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Cuánto duran los mandatos de los miembros y del presidente del Tribunal de Cuentas de la UE y qué límites tienen sus renovaciones?",
       "back": "Miembros: seis años; presidente: tres años. Ambos renovables, sin máximo de renovaciones establecido por el tratado.",
       "block": "I",
@@ -698,7 +698,7 @@
       "referenceStatus": "provisional",
       "sourceSession": "S-001.4",
       "priority": null,
-      "explanation": "No confundir con los ocho años no renovables del Comité Ejecutivo del BCE ni con los dos años y medio renovables una sola vez del presidente del Consejo Europeo.",
+      "explanation": "Renovable no significa renovación automática. El tratado no fija máximo; contrastar con una sola renovación del presidente del Consejo Europeo y los ocho años no renovables del Comité Ejecutivo BCE.",
       "trainingStatus": "taught"
     },
     {
@@ -3472,6 +3472,21 @@
       "article": "63.1 y 63.3.a",
       "explanation": "No confundir la competencia residual en OA y SS; sin perjuicio de avocación.",
       "mnemonic": "BCE",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:UE-C-composición",
+      "revision": 1,
+      "front": "¿Debe representar necesariamente a cada Estado miembro en el Consejo de la UE el ministro titular competente?",
+      "back": "No. Un representante de rango ministerial facultado para comprometer al Gobierno de su Estado y votar.",
+      "explanation": "Las distintas formaciones no constituyen instituciones diferentes.",
+      "law": "TUE",
+      "article": "16.2",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
       "trainingStatus": "taught"
     }
   ],
@@ -10485,6 +10500,346 @@
       "origin": "generated",
       "conceptId": "provisional:ue:nombramientos-contraste",
       "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P01",
+      "revision": 1,
+      "statement": "Señala la afirmación INCORRECTA respecto al Consejo Europeo.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Define las orientaciones y prioridades políticas generales de la Unión."
+        },
+        {
+          "id": "B",
+          "text": "Ejerce conjuntamente con el Parlamento la función presupuestaria."
+        },
+        {
+          "id": "C",
+          "text": "El presidente de la Comisión forma parte de su composición."
+        },
+        {
+          "id": "D",
+          "text": "El Alto Representante participa en sus trabajos."
+        }
+      ],
+      "correct": "B",
+      "article": "TUE 15 y 16",
+      "explanation": "La función presupuestaria compartida corresponde al Consejo de la UE.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:consejos"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P03",
+      "revision": 1,
+      "statement": "Respecto a la composición del Consejo de la Unión Europea, señala la afirmación correcta.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cada Estado está representado por una persona de rango ministerial facultada para comprometer a su Gobierno y votar."
+        },
+        {
+          "id": "B",
+          "text": "Cada Estado debe estar representado necesariamente por el ministro titular competente en la materia."
+        },
+        {
+          "id": "C",
+          "text": "Está integrado permanentemente por los ministros de Asuntos Exteriores."
+        },
+        {
+          "id": "D",
+          "text": "Está formado por los jefes de Gobierno, asistidos por los ministros competentes."
+        }
+      ],
+      "correct": "A",
+      "article": "TUE 16.2",
+      "explanation": "No se exige que sea el ministro titular.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-composicion"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P04",
+      "revision": 1,
+      "statement": "¿Cuál es la regla general de adopción de decisiones del Consejo de la UE, salvo disposición contraria de los tratados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consenso."
+        },
+        {
+          "id": "B",
+          "text": "Mayoría simple."
+        },
+        {
+          "id": "C",
+          "text": "Mayoría cualificada."
+        },
+        {
+          "id": "D",
+          "text": "Unanimidad."
+        }
+      ],
+      "correct": "C",
+      "article": "TUE 16.3",
+      "explanation": "Distinguir del consenso del Consejo Europeo.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-regla"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P05",
+      "revision": 1,
+      "statement": "En una votación por mayoría cualificada sobre una propuesta de la Comisión, con participación de los 27 Estados, votan a favor 18 Estados que representan el 64 % de la población. ¿Cuál es el resultado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se adopta porque supera el mínimo de 15 Estados."
+        },
+        {
+          "id": "B",
+          "text": "No se adopta porque no cumple el requisito de población."
+        },
+        {
+          "id": "C",
+          "text": "Se adopta porque supera la mayoría simple de Estados."
+        },
+        {
+          "id": "D",
+          "text": "No se adopta porque necesita al menos 20 Estados."
+        }
+      ],
+      "correct": "B",
+      "article": "TUE 16.4",
+      "explanation": "No alcanza 65 %; hay nueve Estados no favorables, por lo que no opera la excepción de minoría inferior a cuatro.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-mc"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P07",
+      "revision": 1,
+      "statement": "En una votación por mayoría cualificada ordinaria, 24 Estados que representan el 63 % de la población votan a favor y los otros tres votan en contra. ¿Qué sucede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se considera alcanzada la mayoría cualificada porque no se reúne el mínimo de Estados necesario para formar una minoría de bloqueo."
+        },
+        {
+          "id": "B",
+          "text": "La decisión no se adopta porque el requisito del 65 % no admite excepciones."
+        },
+        {
+          "id": "C",
+          "text": "La decisión no se adopta porque cualquier grupo que represente más del 35 % de la población puede bloquearla."
+        },
+        {
+          "id": "D",
+          "text": "Es necesario repetir la votación aplicando la mayoría cualificada reforzada."
+        }
+      ],
+      "correct": "A",
+      "article": "TUE 16.4",
+      "explanation": "Solo tres Estados no favorables; se considera alcanzada la mayoría.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-bloqueo"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P08",
+      "revision": 1,
+      "statement": "En una votación del Consejo de la UE que exige unanimidad, 23 miembros votan a favor y los otros cuatro, presentes en la reunión, se abstienen. ¿Qué consecuencia tiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La decisión no se adopta porque son necesarios 27 votos favorables."
+        },
+        {
+          "id": "B",
+          "text": "La decisión requiere una posterior ratificación del Consejo Europeo."
+        },
+        {
+          "id": "C",
+          "text": "La decisión puede adoptarse porque las abstenciones no impiden la unanimidad."
+        },
+        {
+          "id": "D",
+          "text": "La decisión únicamente puede adoptarse si los cuatro miembros representan menos del 35 % de la población."
+        }
+      ],
+      "correct": "C",
+      "article": "TFUE 238.4",
+      "explanation": "Las abstenciones de miembros presentes o representados no impiden unanimidad.",
+      "law": "TFUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-abstencion"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P09",
+      "revision": 1,
+      "statement": "En relación con la presidencia de las formaciones del Consejo de la UE, señala la afirmación correcta.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Todas las formaciones están presididas por el presidente del Consejo Europeo."
+        },
+        {
+          "id": "B",
+          "text": "La presidencia corresponde con carácter general a los Estados por rotación semestral, salvo la formación de Asuntos Exteriores."
+        },
+        {
+          "id": "C",
+          "text": "Todas las formaciones están presididas por el Estado que ejerce la presidencia rotatoria, sin excepciones."
+        },
+        {
+          "id": "D",
+          "text": "La presidencia de Asuntos Generales corresponde al Alto Representante."
+        }
+      ],
+      "correct": "B",
+      "article": "TUE 16.9 y 18.3",
+      "explanation": "Asuntos Exteriores la preside el Alto Representante.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-presidencia"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P11",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones distingue correctamente los procedimientos de nombramiento de la Comisión y del Comité Ejecutivo del BCE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En ambos casos nombra el Consejo Europeo, pero el Parlamento aprueba el colegio de comisarios y es consultado respecto al Comité Ejecutivo."
+        },
+        {
+          "id": "B",
+          "text": "En ambos casos nombra el Consejo Europeo, previa aprobación del Parlamento."
+        },
+        {
+          "id": "C",
+          "text": "En ambos casos nombra el Consejo, previa consulta al Parlamento."
+        },
+        {
+          "id": "D",
+          "text": "El Consejo Europeo nombra a la Comisión y el Parlamento nombra al Comité Ejecutivo del BCE."
+        }
+      ],
+      "correct": "A",
+      "article": "TUE 17.7; TFUE 283.2",
+      "explanation": "Aprobación frente a consulta.",
+      "law": "TUE y TFUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:nombramientos-contraste"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P13",
+      "revision": 1,
+      "statement": "Señala la relación INCORRECTA entre órgano competente y nombramiento en las instituciones de la UE.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gobiernos de los Estados miembros de común acuerdo — jueces del Tribunal de Justicia."
+        },
+        {
+          "id": "B",
+          "text": "Consejo Europeo — miembros del Tribunal de Cuentas."
+        },
+        {
+          "id": "C",
+          "text": "Consejo Europeo — miembros del Comité Ejecutivo del BCE."
+        },
+        {
+          "id": "D",
+          "text": "Consejo — miembros del Tribunal de Cuentas, previa consulta al Parlamento."
+        }
+      ],
+      "correct": "B",
+      "article": "TFUE 253, 283.2 y 286.2",
+      "explanation": "El Consejo de la UE nombra a los miembros del Tribunal de Cuentas.",
+      "law": "TFUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:nombramientos-contraste"
+    },
+    {
+      "id": "provisional:S-002.4-EF-P15",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes combinaciones de mandatos y renovaciones de cargos de la UE es íntegramente correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Presidente del Consejo Europeo: dos años y medio renovables una vez; miembros del Comité Ejecutivo del BCE: ocho años no renovables; jueces del Tribunal de Justicia: seis años renovables."
+        },
+        {
+          "id": "B",
+          "text": "Presidente del Consejo Europeo: dos años y medio sin límite de renovaciones; miembros del Comité Ejecutivo del BCE: ocho años no renovables; jueces del Tribunal de Justicia: seis años renovables."
+        },
+        {
+          "id": "C",
+          "text": "Presidente del Consejo Europeo: cinco años no renovables; miembros del Comité Ejecutivo del BCE: ocho años renovables una vez; jueces del Tribunal de Justicia: seis años renovables."
+        },
+        {
+          "id": "D",
+          "text": "Presidente del Consejo Europeo: dos años y medio renovables una vez; miembros del Comité Ejecutivo del BCE: seis años renovables; jueces del Tribunal de Justicia: ocho años no renovables."
+        }
+      ],
+      "correct": "A",
+      "article": "TUE 15.5; TFUE 253 y 283.2",
+      "explanation": "Patrones de mandatos: 2,5 una renovación; 8 no renovables; 6 renovables.",
+      "law": "TUE y TFUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "sourceSession": "S-002.4",
+      "referenceStatus": "provisional",
+      "priority": null,
+      "origin": "generated",
+      "conceptId": "provisional:ue:mandatos-contraste"
     }
   ],
   "visuals": [
@@ -13884,6 +14239,42 @@
       "article": "62.1.b y 63",
       "type": "conceptual",
       "status": "pending"
+    },
+    {
+      "id": "provisional:UE-C-14-15-20",
+      "revision": 1,
+      "word": "14-15-20",
+      "description": "Con los 27 Estados: simple 14, cualificada ordinaria 15 y reforzada 20; ambas cualificadas requieren además 65 % de población, con regla especial de bloqueo aplicable.",
+      "article": "TUE 16.4; TFUE 238",
+      "law": "TUE y TFUE",
+      "block": "I",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:UE-COM-espejo",
+      "revision": 1,
+      "word": "Patrón de espejo",
+      "description": "Consejo Europeo propone presidente; Parlamento elige; Consejo adopta lista; Parlamento aprueba colegio; Consejo Europeo nombra.",
+      "article": "TUE 17.7",
+      "law": "TUE y TFUE",
+      "block": "I",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:UE-MANDATOS-familias",
+      "revision": 1,
+      "word": "Familias de mandatos",
+      "description": "Presidente Consejo Europeo 2,5 + 2,5; Parlamento y Comisión 5; tribunales 6-3 renovables; Comité Ejecutivo BCE 8 no renovables.",
+      "article": "TUE 14,15,17; TFUE 253,254,283,286",
+      "law": "TUE y TFUE",
+      "block": "I",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
     }
   ],
   "reinforcement": [
