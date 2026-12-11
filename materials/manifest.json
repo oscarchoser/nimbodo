@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 32,
+  "revision": 33,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -13692,6 +13692,325 @@
               "Art. 62.2: discrepancia de ministerio u OA remitida a Hacienda: acuerda o deniega.",
               "OA: avocación ministerial comunicada a DGP.",
               "INGESA: competencia ministerial correspondiente de Sanidad."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.4/01",
+      "revision": 1,
+      "title": "Los dos Consejos",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 15, 16, 18; TFUE 235, 236",
+      "session": "S-002.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.4_Ficha_01.png",
+      "sourceFilename": "S-002.4_Ficha_01.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Los dos Consejos",
+        "norma": "TUE 15, 16, 18; TFUE 235, 236",
+        "sesion": "S-002.4",
+        "ficha": "01",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Dos instituciones, dos funciones",
+            "filas": [
+              [
+                "Clave",
+                "Consejo Europeo",
+                "Consejo de la UE"
+              ],
+              [
+                "Quién",
+                "Jefes de Estado o Gobierno + dos presidentes",
+                "Un representante de rango ministerial por Estado"
+              ],
+              [
+                "Función",
+                "Impulso y orientación política; no legisla",
+                "Legisla y aprueba presupuesto con Parlamento; coordina políticas"
+              ],
+              [
+                "Regla general",
+                "Consenso",
+                "Mayoría cualificada"
+              ],
+              [
+                "Presidencia",
+                "2,5 años; una renovación",
+                "Rotación de Estados: 6 meses"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Precisiones",
+            "filas": [
+              "Alto Representante: participa en Consejo Europeo, no es miembro. Los presidentes del Consejo Europeo y Comisión no votan.",
+              "Consejo Europeo: dos reuniones por semestre; presidente elegido por mayoría cualificada.",
+              "Consejo de la UE: diez formaciones; Asuntos Exteriores presidida por Alto Representante."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.4/02",
+      "revision": 1,
+      "title": "Mayorías del Consejo",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 16.4; TFUE 238",
+      "session": "S-002.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.4_Ficha_02.png",
+      "sourceFilename": "S-002.4_Ficha_02.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Mayorías del Consejo",
+        "norma": "TUE 16.4; TFUE 238",
+        "sesion": "S-002.4",
+        "ficha": "02",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Con los 27 Estados participantes",
+            "filas": [
+              [
+                "Mayoría",
+                "Estados",
+                "Población"
+              ],
+              [
+                "Simple",
+                "14",
+                "No se exige"
+              ],
+              [
+                "Cualificada ordinaria",
+                "55 %; mínimo 15",
+                "65 %"
+              ],
+              [
+                "Cualificada reforzada",
+                "72 %; mínimo 20",
+                "65 %"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Primero identifica la regla",
+            "filas": [
+              "La mayoría cualificada es la regla general del Consejo. Reforzada si no actúa a propuesta de Comisión ni Alto Representante, cuando corresponde mayoría cualificada.",
+              "Ordinaria: 18 Estados y 64 % de población no bastan. Reforzada: 19 Estados y 80 % tampoco bastan.",
+              "Ordinaria: si solo tres Estados se oponen, se considera alcanzada la mayoría cualificada. Para bloquear por población: al menos cuatro Estados y más del 35 %.",
+              "Unanimidad: las abstenciones de miembros presentes o representados no impiden decidir."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Patrones",
+            "filas": [
+              "14-15-20. LILA = 55; SAL = 65; FAENA = 72.",
+              "No extrapolar los mínimos absolutos a participación parcial."
+            ]
+          }
+        ]
+      },
+      "validationNote": "La excepción de cuatro Estados se interpreta contando todos los Estados no favorables, incluidas abstenciones, no únicamente votos en contra; mayoría ordinaria con 27 participantes."
+    },
+    {
+      "id": "provisional:S-002.4/03",
+      "revision": 1,
+      "title": "Nombrar: Comisión y BCE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 17.7, 18.1; TFUE 283.2",
+      "session": "S-002.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.4_Ficha_03.png",
+      "sourceFilename": "S-002.4_Ficha_03.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Nombrar: Comisión y BCE",
+        "norma": "TUE 17.7, 18.1; TFUE 283.2",
+        "sesion": "S-002.4",
+        "ficha": "03",
+        "secciones": [
+          {
+            "tipo": "pasos",
+            "titulo": "Comisión: patrón de espejo",
+            "filas": [
+              "Consejo Europeo propone candidato a presidente (mayoría cualificada).",
+              "Parlamento elige presidente (mayoría de sus miembros).",
+              "Consejo adopta lista con presidente electo.",
+              "Parlamento aprueba el colegio.",
+              "Consejo Europeo nombra la Comisión (mayoría cualificada)."
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Comité Ejecutivo del BCE",
+            "filas": [
+              "Consejo recomienda candidatos.",
+              "Parlamento y Consejo de Gobierno del BCE son consultados.",
+              "Consejo Europeo nombra por mayoría cualificada."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Verbos distintos",
+            "filas": [
+              "Comisión: Parlamento aprueba el colegio. BCE: Parlamento es consultado.",
+              "Si no se elige presidente de Comisión, Consejo Europeo propone otro en un mes. Alto Representante: nombrado por Consejo Europeo por mayoría cualificada con aprobación del presidente de Comisión."
+            ]
+          }
+        ]
+      },
+      "validationNote": "El plazo de un mes comienza cuando el candidato no obtiene la mayoría requerida; el nuevo candidato se propone por mayoría cualificada del Consejo Europeo."
+    },
+    {
+      "id": "provisional:S-002.4/04",
+      "revision": 1,
+      "title": "Nombramientos y ceses",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 17.6-7; TFUE 234, 247, 253-255, 283, 286",
+      "session": "S-002.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.4_Ficha_04.png",
+      "sourceFilename": "S-002.4_Ficha_04.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Nombramientos y ceses",
+        "norma": "TUE 17.6-7; TFUE 234, 247, 253-255, 283, 286",
+        "sesion": "S-002.4",
+        "ficha": "04",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Quién nombra",
+            "filas": [
+              [
+                "Órgano",
+                "Nombramiento"
+              ],
+              [
+                "Consejo Europeo",
+                "Comisión y Comité Ejecutivo BCE"
+              ],
+              [
+                "Consejo de la UE",
+                "Tribunal de Cuentas, previa consulta al Parlamento"
+              ],
+              [
+                "Gobiernos de común acuerdo",
+                "Jueces y abogados generales del Tribunal de Justicia; jueces del Tribunal General, previa consulta al comité de idoneidad"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Tres vías de salida de comisarios",
+            "filas": [
+              "Presidente de Comisión: exige dimisión de un comisario ordinario.",
+              "Parlamento: censura colectiva; 2/3 de votos emitidos que representen mayoría de miembros.",
+              "Consejo por mayoría simple o Comisión: insta cese judicial por falta grave o incumplimiento de requisitos. Tribunal de Justicia decide."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "Gobiernos de común acuerdo no equivale jurídicamente a Consejo por unanimidad.",
+              "Consejo solicita el cese judicial; no lo decide."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.4/05",
+      "revision": 1,
+      "title": "Mandatos y renovación",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TUE y TFUE",
+      "article": "TUE 14, 15, 17; TFUE 253, 254, 283, 286",
+      "session": "S-002.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.4_Ficha_05.png",
+      "sourceFilename": "S-002.4_Ficha_05.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Mandatos y renovación",
+        "norma": "TUE 14, 15, 17; TFUE 253, 254, 283, 286",
+        "sesion": "S-002.4",
+        "ficha": "05",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Familias de mandatos",
+            "filas": [
+              [
+                "Cargo",
+                "Duración",
+                "Renovación"
+              ],
+              [
+                "Presidente Consejo Europeo",
+                "2,5 años",
+                "Una vez"
+              ],
+              [
+                "Parlamento / Comisión",
+                "5 años",
+                "No confundir con otros límites"
+              ],
+              [
+                "Jueces y abogados generales TJ / jueces TG",
+                "6 años",
+                "Renovable"
+              ],
+              [
+                "Miembros Tribunal de Cuentas",
+                "6 años",
+                "Renovable"
+              ],
+              [
+                "Presidentes TJ, TG y Tribunal de Cuentas",
+                "3 años",
+                "Renovable"
+              ],
+              [
+                "Comité Ejecutivo BCE",
+                "8 años",
+                "No renovable"
+              ]
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Patrones",
+            "filas": [
+              "Familia política: 2,5 + 2,5 = 5. Tribunales: 6-3 renovables. BCE: 8 no renovables."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Renovación no automática",
+            "filas": [
+              "Tribunal de Cuentas: el tratado no fija máximo de renovaciones.",
+              "TJ y TG: renovación parcial cada tres años."
             ]
           }
         ]
