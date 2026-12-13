@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 40,
-  "message": "S-002.6-P: conciliación de tarjetas sobre transferencias, generaciones, notificaciones y transparencia.",
+  "revision": 41,
+  "message": "S-002.6-T: precisión del acceso a información pública y dos variantes de test presupuestario.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -1211,12 +1211,12 @@
     },
     {
       "id": "provisional:S-001.5-T33",
-      "revision": 3,
+      "revision": 4,
       "front": "En materia de acceso a información pública, ¿cuál es el plazo máximo de formalización cuando no puede facilitarse la información al notificar?",
       "back": "10 días hábiles, sin perjuicio de la excepción por oposición de terceros.",
       "law": "Ley 19/2013",
-      "article": "Art. 22.1 y art. 30 de la Ley 39/2015.",
-      "explanation": "Art. 22.1 y art. 30 de la Ley 39/2015.",
+      "article": "22.1–2 Ley 19/2013; 30.2 Ley 39/2015",
+      "explanation": "Resolver la solicitud (art. 20) y facilitar efectivamente la información (art. 22) son actuaciones distintas. Diez días hábiles conforme al art. 30.2 LPAC, sin perjuicio de la oposición de terceros del art. 22.2.",
       "block": "II",
       "unit": "Transparencia",
       "priority": "B",
@@ -12085,6 +12085,80 @@
       "origin": "generated",
       "conceptId": "provisional:lpac:notificacion-infructuosa",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-002.6-T/P14",
+      "revision": 1,
+      "statement": "Se obtiene un ingreso procedente del reembolso de un préstamo anteriormente concedido por un organismo público. Si se tramita una generación de crédito por dicho ingreso, ¿a qué tipo de créditos podrá destinarse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A cualquier crédito de operaciones corrientes."
+        },
+        {
+          "id": "B",
+          "text": "Exclusivamente a inversiones reales."
+        },
+        {
+          "id": "C",
+          "text": "A créditos destinados a gastos financieros."
+        },
+        {
+          "id": "D",
+          "text": "A créditos destinados a la concesión de nuevos préstamos."
+        }
+      ],
+      "correct": "D",
+      "article": "53.2.d y 53.4",
+      "explanation": "El reembolso de préstamos solo permite generar créditos destinados a nuevos préstamos.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "priority": "A",
+      "sourceSession": "S-002.6-T",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:generacion-reembolso",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-13"
+    },
+    {
+      "id": "provisional:S-002.6-T/P28",
+      "revision": 1,
+      "statement": "Un crédito fue incrementado mediante un suplemento de crédito durante el ejercicio. Con carácter general y sin concurrir ninguna excepción legal a las restricciones de las transferencias, ¿puede minorarse posteriormente mediante una transferencia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, porque el suplemento pierde su naturaleza una vez integrado en el presupuesto."
+        },
+        {
+          "id": "B",
+          "text": "No, por tratarse de un crédito previamente incrementado mediante suplemento."
+        },
+        {
+          "id": "C",
+          "text": "Sí, siempre que la transferencia se produzca dentro del mismo programa."
+        },
+        {
+          "id": "D",
+          "text": "No, excepto cuando lo autorice el titular del organismo con carácter discrecional."
+        }
+      ],
+      "correct": "B",
+      "article": "52.1.c",
+      "explanation": "La prohibición general afecta a la minoración de créditos extraordinarios, suplementados o ampliados durante el ejercicio, no a su incremento.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias de crédito",
+      "priority": "A",
+      "sourceSession": "S-002.6-T",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:transferencia-minoracion-esa",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-13"
     }
   ],
   "visuals": [
