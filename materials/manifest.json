@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 39,
-  "message": "S-002.2 D+3: precisiones de notificaciones y variantes de test conciliadas.",
+  "revision": 40,
+  "message": "S-002.6-P: conciliación de tarjetas sobre transferencias, generaciones, notificaciones y transparencia.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -1144,12 +1144,12 @@
     },
     {
       "id": "provisional:S-001.5-T29",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuál es el plazo para resolver y notificar una solicitud de acceso a información pública?",
       "back": "Un mes desde su recepción por el órgano competente para resolver, ampliable por otro mes por volumen o complejidad, previa notificación.",
       "law": "Ley 19/2013",
       "article": "Art. 20.1.",
-      "explanation": "Art. 20.1.",
+      "explanation": "Art. 20.1. Régimen específico de acceso: no exige agotar medios personales y materiales como la ampliación excepcional del art. 23 LPAC.",
       "block": "II",
       "unit": "Transparencia",
       "priority": "B",
@@ -1159,12 +1159,12 @@
     },
     {
       "id": "provisional:S-001.5-T30",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué sentido tiene el silencio administrativo en una solicitud de acceso a información pública?",
       "back": "Negativo. Subsiste la obligación de resolver expresamente.",
       "law": "Ley 19/2013",
       "article": "Art. 20.4 y Ley 39/2015.",
-      "explanation": "Art. 20.4 y Ley 39/2015.",
+      "explanation": "Art. 20.4 y Ley 39/2015. No existe un plazo adicional de quince días hábiles para resolver tras el silencio negativo. Distinguir resolución, formalización del acceso y audiencia de terceros (arts. 21 y 24.3 LPAC).",
       "block": "II",
       "unit": "Transparencia",
       "priority": "B",
@@ -2975,12 +2975,12 @@
     },
     {
       "id": "provisional:S-002.1/ministros",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Dentro de qué ámbito presupuestario pueden los ministros autorizar ordinariamente transferencias de crédito en el presupuesto del Estado?",
       "back": "Mismo programa o programas del mismo servicio.",
       "law": "Ley 47/2003",
       "article": "63.1.a",
-      "explanation": "Límite estructural: mismo programa o programas del mismo servicio. Informe previo favorable de Intervención Delegada y restantes límites del art. 63.1.a. El informe es requisito de control, distinto de la autorización; también se exige en el ejercicio de competencias de generación del art. 63.1.b.",
+      "explanation": "Límite estructural: mismo programa o programas del mismo servicio. Informe previo favorable de Intervención Delegada y restantes límites del art. 63.1.a. El informe es requisito de control, distinto de la autorización; también se exige en el ejercicio de competencias de generación del art. 63.1.b. Entre servicios distintos del mismo ministerio, la autorización corresponde ordinariamente a Hacienda (art. 62.1.a), si no existe competencia excepcional.",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
@@ -3176,11 +3176,11 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B03",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Puede la Administración cursar una notificación dentro de los diez días hábiles desde que dicta el acto e incumplir el plazo máximo para resolver y notificar?",
       "back": "Sí. Son obligaciones distintas: cursar en diez días hábiles no amplía el plazo máximo del procedimiento. A efectos de cumplir este último, basta el texto íntegro y el intento acreditado; en vía electrónica, la puesta a disposición dentro del plazo.",
       "article": "21, 40.2, 40.4 y 43.3",
-      "explanation": "El cumplimiento temporal de la Administración no equivale al comienzo del plazo de recurso del interesado. Una resolución dictada en plazo no basta por sí sola. Ejemplo: resolución el 16 de junio, plazo máximo hasta el 18 y puesta a disposición el 19: se cumple el plazo de diez días hábiles para cursar, pero no el plazo máximo del procedimiento.",
+      "explanation": "El cumplimiento temporal de la Administración no equivale al comienzo del plazo de recurso del interesado. Una resolución dictada en plazo no basta por sí sola. Ejemplo: resolución el 16 de junio, plazo máximo hasta el 18 y puesta a disposición el 19: se cumple el plazo de diez días hábiles para cursar, pero no el plazo máximo del procedimiento. La práctica electrónica se produce al acceder al contenido (art. 43.2); la puesta a disposición tempestiva cumple la obligación del art. 40.4 aunque el acceso sea posterior.",
       "mnemonic": "Dos relojes",
       "trainingStatus": "taught"
     },
@@ -3283,11 +3283,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B04",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué finalidad deben tener las aportaciones conjuntas que permiten generar crédito presupuestario?",
       "back": "Financiar conjuntamente gastos comprendidos por su naturaleza en los fines u objetivos de las entidades correspondientes.",
       "article": "53.2.a",
-      "explanation": "Comprobar también los aportantes y receptores comprendidos en la norma.",
+      "explanation": "Comprobar también los aportantes y receptores comprendidos en la norma. Ejemplo: una aportación destinada a equipamiento informático inventariable debe financiar ese destino (capítulo 6), no asistencia técnica ajena a la finalidad de la aportación (art. 42).",
       "trainingStatus": "taught"
     },
     {
@@ -3388,11 +3388,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B11",
-      "revision": 2,
+      "revision": 3,
       "front": "¿En qué condiciones excepcionales puede generarse crédito presupuestario antes de recibir efectivamente el ingreso?",
       "back": "En organismos autónomos o Seguridad Social, por aportación del art. 53.2.a, con derecho reconocido o compromiso firme, e ingreso previsto en el propio ejercicio.",
       "article": "53.3",
-      "explanation": "Requisitos acumulativos, salvo la alternativa derecho reconocido/compromiso firme. Anticipar el cobro no permite anticipar el ejercicio.",
+      "explanation": "Requisitos acumulativos, salvo la alternativa derecho reconocido/compromiso firme. Anticipar el cobro no permite anticipar el ejercicio. Esta excepción no se extiende al presupuesto del Estado.",
       "trainingStatus": "taught"
     },
     {
@@ -3997,6 +3997,21 @@
       "priority": null,
       "sourceSession": "S-002.5",
       "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.6-P-B01",
+      "revision": 1,
+      "block": "IV",
+      "unit": "Transferencias de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.6-P",
+      "referenceStatus": "provisional",
+      "front": "¿La vinculación específica de un crédito impide minorarlo mediante transferencia?",
+      "back": "No necesariamente. Impide utilizarlo directamente fuera de su finalidad vinculante, pero no constituye por sí misma una prohibición de transferencia.",
+      "article": "43, 52 y 63.1.a",
+      "explanation": "Distinguir vinculación, restricciones y competencia. La limitación ministerial relativa a los créditos del art. 43.2 se refiere a su incremento. Para minorarlos, comprobar las restantes restricciones y la competencia.",
       "trainingStatus": "taught"
     }
   ],
