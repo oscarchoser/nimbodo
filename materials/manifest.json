@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 36,
+  "revision": 37,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -3060,12 +3060,12 @@
     },
     {
       "id": "provisional:S-002.1/SS-competencia",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué ámbito ordinario tienen los directores de entidades de Seguridad Social para autorizar transferencias?",
       "back": "Mismo capítulo y entidad.",
       "law": "Ley 47/2003",
       "article": "63.3.c",
-      "explanation": "Incluso dentro del mismo programa debe mantenerse el mismo capítulo. Entre programas, misma entidad y capítulo. Respetar límites de personal, actuaciones protocolarias y representativas y objetivos de programas. Distinguir legalidad material y órgano competente.",
+      "explanation": "Incluso dentro del mismo programa debe mantenerse el mismo capítulo. Entre programas, misma entidad y capítulo. Respetar límites de personal, actuaciones protocolarias y representativas y objetivos de programas. Distinguir legalidad material y órgano competente. Ejemplo: transferencia del capítulo 2 al 6 en el INSS dentro del mismo programa: si cumple las restantes condiciones legales, puede realizarse, pero la autorización corresponde ordinariamente al ministro competente en Seguridad Social, no al director.",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
@@ -3418,11 +3418,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B13",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué generaciones de crédito reserva la LGP al ministro de Hacienda en el presupuesto del Estado?",
       "back": "B: bienes y servicios; C: inmovilizado; E: ingresos afectados.",
       "article": "62.1.b",
-      "explanation": "Régimen general.",
+      "explanation": "Régimen general. Ejemplo: ministerio que obtiene ingresos adicionales efectivos por servicios y financia gastos de la misma naturaleza: generación autorizada por Hacienda, no por el ministro del departamento.",
       "mnemonic": "BCE",
       "trainingStatus": "taught"
     },
@@ -3450,11 +3450,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B15",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué generaciones de crédito puede autorizar ordinariamente el presidente o director de un organismo autónomo en su presupuesto?",
       "back": "A, B, D, E y F. C corresponde al ministro de Hacienda.",
       "article": "62.1.b y 63.2",
-      "explanation": "Todas salvo C, sin perjuicio de avocación ministerial.",
+      "explanation": "Todas salvo C, sin perjuicio de avocación ministerial. Para una aportación conjunta con compromiso firme o derecho reconocido e ingreso previsto en el propio ejercicio, puede autorizar la generación anticipada el presidente o director del OA, previo informe favorable de Intervención Delegada. La anticipación no cambia la competencia.",
       "mnemonic": "BCE",
       "trainingStatus": "taught"
     },
@@ -8911,7 +8911,7 @@
     },
     {
       "id": "provisional:S-002.1-final-P14",
-      "revision": 1,
+      "revision": 2,
       "statement": "El director de una entidad de la Seguridad Social pretende transferir crédito del capítulo 2 al capítulo 6 dentro de un mismo programa. La operación respeta las restricciones generales. ¿Cuál es la respuesta correcta?",
       "options": [
         {
@@ -8940,7 +8940,11 @@
       "explanation": "Distinguir legalidad y competencia.",
       "referenceStatus": "provisional",
       "priority": "A",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "validity": "verified",
+      "verifiedDate": "2026-12-13",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "conceptId": "provisional:lgp:transferencia-competencia-ss"
     },
     {
       "id": "provisional:S-002.1-final-P15",
@@ -10383,7 +10387,7 @@
     },
     {
       "id": "provisional:S-002.3/D1/P04",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un organismo autónomo recibe en abril de 2026 el reintegro de un pago indebido que efectuó en diciembre de 2025 con cargo al presupuesto de aquel ejercicio. ¿Puede generar crédito en 2026 por el supuesto de reintegros de pagos indebidos?",
       "options": [
         {
@@ -10414,7 +10418,9 @@
       "referenceStatus": "provisional",
       "origin": "generated",
       "conceptId": "provisional:lgp:generacion-reintegros",
-      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-13"
     },
     {
       "id": "provisional:S-002.3/D1/P06",
@@ -10453,7 +10459,7 @@
     },
     {
       "id": "provisional:S-002.3/D1/P10",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un ministerio obtiene efectivamente ingresos superiores a los previstos por la prestación de servicios. Necesita aumentar los créditos destinados a gastos de la misma naturaleza que los originados por dichos servicios. En el régimen general, ¿qué modificación procede y quién la autoriza?",
       "options": [
         {
@@ -10484,7 +10490,9 @@
       "referenceStatus": "provisional",
       "origin": "generated",
       "conceptId": "provisional:lgp:generacion-competencia-estado",
-      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-13"
     },
     {
       "id": "provisional:S-001.4-D7-P02",
@@ -11498,6 +11506,80 @@
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
       "validity": "verified",
       "verifiedDate": "2026-12-11"
+    },
+    {
+      "id": "provisional:S-002.3/R3/P03",
+      "revision": 1,
+      "statement": "Un organismo autónomo dispone de un compromiso firme de aportación para financiar conjuntamente una actividad propia de sus fines. Está previsto recibir el ingreso en el propio ejercicio. En régimen general, sin avocación, ¿quién puede autorizar la generación anticipada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El ministro del departamento, necesariamente."
+        },
+        {
+          "id": "B",
+          "text": "Hacienda, previo informe favorable de la Intervención Delegada."
+        },
+        {
+          "id": "C",
+          "text": "El director, pero únicamente después del ingreso efectivo."
+        },
+        {
+          "id": "D",
+          "text": "El director, previo informe favorable de la Intervención Delegada."
+        }
+      ],
+      "correct": "D",
+      "article": "53.3 y 63.1–2",
+      "explanation": "La excepción temporal no cambia el reparto ordinario de competencias del OA.",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:generacion-anticipacion-oa",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-13"
+    },
+    {
+      "id": "provisional:S-002.3/R3/P07",
+      "revision": 1,
+      "statement": "Un organismo autónomo pretende minorar mediante una transferencia un crédito que fue generado durante el ejercicio. ¿Qué efecto tiene por sí sola la generación anterior?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Está prohibido porque todos los créditos modificados durante el ejercicio quedan protegidos frente a su minoración."
+        },
+        {
+          "id": "B",
+          "text": "Solo puede hacerlo si la generación fue autorizada por Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "Está permitido sin ninguna restricción adicional."
+        },
+        {
+          "id": "D",
+          "text": "El hecho de haber sido generado no impide por sí mismo su minoración, sin perjuicio de las demás restricciones aplicables."
+        }
+      ],
+      "correct": "D",
+      "article": "52.1.c",
+      "explanation": "La generación no integra por sí sola las categorías protegidas frente a la minoración. Deben respetarse las restricciones y condiciones de afectación aplicables.",
+      "block": "IV",
+      "unit": "Transferencias",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:transferencia-credito-generado",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-13"
     }
   ],
   "visuals": [
