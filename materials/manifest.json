@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 37,
+  "revision": 38,
   "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
   "cards": [
     {
@@ -11580,6 +11580,286 @@
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
       "validity": "verified",
       "verifiedDate": "2026-12-13"
+    },
+    {
+      "id": "provisional:S-002.4-D1-P01",
+      "revision": 1,
+      "statement": "El Consejo de la UE ha recomendado determinados candidatos para cubrir puestos del Comité Ejecutivo del BCE. ¿A qué órganos debe consultarse antes de efectuar su nombramiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al Parlamento Europeo y a la Comisión Europea."
+        },
+        {
+          "id": "B",
+          "text": "Al Parlamento Europeo y al Consejo de Gobierno del BCE."
+        },
+        {
+          "id": "C",
+          "text": "A la Comisión Europea y al Consejo Europeo."
+        },
+        {
+          "id": "D",
+          "text": "Al Parlamento Europeo y al Consejo General del BCE."
+        }
+      ],
+      "correct": "B",
+      "article": "283.2",
+      "explanation": "El Consejo recomienda; Parlamento y Consejo de Gobierno del BCE son consultados; Consejo Europeo nombra.",
+      "law": "TFUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "priority": null,
+      "sourceSession": "S-002.4 D+1 desplazado",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:bce-nombramiento",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa"
+    },
+    {
+      "id": "provisional:S-002.4-D1-P03",
+      "revision": 1,
+      "statement": "El Consejo Europeo debe elegir a su nuevo presidente. ¿Qué procedimiento de votación corresponde aplicar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mayoría cualificada."
+        },
+        {
+          "id": "B",
+          "text": "Mayoría simple."
+        },
+        {
+          "id": "C",
+          "text": "Consenso, conforme a su regla general de decisión."
+        },
+        {
+          "id": "D",
+          "text": "Unanimidad."
+        }
+      ],
+      "correct": "A",
+      "article": "15.5",
+      "explanation": "La elección es un supuesto específico de mayoría cualificada, distinto de la regla general de consenso.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "priority": null,
+      "sourceSession": "S-002.4 D+1 desplazado",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:ce-presidente",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-002.4-D1-P04",
+      "revision": 1,
+      "statement": "Una decisión debe adoptarse por mayoría cualificada a propuesta de la Comisión Europea, con participación de los 27 Estados. Votan a favor 14 Estados que representan el 82 % de la población. ¿Cuál es el resultado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se adopta porque supera el requisito de población."
+        },
+        {
+          "id": "B",
+          "text": "Se adopta porque alcanza la mayoría de los miembros del Consejo."
+        },
+        {
+          "id": "C",
+          "text": "Se considera alcanzada la mayoría porque la población favorable supera el 72 %."
+        },
+        {
+          "id": "D",
+          "text": "No se adopta porque no alcanza el mínimo de Estados favorables."
+        }
+      ],
+      "correct": "D",
+      "article": "16.4",
+      "explanation": "No alcanza el mínimo de 15 Estados, aunque supera el umbral de población.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "priority": null,
+      "sourceSession": "S-002.4 D+1 desplazado",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-mc",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-002.4-D1-P08",
+      "revision": 1,
+      "statement": "¿En cuál de los siguientes procedimientos interviene el Parlamento Europeo mediante un voto de aprobación, y no mediante una consulta previa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nombramiento de los miembros del Tribunal de Cuentas."
+        },
+        {
+          "id": "B",
+          "text": "Nombramiento de los miembros del Comité Ejecutivo del BCE."
+        },
+        {
+          "id": "C",
+          "text": "Nombramiento del colegio de comisarios."
+        },
+        {
+          "id": "D",
+          "text": "Nombramiento de los jueces del Tribunal General."
+        }
+      ],
+      "correct": "C",
+      "article": "TUE 17.7; TFUE 254–255, 283.2 y 286.2",
+      "explanation": "El colegio de comisarios se somete a aprobación parlamentaria. En el Tribunal General se consulta al comité de idoneidad, no al Parlamento como institución.",
+      "law": "TUE y TFUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "priority": null,
+      "sourceSession": "S-002.4 D+1 desplazado",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:nombramientos-contraste",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa"
+    },
+    {
+      "id": "provisional:S-002.4-D1-P09",
+      "revision": 1,
+      "statement": "Una decisión del Consejo de la UE sometida a mayoría cualificada ordinaria obtiene el respaldo de 23 de los 27 Estados, que representan el 64 % de la población. Los cuatro Estados restantes votan en contra. ¿Qué sucede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se adopta porque los Estados contrarios son menos de cinco."
+        },
+        {
+          "id": "B",
+          "text": "No se adopta porque necesita al menos el 72 % de población."
+        },
+        {
+          "id": "C",
+          "text": "Se adopta porque los Estados favorables superan el mínimo exigido."
+        },
+        {
+          "id": "D",
+          "text": "No se adopta porque los cuatro Estados contrarios constituyen una minoría de bloqueo por población."
+        }
+      ],
+      "correct": "D",
+      "article": "16.4",
+      "explanation": "Cuatro Estados contrarios representan el 36 % de población. Contrasta con el supuesto de solo tres Estados no favorables.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "priority": null,
+      "sourceSession": "S-002.4 D+1 desplazado",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:c-bloqueo",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-002.4-D1-P10",
+      "revision": 1,
+      "statement": "Un miembro del Tribunal de Cuentas de la UE finaliza su segundo mandato consecutivo. Si reúne las condiciones exigidas, ¿qué posibilidad contempla el tratado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Puede ser nombrado nuevamente por seis años, previa consulta al Parlamento."
+        },
+        {
+          "id": "B",
+          "text": "Puede ser nombrado nuevamente, pero únicamente por tres años."
+        },
+        {
+          "id": "C",
+          "text": "Debe cesar definitivamente por haber agotado las renovaciones."
+        },
+        {
+          "id": "D",
+          "text": "Puede ser nombrado nuevamente por seis años mediante decisión del Consejo Europeo."
+        }
+      ],
+      "correct": "A",
+      "article": "286.2",
+      "explanation": "Mandato de seis años renovable; nombramiento por el Consejo de la UE previa consulta al Parlamento.",
+      "law": "TFUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "priority": null,
+      "sourceSession": "S-002.4 D+1 desplazado",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:tc-mandato",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa"
+    },
+    {
+      "id": "provisional:S-002.4-D1-P11",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones distingue correctamente el cese judicial de un comisario europeo de la dimisión exigida por el presidente de la Comisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ambos procedimientos requieren una decisión del Tribunal de Justicia."
+        },
+        {
+          "id": "B",
+          "text": "El presidente puede exigir la dimisión de un comisario ordinario; el cese judicial corresponde al Tribunal de Justicia."
+        },
+        {
+          "id": "C",
+          "text": "El presidente decide el cese judicial y el Tribunal de Justicia exige la dimisión."
+        },
+        {
+          "id": "D",
+          "text": "Ambos procedimientos requieren la aprobación del Parlamento Europeo."
+        }
+      ],
+      "correct": "B",
+      "article": "TUE 17.6 y TFUE 247",
+      "explanation": "Distinguir la exigencia de dimisión individual del procedimiento judicial.",
+      "law": "TUE y TFUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "priority": null,
+      "sourceSession": "S-002.4 D+1 desplazado",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:com-cese",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa"
+    },
+    {
+      "id": "provisional:S-002.4-D1-P12",
+      "revision": 1,
+      "statement": "En relación con el nombramiento y el mandato del presidente del Consejo Europeo, señala la afirmación INCORRECTA.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Es elegido por el propio Consejo Europeo."
+        },
+        {
+          "id": "B",
+          "text": "Su mandato tiene una duración de dos años y medio."
+        },
+        {
+          "id": "C",
+          "text": "Su mandato puede renovarse una sola vez."
+        },
+        {
+          "id": "D",
+          "text": "Su elección requiere la aprobación previa del Parlamento Europeo."
+        }
+      ],
+      "correct": "D",
+      "article": "15.5",
+      "explanation": "Lo elige el Consejo Europeo por mayoría cualificada, sin aprobación parlamentaria previa.",
+      "law": "TUE",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "priority": null,
+      "sourceSession": "S-002.4 D+1 desplazado",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:ce-presidente",
+      "legalSource": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es"
     }
   ],
   "visuals": [
