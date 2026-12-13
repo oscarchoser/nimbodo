@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 38,
-  "message": "Recuperación D-001 y S-001.6-T: 70 test activos, 13 tarjetas, cuatro PNG. Cuestionarios históricos generales archivados íntegros.",
+  "revision": 39,
+  "message": "S-002.2 D+3: precisiones de notificaciones y variantes de test conciliadas.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -3144,11 +3144,11 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B01",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué elementos debe contener una notificación administrativa completa según la Ley 39/2015?",
       "back": "Texto íntegro de la resolución; si pone fin a la vía administrativa; recursos procedentes en vía administrativa y judicial, órgano ante el que interponerlos y plazo.",
       "article": "40.2",
-      "explanation": "Decisión, situación y defensa. El interesado puede ejercer cualquier otro recurso que estime procedente.",
+      "explanation": "Decisión, situación y defensa. El órgano ante el que se interpone el recurso no coincide necesariamente con el competente para resolverlo. El interesado puede ejercer cualquier otro recurso que estime procedente.",
       "mnemonic": "Decisión · situación · defensa",
       "trainingStatus": "taught"
     },
@@ -3176,11 +3176,11 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B03",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Puede la Administración cursar una notificación dentro de los diez días hábiles desde que dicta el acto e incumplir el plazo máximo para resolver y notificar?",
       "back": "Sí. Son obligaciones distintas: cursar en diez días hábiles no amplía el plazo máximo del procedimiento. A efectos de cumplir este último, basta el texto íntegro y el intento acreditado; en vía electrónica, la puesta a disposición dentro del plazo.",
       "article": "21, 40.2, 40.4 y 43.3",
-      "explanation": "El cumplimiento temporal de la Administración no equivale al comienzo del plazo de recurso del interesado. Una resolución dictada en plazo no basta por sí sola.",
+      "explanation": "El cumplimiento temporal de la Administración no equivale al comienzo del plazo de recurso del interesado. Una resolución dictada en plazo no basta por sí sola. Ejemplo: resolución el 16 de junio, plazo máximo hasta el 18 y puesta a disposición el 19: se cumple el plazo de diez días hábiles para cursar, pero no el plazo máximo del procedimiento.",
       "mnemonic": "Dos relojes",
       "trainingStatus": "taught"
     },
@@ -3207,11 +3207,11 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B05",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué condiciones debe cumplir el segundo intento de notificación en papel en el domicilio del interesado cuando nadie se hace cargo del primero?",
       "back": "Una sola repetición dentro de los tres días hábiles siguientes, en franja horaria contraria respecto a las 15:00, con al menos tres horas de diferencia entre las horas de los intentos.",
       "article": "42.2 y 30.2",
-      "explanation": "Si fracasa también, anuncio conforme al artículo 44.",
+      "explanation": "Los tres requisitos son acumulativos. Primer intento viernes 17:30: martes 14:45 no cumple la diferencia mínima (2 h 45 min); miércoles 14:30 sí, sin festivos intermedios. Si fracasa también, anuncio conforme al artículo 44.",
       "mnemonic": "14 · 3 · 15 · 3",
       "trainingStatus": "taught"
     },
@@ -11860,6 +11860,216 @@
       "origin": "generated",
       "conceptId": "provisional:ue:ce-presidente",
       "legalSource": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es"
+    },
+    {
+      "id": "provisional:S-002.2-D3-T01",
+      "revision": 1,
+      "statement": "Una persona física que no está obligada a relacionarse electrónicamente con la Administración ha elegido recibir notificaciones en papel. ¿Puede modificar posteriormente el medio elegido?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, hasta que finalice el procedimiento."
+        },
+        {
+          "id": "B",
+          "text": "Sí, puede decidir y comunicar en cualquier momento que las notificaciones sucesivas se practiquen por medios electrónicos."
+        },
+        {
+          "id": "C",
+          "text": "Únicamente si lo autoriza el órgano instructor."
+        },
+        {
+          "id": "D",
+          "text": "Sí, pero el cambio afecta retroactivamente a las notificaciones ya practicadas."
+        }
+      ],
+      "correct": "B",
+      "article": "41.1",
+      "explanation": "Posibilidad de modificar el medio de notificación para actuaciones sucesivas.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:cambio-medio-notificacion",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-002.2-D3-T02",
+      "revision": 1,
+      "statement": "Una empresa obligada a relacionarse electrónicamente comparece espontáneamente en una oficina de asistencia en materia de registros y solicita recibir personalmente una notificación en ese momento. La Administración:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Está obligada a rechazar la petición."
+        },
+        {
+          "id": "B",
+          "text": "Debe practicar necesariamente la notificación personal."
+        },
+        {
+          "id": "C",
+          "text": "Solo podrá entregarla si la empresa deja de estar obligada a relacionarse electrónicamente."
+        },
+        {
+          "id": "D",
+          "text": "Podrá efectuar la notificación por medios no electrónicos."
+        }
+      ],
+      "correct": "D",
+      "article": "41.1.a",
+      "explanation": "Excepción facultativa.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:entrega-presencial-excepcional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-002.2-D3-T03",
+      "revision": 1,
+      "statement": "El primer intento de notificación domiciliaria se realiza un viernes a las 17:30, sin éxito. No existen festivos. ¿Cuál de los siguientes segundos intentos cumple todos los requisitos legales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Miércoles siguiente a las 14:30."
+        },
+        {
+          "id": "B",
+          "text": "Lunes siguiente a las 15:30."
+        },
+        {
+          "id": "C",
+          "text": "Martes siguiente a las 14:45."
+        },
+        {
+          "id": "D",
+          "text": "Jueves siguiente a las 12:00."
+        }
+      ],
+      "correct": "A",
+      "article": "42.2 y 30.2",
+      "explanation": "Tercer día hábil siguiente, cambio de franja respecto de las 15:00 y diferencia mínima de tres horas.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:segundo-intento",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-002.2-D3-T05",
+      "revision": 1,
+      "statement": "Una persona que se encuentra en el domicilio del interesado, pero que no es su representante, se niega a recibir una notificación en ausencia de este. ¿Qué consecuencia procede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se considera automáticamente rechazada por el interesado."
+        },
+        {
+          "id": "B",
+          "text": "No puede equipararse automáticamente esa negativa al rechazo del interesado o de su representante."
+        },
+        {
+          "id": "C",
+          "text": "La notificación se considera practicada si esa persona es mayor de catorce años."
+        },
+        {
+          "id": "D",
+          "text": "La Administración debe declarar terminado el procedimiento."
+        }
+      ],
+      "correct": "B",
+      "article": "41.5 y 42.2",
+      "explanation": "Capacidad para recibir y rechazo imputable al interesado son cuestiones distintas.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:rechazo-tercero",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-002.2-D3-T07",
+      "revision": 1,
+      "statement": "En un procedimiento de concurrencia competitiva, la convocatoria identifica el medio donde deben efectuarse las sucesivas publicaciones. Una publicación realizada exclusivamente en otro medio:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carece de validez."
+        },
+        {
+          "id": "B",
+          "text": "Es válida si se realiza en el BOE."
+        },
+        {
+          "id": "C",
+          "text": "Es válida si el nuevo medio tiene mayor difusión."
+        },
+        {
+          "id": "D",
+          "text": "Es válida siempre que contenga el texto íntegro del acto."
+        }
+      ],
+      "correct": "A",
+      "article": "45.1.b",
+      "explanation": "Las publicaciones sucesivas en lugares distintos del señalado en la convocatoria carecen de validez.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:publicacion-selectivos",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-002.2-D3-T08",
+      "revision": 1,
+      "statement": "En caso de notificación infructuosa, ¿puede una Administración utilizar otros medios de difusión además del anuncio en el BOE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, el BOE es el único medio legalmente permitido."
+        },
+        {
+          "id": "B",
+          "text": "Sí, pudiendo sustituir el BOE por el diario oficial autonómico."
+        },
+        {
+          "id": "C",
+          "text": "Sí, con carácter complementario, sin sustituir el anuncio obligatorio en el BOE."
+        },
+        {
+          "id": "D",
+          "text": "Únicamente cuando exista autorización judicial."
+        }
+      ],
+      "correct": "C",
+      "article": "44",
+      "explanation": "Los medios complementarios no sustituyen al anuncio obligatorio en el BOE.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:notificacion-infructuosa",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
     }
   ],
   "visuals": [
