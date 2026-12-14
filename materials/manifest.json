@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 42,
-  "message": "S-002.1 D+7: precisiones de transferencias y variantes conciliadas.",
+  "revision": 43,
+  "message": "S-003.1 formación parcial: requisitos y financiación en el Estado; competencias y procedimientos pendientes.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2648,18 +2648,18 @@
     },
     {
       "id": "provisional:05-refuerzo-13",
-      "revision": 2,
-      "front": "Si el gasto es inaplazable y el crédito adecuado existe pero es insuficiente y no ampliable, sin otra modificación posible, ¿qué figura procede?",
-      "back": "Suplemento de crédito. Si no existe crédito, extraordinario.",
+      "revision": 3,
+      "front": "¿Qué diferencia un crédito extraordinario de un suplemento en el presupuesto del Estado?",
+      "back": "El extraordinario dota un crédito adecuado inexistente; el suplemento completa un crédito adecuado insuficiente y no ampliable. Deben concurrir los restantes requisitos del art. 55.1.",
       "block": "IV",
       "unit": "Modificaciones presupuestarias.",
       "law": "LGP",
       "article": "art. 55.1.",
-      "explanation": "El suplemento atiende gasto inaplazable con crédito existente insuficiente y no ampliable, si no cabe dotarlo por las otras figuras del art. 51. El extraordinario presupone inexistencia de crédito.",
+      "explanation": "Crear frente a completar. Gasto inaplazable hasta el ejercicio siguiente e imposibilidad de dotarlo mediante las restantes figuras del art. 51.",
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "D-001",
-      "trainingStatus": "pending"
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:05-refuerzo-14",
@@ -4012,6 +4012,66 @@
       "back": "No necesariamente. Impide utilizarlo directamente fuera de su finalidad vinculante, pero no constituye por sí misma una prohibición de transferencia.",
       "article": "43, 52 y 63.1.a",
       "explanation": "Distinguir vinculación, restricciones y competencia. La limitación ministerial relativa a los créditos del art. 43.2 se refiere a su incremento. Para minorarlos, comprobar las restantes restricciones y la competencia. Ejemplo: incrementar arrendamientos de edificios (art. 43.2.b) excede la competencia ordinaria del ministro del departamento y corresponde a Hacienda si la operación es legal. Minorarlos no queda excluido por esa limitación concreta.",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B02",
+      "revision": 1,
+      "front": "¿Cuáles son los requisitos comunes para tramitar extraordinarios y suplementos en el Estado?",
+      "back": "Gasto que no puede demorarse al ejercicio siguiente, inexistencia de crédito adecuado o insuficiencia de crédito adecuado no ampliable, e imposibilidad de dotarlo mediante las restantes figuras del art. 51.",
+      "article": "55.1",
+      "explanation": "Requisitos acumulativos, con la alternativa entre inexistencia e insuficiencia.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B03",
+      "revision": 1,
+      "front": "¿La inexistencia de crédito adecuado obliga necesariamente a tramitar un extraordinario?",
+      "back": "No. Una transferencia puede crear créditos nuevos y una generación puede dotar el crédito cuando concurren sus requisitos.",
+      "article": "52.1, 53 y 55.1",
+      "explanation": "Comprobar primero las demás vías de modificación.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B04",
+      "revision": 1,
+      "front": "¿Cómo se financian extraordinarios y suplementos para operaciones no financieras del Estado?",
+      "back": "Mediante baja en los créditos del Fondo de Contingencia o en otros créditos no financieros adecuados.",
+      "article": "55.1.a",
+      "explanation": "El uso del Fondo está sujeto a sus requisitos legales (art. 50).",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B05",
+      "revision": 1,
+      "front": "¿Cómo se financian extraordinarios y suplementos para operaciones financieras del Estado?",
+      "back": "Con Deuda Pública o mediante baja en otros créditos de la misma naturaleza.",
+      "article": "55.1.b",
+      "explanation": "Distinguir operaciones financieras y no financieras.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
       "trainingStatus": "taught"
     }
   ],
@@ -12263,6 +12323,181 @@
       "referenceStatus": "provisional",
       "origin": "generated",
       "conceptId": "provisional:lgp:transferencia-imprevistos",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/MT01",
+      "revision": 1,
+      "statement": "Un ministerio necesita realizar un gasto inaplazable para el que no existe crédito adecuado. Sin embargo, puede crear legalmente ese crédito mediante una transferencia. ¿Qué modificación procede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Crédito extraordinario, porque no existe crédito adecuado."
+        },
+        {
+          "id": "B",
+          "text": "Suplemento de crédito, porque existe crédito en otra aplicación."
+        },
+        {
+          "id": "C",
+          "text": "Transferencia de crédito."
+        },
+        {
+          "id": "D",
+          "text": "Crédito extraordinario financiado necesariamente mediante el Fondo de Contingencia."
+        }
+      ],
+      "correct": "C",
+      "article": "52.1 y 55.1",
+      "explanation": "La transferencia puede crear créditos nuevos; el extraordinario tiene carácter subsidiario.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:subsidiariedad",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/MT02",
+      "revision": 1,
+      "statement": "Un ministerio necesita 150.000 € para reparar unas instalaciones antes de finalizar el ejercicio. Dispone de 90.000 € de crédito adecuado no ampliable y no puede completar la dotación mediante las restantes modificaciones. ¿Qué procede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suplemento de crédito de 60.000 €."
+        },
+        {
+          "id": "B",
+          "text": "Crédito extraordinario de 150.000 €."
+        },
+        {
+          "id": "C",
+          "text": "Suplemento de crédito de 150.000 €."
+        },
+        {
+          "id": "D",
+          "text": "Generación de crédito de 60.000 €."
+        }
+      ],
+      "correct": "A",
+      "article": "55.1",
+      "explanation": "Existe crédito adecuado insuficiente; debe completarse por 60.000 €.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:suplemento",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/MT03",
+      "revision": 1,
+      "statement": "Un ministerio obtiene ingresos adicionales por la venta de un edificio y necesita adquirir nuevas instalaciones para las que no dispone de crédito adecuado. Se cumplen todos los requisitos legales de las generaciones. ¿Qué modificación debe utilizar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Crédito extraordinario, porque no existe crédito adecuado."
+        },
+        {
+          "id": "B",
+          "text": "Transferencia de crédito desde el capítulo 6 de ingresos."
+        },
+        {
+          "id": "C",
+          "text": "Suplemento de crédito financiado mediante la venta del inmueble."
+        },
+        {
+          "id": "D",
+          "text": "Generación de crédito."
+        }
+      ],
+      "correct": "D",
+      "article": "53.2.c, 53.4 y 55.1",
+      "explanation": "Puede dotarse mediante generación; no procede extraordinario subsidiario.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:subsidiariedad",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/MT04",
+      "revision": 1,
+      "statement": "El Estado necesita tramitar un crédito extraordinario para una operación del capítulo 8 de gastos. ¿Cuáles son las vías de financiación previstas en el artículo 55.1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exclusivamente el Fondo de Contingencia."
+        },
+        {
+          "id": "B",
+          "text": "Deuda Pública o baja en otros créditos financieros."
+        },
+        {
+          "id": "C",
+          "text": "Fondo de Contingencia o baja en créditos no financieros."
+        },
+        {
+          "id": "D",
+          "text": "Exclusivamente ingresos procedentes del reembolso de préstamos."
+        }
+      ],
+      "correct": "B",
+      "article": "55.1.b",
+      "explanation": "Las operaciones financieras se financian con Deuda Pública o baja en otros créditos de igual naturaleza.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:financiacion-financiera",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/MT05",
+      "revision": 1,
+      "statement": "Un ministerio decide voluntariamente renovar su mobiliario, sin que exista una necesidad inaplazable. No dispone de crédito adecuado ni puede dotarlo mediante las restantes modificaciones. ¿Puede tramitar un crédito extraordinario financiado con el Fondo de Contingencia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, porque no existe crédito adecuado."
+        },
+        {
+          "id": "B",
+          "text": "Sí, porque se trata de una operación no financiera."
+        },
+        {
+          "id": "C",
+          "text": "No, porque no concurren los requisitos de inaplazabilidad y de utilización del Fondo."
+        },
+        {
+          "id": "D",
+          "text": "No, porque los créditos extraordinarios solo pueden financiar operaciones financieras."
+        }
+      ],
+      "correct": "C",
+      "article": "50 y 55.1",
+      "explanation": "La ausencia de crédito no basta: debe concurrir la inaplazabilidad y respetarse los requisitos del Fondo.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:requisitos-extraordinario",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
     }
   ],
