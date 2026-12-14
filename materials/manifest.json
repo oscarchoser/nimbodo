@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 41,
-  "message": "S-002.6-T: precisión del acceso a información pública y dos variantes de test presupuestario.",
+  "revision": 42,
+  "message": "S-002.1 D+7: precisiones de transferencias y variantes conciliadas.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2827,12 +2827,12 @@
     },
     {
       "id": "provisional:S-002.1/ESA",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué créditos no pueden minorarse ordinariamente mediante transferencias?",
       "back": "Extraordinarios, suplementados o ampliados durante el ejercicio.",
       "law": "Ley 47/2003",
       "article": "52.1.c",
-      "explanation": "Protección frente a minoración, no incremento. Un crédito generado no queda protegido por ESA por el mero hecho de generarse: comprobar las demás restricciones legales y condiciones de afectación.",
+      "explanation": "Protección frente a minoración, no incremento. Un crédito generado no queda protegido por ESA por el mero hecho de generarse: comprobar las demás restricciones legales y condiciones de afectación. Ampliable no equivale a ampliado durante el ejercicio. En Seguridad Social, comprobar la salvedad del art. 52.1.c y la restricción específica del art. 52.1.d.",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
@@ -2882,12 +2882,12 @@
     },
     {
       "id": "provisional:S-002.1/SS-ampliables",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Para qué pueden minorarse ordinariamente los créditos ampliables de Seguridad Social?",
       "back": "Para financiar otros créditos ampliables.",
       "law": "Ley 47/2003",
       "article": "52.1.d",
-      "explanation": "Sin perjuicio de las excepciones generales.",
+      "explanation": "Sin perjuicio de las excepciones generales. Financiar un crédito no ampliable está materialmente prohibido incluso dentro del mismo capítulo, salvo excepción aplicable del art. 52.2. La competencia del director no elimina la restricción.",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
@@ -2897,12 +2897,12 @@
     },
     {
       "id": "provisional:S-002.1/REPITE",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué circunstancias excepcionales permiten inaplicar las restricciones generales a las transferencias de crédito previstas en la LGP?",
       "back": "Reorganizaciones administrativas; traspaso de competencias a CCAA; convenios y acuerdos de colaboración entre los sujetos previstos; Patrimonio Histórico Español; transferencias desde el programa de imprevistos.",
       "law": "Ley 47/2003",
       "article": "52.2",
-      "explanation": "Convenios o acuerdos entre departamentos ministeriales, órganos del Estado con secciones diferenciadas y organismos autónomos.",
+      "explanation": "Convenios o acuerdos entre departamentos ministeriales, órganos del Estado con secciones diferenciadas y organismos autónomos. La excepción opera desde el programa de imprevistos y funciones no clasificadas, no hacia él.",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
@@ -3091,12 +3091,12 @@
     },
     {
       "id": "provisional:S-002.1/SS-contributiva",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué requisito específico exige una transferencia que incrementa créditos de acción protectora no contributiva y universal de la Seguridad Social con baja en créditos de modalidad contributiva?",
       "back": "Informe favorable del Ministerio de Hacienda.",
       "law": "Ley 47/2003",
       "article": "63.1 y 63.3.c",
-      "explanation": "Informe, no autorización automática. Es independiente de la restricción de minoración de créditos ampliables de Seguridad Social (art. 52.1.d): como regla general, solo para financiar otros ampliables. Ambos requisitos pueden concurrir.",
+      "explanation": "Informe, no autorización automática. Es independiente de la restricción de minoración de créditos ampliables de Seguridad Social (art. 52.1.d): como regla general, solo para financiar otros ampliables. Ambos requisitos pueden concurrir. No confundir el informe específico favorable del Ministerio de Hacienda con el informe previo de Intervención Delegada del art. 63.1.",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
@@ -4001,7 +4001,7 @@
     },
     {
       "id": "provisional:S-002.6-P-B01",
-      "revision": 1,
+      "revision": 2,
       "block": "IV",
       "unit": "Transferencias de crédito",
       "law": "Ley 47/2003",
@@ -4011,7 +4011,7 @@
       "front": "¿La vinculación específica de un crédito impide minorarlo mediante transferencia?",
       "back": "No necesariamente. Impide utilizarlo directamente fuera de su finalidad vinculante, pero no constituye por sí misma una prohibición de transferencia.",
       "article": "43, 52 y 63.1.a",
-      "explanation": "Distinguir vinculación, restricciones y competencia. La limitación ministerial relativa a los créditos del art. 43.2 se refiere a su incremento. Para minorarlos, comprobar las restantes restricciones y la competencia.",
+      "explanation": "Distinguir vinculación, restricciones y competencia. La limitación ministerial relativa a los créditos del art. 43.2 se refiere a su incremento. Para minorarlos, comprobar las restantes restricciones y la competencia. Ejemplo: incrementar arrendamientos de edificios (art. 43.2.b) excede la competencia ordinaria del ministro del departamento y corresponde a Hacienda si la operación es legal. Minorarlos no queda excluido por esa limitación concreta.",
       "trainingStatus": "taught"
     }
   ],
@@ -12159,6 +12159,111 @@
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
       "validity": "verified",
       "verifiedDate": "2026-12-13"
+    },
+    {
+      "id": "provisional:S-002.1/R7/P02",
+      "revision": 1,
+      "statement": "Un ministerio pretende incrementar mediante una transferencia el crédito destinado a arrendamientos de edificios, con baja en otros gastos corrientes del mismo servicio. Se cumplen las restricciones generales. ¿Quién puede autorizarla?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El ministro del departamento, previo informe favorable de la Intervención Delegada."
+        },
+        {
+          "id": "B",
+          "text": "El ministro de Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "El subsecretario del departamento."
+        },
+        {
+          "id": "D",
+          "text": "Ningún órgano, porque los créditos con vinculación específica no pueden incrementarse mediante transferencias."
+        }
+      ],
+      "correct": "B",
+      "article": "43.2.b, 62.1.a y 63.1.a",
+      "explanation": "Incrementar estos créditos excede la competencia ordinaria del titular del departamento.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias de crédito",
+      "priority": "A",
+      "sourceSession": "S-002.1 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:transferencia-vinculacion-especifica",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-002.1/R7/P03",
+      "revision": 1,
+      "statement": "El director de una entidad de la Seguridad Social pretende transferir crédito del capítulo 4 de un programa al capítulo 7 del mismo programa. No concurren otras restricciones. ¿Qué procede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Puede autorizarla porque se mantiene dentro del mismo programa."
+        },
+        {
+          "id": "B",
+          "text": "La operación está prohibida porque afecta a capítulos diferentes."
+        },
+        {
+          "id": "C",
+          "text": "Puede autorizarla previo informe favorable de Hacienda."
+        },
+        {
+          "id": "D",
+          "text": "La operación es legal, pero corresponde autorizarla al ministro competente en Seguridad Social."
+        }
+      ],
+      "correct": "D",
+      "article": "52, 62.1.a y 63.1 y 63.3.c",
+      "explanation": "Cambiar de capítulo en esta dirección no está prohibido por sí mismo, pero excede la competencia del director; régimen general.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias de crédito",
+      "priority": "A",
+      "sourceSession": "S-002.1 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:transferencia-competencia-ss",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-002.1/R7/P06",
+      "revision": 1,
+      "statement": "¿En cuál de los siguientes supuestos establece expresamente la LGP una excepción a las restricciones generales de las transferencias?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Transferencias destinadas a incrementar cualquier crédito del capítulo 6."
+        },
+        {
+          "id": "B",
+          "text": "Transferencias que se efectúen desde el programa de imprevistos y funciones no clasificadas."
+        },
+        {
+          "id": "C",
+          "text": "Transferencias destinadas al programa de imprevistos y funciones no clasificadas."
+        },
+        {
+          "id": "D",
+          "text": "Cualquier transferencia entre programas de un mismo servicio."
+        }
+      ],
+      "correct": "B",
+      "article": "52.2",
+      "explanation": "La excepción opera desde el programa de imprevistos y funciones no clasificadas, no hacia él.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Transferencias de crédito",
+      "priority": "A",
+      "sourceSession": "S-002.1 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:transferencia-imprevistos",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
     }
   ],
   "visuals": [
