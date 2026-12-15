@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 47,
-  "message": "S-002.2 D+7: rectificación editorial del ejemplo de vencimiento inhábil.",
+  "revision": 48,
+  "message": "S-003-R: formación de recursos administrativos, tarjetas, test y asociaciones; fichas pendientes de transferencia binaria.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2390,27 +2390,27 @@
     },
     {
       "id": "provisional:D-002/alzada",
-      "revision": 2,
-      "front": "¿Qué recurso administrativo ordinario procede contra un acto que no pone fin a la vía administrativa y ante qué órgano puede interponerse?",
-      "back": "Alzada, ante autor o superior; resuelve superior",
-      "explanation": "LPAC 121; la reposición exige acto que agote vía",
+      "revision": 3,
+      "front": "¿Qué recurso procede según el fin de la vía administrativa?",
+      "back": "Alzada si no agota; reposición potestativa o contencioso si agota, salvo régimen especial; extraordinario de revisión por causa tasada contra acto firme.",
+      "explanation": "Alzada ante autor o superior; resuelve superior. Reposición ante el mismo órgano.",
       "law": "Ley 39/2015",
-      "article": "LPAC 121",
+      "article": "113, 121–125",
       "block": "III",
       "unit": "Recursos administrativos",
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "D-002",
-      "trainingStatus": "pending"
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:D-002/plazo-alzada",
-      "revision": 3,
-      "front": "¿Qué plazos tiene el recurso de alzada contra un acto expreso para su interposición y para resolver y notificar?",
-      "back": "1 mes interposición, 3 meses resolución y notificación",
-      "explanation": "LPAC 122; silencio generalmente negativo, excepción art. 24.1",
+      "revision": 4,
+      "front": "¿Qué plazos y silencio tienen alzada y reposición?",
+      "back": "Acto expreso: un mes para interponer ambas; acto presunto: desde el día siguiente a los efectos del silencio, sin plazo cerrado. Resolver y notificar: tres meses en alzada y uno en reposición; silencio negativo salvo excepción de doble silencio en alzada.",
+      "explanation": "Arts. 24, 122 y 124.",
       "law": "Ley 39/2015",
-      "article": "LPAC 122",
+      "article": "24, 122 y 124",
       "block": "III",
       "unit": "Recursos administrativos",
       "priority": "A",
@@ -2420,7 +2420,7 @@
         "1 mes interposición",
         "3 meses resolución y notificación"
       ],
-      "trainingStatus": "pending"
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:D-002/notificación",
@@ -4311,6 +4311,141 @@
       "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B01",
+      "revision": 1,
+      "front": "¿Qué actos de trámite son recurribles autónomamente?",
+      "back": "Los que deciden directa o indirectamente el fondo, impiden continuar, producen indefensión o perjuicio irreparable a derechos o intereses legítimos. Basta una circunstancia.",
+      "article": "112.1",
+      "explanation": "IIII",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B03",
+      "revision": 1,
+      "front": "¿Qué debe hacer el órgano autor si recibe una alzada?",
+      "back": "Remitirla en 10 días hábiles con informe y copia completa y ordenada del expediente; el titular es responsable directo.",
+      "article": "121.2 y 30",
+      "explanation": "No añade tiempo al plazo máximo.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B05",
+      "revision": 1,
+      "front": "¿Desde cuándo se cuenta el plazo máximo de alzada?",
+      "back": "Desde la entrada en el registro electrónico de la Administración u organismo competente para tramitar, no desde la remisión interna al superior.",
+      "article": "21.3.b y 122.2",
+      "explanation": "Diferenciar Administración y órgano.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B06",
+      "revision": 1,
+      "front": "¿Cuándo cabe suspender la ejecución del acto recurrido?",
+      "back": "El órgano competente para resolver puede acordarlo de oficio o a solicitud, previa ponderación razonada, si existe perjuicio de imposible o difícil reparación o impugnación fundada en causa de nulidad del acto del art. 47.1.",
+      "article": "117.2",
+      "explanation": "Ponderar perjuicio al recurrente frente al interés público y terceros.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B07",
+      "revision": 1,
+      "front": "¿Qué pasa si no se decide la solicitud de suspensión en un mes?",
+      "back": "La ejecución queda suspendida si transcurre un mes desde la entrada de la solicitud en el registro electrónico de la Administración u organismo competente sin resolución expresa dictada y notificada.",
+      "article": "117.3",
+      "explanation": "No supone estimar el recurso principal.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B08",
+      "revision": 1,
+      "front": "¿Cuáles son las cinco causas de inadmisión de un recurso administrativo?",
+      "back": "Competencia de otra Administración (remitirle), falta de legitimación, acto no recurrible, plazo vencido y carencia manifiesta de fundamento.",
+      "article": "116",
+      "explanation": "Cinco interrogantes.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B09",
+      "revision": 1,
+      "front": "¿Cuáles son las causas y plazos del recurso extraordinario de revisión?",
+      "back": "Error de hecho resultante de documentos incorporados: 4 años desde notificación. Documentos esenciales que evidencien error: 3 meses desde conocimiento. Falsedad documental o testimonial de influencia esencial o conducta punible causante del acto, declaradas por sentencia firme: 3 meses desde firmeza.",
+      "article": "125–126",
+      "explanation": "Acto firme; mismo órgano; resolver y notificar en 3 meses desde interposición, silencio negativo.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B10",
+      "revision": 1,
+      "front": "¿Cuándo cabe inadmitir motivadamente un extraordinario de revisión sin dictamen?",
+      "back": "Cuando no se funda en ninguna causa tasada o ya se han desestimado en cuanto al fondo otros recursos sustancialmente iguales.",
+      "article": "126.1",
+      "explanation": "Sin causa o ya estudiado.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003-R-B11",
+      "revision": 1,
+      "front": "¿Qué límites tiene resolver cuestiones no alegadas en un recurso?",
+      "back": "Debe decidir todas las cuestiones de forma y fondo; audiencia previa si no alegadas, congruencia con las peticiones y prohibición de agravar la situación inicial.",
+      "article": "119.3",
+      "explanation": "No es facultativo ignorarlas.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
       "referenceStatus": "provisional",
       "trainingStatus": "taught"
     }
@@ -13264,6 +13399,531 @@
       "origin": "generated",
       "conceptId": "provisional:lpac:notificacion-defectuosa",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T01",
+      "revision": 1,
+      "statement": "¿Qué acto de trámite es recurrible autónomamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solicitud de informe facultativo no condicionante."
+        },
+        {
+          "id": "B",
+          "text": "Incorporación de documentación sin afectar a interesados."
+        },
+        {
+          "id": "C",
+          "text": "Exclusión que impide continuar un proceso selectivo."
+        },
+        {
+          "id": "D",
+          "text": "Cualquier actuación instructora anterior a la resolución."
+        }
+      ],
+      "correct": "C",
+      "article": "112.1",
+      "explanation": "Impide continuar el procedimiento.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:tramite-cualificado",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T02",
+      "revision": 1,
+      "statement": "En la AGE, ¿cuándo ponen fin a la vía administrativa los actos de órganos directivos de nivel de director general o superior específicamente conforme al art. 114.2.c?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando ejercen competencias atribuidas en materia de personal."
+        },
+        {
+          "id": "B",
+          "text": "En cualquier procedimiento a solicitud."
+        },
+        {
+          "id": "C",
+          "text": "Cuando tienen contenido económico."
+        },
+        {
+          "id": "D",
+          "text": "Cuando son desfavorables."
+        }
+      ],
+      "correct": "A",
+      "article": "114.2.c",
+      "explanation": "Competencias atribuidas en materia de personal.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:fin-via",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T03",
+      "revision": 1,
+      "statement": "Si se presenta alzada ante el órgano autor del acto, ¿qué debe hacer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resolver en un mes."
+        },
+        {
+          "id": "B",
+          "text": "Remitir al superior en cinco días hábiles."
+        },
+        {
+          "id": "C",
+          "text": "Inadmitir por incompetencia."
+        },
+        {
+          "id": "D",
+          "text": "Remitir en diez días hábiles con informe y copia completa y ordenada del expediente."
+        }
+      ],
+      "correct": "D",
+      "article": "121.2 y 30.2",
+      "explanation": "Remisión en diez días hábiles.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:remision-alzada",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T04",
+      "revision": 1,
+      "statement": "¿Cuáles son los plazos de interposición y resolución y notificación de reposición contra resolución expresa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uno y tres meses."
+        },
+        {
+          "id": "B",
+          "text": "Uno y un mes."
+        },
+        {
+          "id": "C",
+          "text": "Tres y un mes."
+        },
+        {
+          "id": "D",
+          "text": "Diez días hábiles y un mes."
+        }
+      ],
+      "correct": "B",
+      "article": "124",
+      "explanation": "Un mes para cada plazo.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:plazos-reposicion",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T05",
+      "revision": 1,
+      "statement": "¿Cuándo puede interponerse alzada contra una desestimación presunta que no agota vía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En el mes siguiente."
+        },
+        {
+          "id": "B",
+          "text": "En los tres meses siguientes."
+        },
+        {
+          "id": "C",
+          "text": "En cualquier momento desde el día siguiente a los efectos del silencio."
+        },
+        {
+          "id": "D",
+          "text": "Solo tras obtener certificado."
+        }
+      ],
+      "correct": "C",
+      "article": "122.1",
+      "explanation": "No hay plazo cerrado frente a acto presunto.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:plazo-alzada-presunto",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T06",
+      "revision": 1,
+      "statement": "Se interpone alzada contra silencio negativo en responsabilidad patrimonial. Transcurren tres meses sin resolución notificada. ¿Qué sucede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se entiende desestimada."
+        },
+        {
+          "id": "B",
+          "text": "Se entiende estimada por doble silencio."
+        },
+        {
+          "id": "C",
+          "text": "Caduca."
+        },
+        {
+          "id": "D",
+          "text": "Se convierte en reposición."
+        }
+      ],
+      "correct": "A",
+      "article": "24.1 y 122.2",
+      "explanation": "Responsabilidad patrimonial está excluida de la excepción estimatoria.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:doble-silencio",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T07",
+      "revision": 1,
+      "statement": "Interpuesta reposición, ¿puede acudirse al contencioso antes de su resolución expresa o desestimación presunta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, por ser potestativa."
+        },
+        {
+          "id": "B",
+          "text": "Sí, tras diez días hábiles."
+        },
+        {
+          "id": "C",
+          "text": "Sí, si el acto original agota vía."
+        },
+        {
+          "id": "D",
+          "text": "No, hasta uno de esos dos acontecimientos."
+        }
+      ],
+      "correct": "D",
+      "article": "123.2",
+      "explanation": "Debe esperarse a resolución expresa o desestimación presunta.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:reposicion-contencioso",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T08",
+      "revision": 1,
+      "statement": "¿Qué circunstancia permite suspender la ejecución previa ponderación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que el recurso esté en plazo."
+        },
+        {
+          "id": "B",
+          "text": "Impugnación fundada en causa de nulidad del acto del art. 47.1."
+        },
+        {
+          "id": "C",
+          "text": "Pluralidad indeterminada de interesados."
+        },
+        {
+          "id": "D",
+          "text": "Discrepar de la interpretación de cualquier norma."
+        }
+      ],
+      "correct": "B",
+      "article": "117.2",
+      "explanation": "Nulidad del acto o perjuicio imposible o difícil de reparar.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:suspension-causas",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T09",
+      "revision": 1,
+      "statement": "Transcurre un mes desde la entrada de la solicitud de suspensión en el registro electrónico de la Administración u organismo competente sin resolución expresa dictada y notificada. ¿Qué sucede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se estima el recurso principal."
+        },
+        {
+          "id": "B",
+          "text": "Se desestima la suspensión."
+        },
+        {
+          "id": "C",
+          "text": "La ejecución queda suspendida."
+        },
+        {
+          "id": "D",
+          "text": "Debe esperarse al plazo del recurso principal."
+        }
+      ],
+      "correct": "C",
+      "article": "117.3",
+      "explanation": "Suspensión de ejecución, no estimación del recurso.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:suspension-un-mes",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T10",
+      "revision": 1,
+      "statement": "¿Cuál es una causa general de inadmisión de un recurso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carencia manifiesta de fundamento."
+        },
+        {
+          "id": "B",
+          "text": "Denominación errónea si se deduce su verdadero carácter."
+        },
+        {
+          "id": "C",
+          "text": "No solicitar suspensión."
+        },
+        {
+          "id": "D",
+          "text": "Argumentos no aceptados finalmente."
+        }
+      ],
+      "correct": "A",
+      "article": "116.e",
+      "explanation": "La carencia debe ser manifiesta.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:inadmisión",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T11",
+      "revision": 1,
+      "statement": "¿Qué plazo de audiencia se concede cuando deben considerarse documentos nuevos no recogidos en el expediente originario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diez días naturales exactos."
+        },
+        {
+          "id": "B",
+          "text": "Cinco a diez días hábiles."
+        },
+        {
+          "id": "C",
+          "text": "Quince días naturales exactos."
+        },
+        {
+          "id": "D",
+          "text": "Diez a quince días hábiles."
+        }
+      ],
+      "correct": "D",
+      "article": "118.1 y 30.2",
+      "explanation": "Entre diez y quince días hábiles.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:audiencia-recurso",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T12",
+      "revision": 1,
+      "statement": "El procedimiento de recurso plantea una cuestión jurídica relevante no alegada. ¿Cómo debe actuar el órgano que resuelve?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignorarla."
+        },
+        {
+          "id": "B",
+          "text": "Debe decidirla, previa audiencia, respetando la congruencia y sin agravar la situación inicial del recurrente."
+        },
+        {
+          "id": "C",
+          "text": "Resolver sin audiencia y agravar su situación."
+        },
+        {
+          "id": "D",
+          "text": "Inadmitir y ordenar nueva presentación."
+        }
+      ],
+      "correct": "B",
+      "article": "119.3",
+      "explanation": "Obligación de decidir las cuestiones de forma y fondo, previa audiencia cuando no se alegaron.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:resolucion-recurso",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T13",
+      "revision": 1,
+      "statement": "¿Cuál es una causa de recurso extraordinario de revisión contra acto firme?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discrepancia de interpretación jurídica."
+        },
+        {
+          "id": "B",
+          "text": "Mera aparición de documentos relacionados."
+        },
+        {
+          "id": "C",
+          "text": "Error de hecho resultante de los documentos incorporados al expediente."
+        },
+        {
+          "id": "D",
+          "text": "Cambio de opinión fuera de plazo."
+        }
+      ],
+      "correct": "C",
+      "article": "125.1.a",
+      "explanation": "Error de hecho de documentos incorporados.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:extraordinario-causas",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T14",
+      "revision": 1,
+      "statement": "¿Qué plazo hay para interponer extraordinario de revisión por documentos esenciales que evidencian el error?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tres meses desde su conocimiento."
+        },
+        {
+          "id": "B",
+          "text": "Cuatro años desde notificación."
+        },
+        {
+          "id": "C",
+          "text": "Tres meses desde elaboración."
+        },
+        {
+          "id": "D",
+          "text": "Un mes desde firmeza del acto."
+        }
+      ],
+      "correct": "A",
+      "article": "125.2",
+      "explanation": "Tres meses desde conocimiento.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:extraordinario-plazo",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-003-R-T15",
+      "revision": 1,
+      "statement": "¿Cuándo cabe inadmitir motivadamente un extraordinario de revisión sin dictamen según el art. 126.1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por no haber interpuesto previamente reposición."
+        },
+        {
+          "id": "B",
+          "text": "Por resolución desfavorable."
+        },
+        {
+          "id": "C",
+          "text": "Por no solicitar suspensión."
+        },
+        {
+          "id": "D",
+          "text": "Cuando recursos sustancialmente iguales ya fueron desestimados en cuanto al fondo."
+        }
+      ],
+      "correct": "D",
+      "article": "126.1",
+      "explanation": "Identidad sustancial y desestimación en el fondo.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:extraordinario-inadmision",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
     }
   ],
   "visuals": [
@@ -17039,6 +17699,71 @@
       "article": "57.2",
       "law": "Ley 47/2003",
       "block": "IV",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-003-R-FM01",
+      "revision": 1,
+      "word": "IIII",
+      "description": "Decide directa o indirectamente el fondo; impide continuar; indefensión; perjuicio irreparable.",
+      "article": "112.1",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-003-R-FM02",
+      "revision": 1,
+      "word": "Cinco interrogantes",
+      "description": "¿Dónde? Competencia de otra AP; ¿Quién? legitimación; ¿Qué? acto; ¿Cuándo? plazo; ¿Cómo? carencia manifiesta de fundamento.",
+      "article": "116",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-003-R-FM03",
+      "revision": 1,
+      "word": "Daño–nulidad",
+      "description": "Perjuicio de imposible o difícil reparación o impugnación fundada en nulidad del acto art. 47.1; previa ponderación.",
+      "article": "117.2",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-003-R-FM05",
+      "revision": 1,
+      "word": "4 años / 3 meses – 3 meses",
+      "description": "Extraordinario de revisión: cuatro años desde notificación por error de hecho; tres meses desde conocimiento de documentos esenciales o firmeza de sentencia en restantes causas; tres meses para resolver y notificar.",
+      "article": "125–126",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-003-R-FM06",
+      "revision": 1,
+      "word": "Sin causa o ya estudiado",
+      "description": "Inadmisión motivada sin dictamen: ninguna causa tasada o recursos sustancialmente iguales ya desestimados en fondo.",
+      "article": "126.1",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
       "type": "conceptual",
       "status": "pending",
       "referenceStatus": "provisional"
