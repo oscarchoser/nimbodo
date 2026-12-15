@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 45,
-  "message": "S-003.1 cierre de formación: Estado, OA y Seguridad Social; tarjetas, test y patrones pendientes de validación.",
+  "revision": 46,
+  "message": "S-002.2 D+7: ejemplos de vencimiento inhábil y obligaciones temporales; variante de notificación defectuosa.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -1778,12 +1778,12 @@
     },
     {
       "id": "provisional:S-001.2-B19",
-      "revision": 6,
+      "revision": 7,
       "front": "¿Cómo se computan y vencen los plazos administrativos en días naturales, meses o años desde una notificación?",
       "back": "Inicio: día siguiente. Días naturales: ese día es el primero y se cuentan todos los días. Meses o años: mismo ordinal de la notificación en el mes o año final; si no existe, último día del mes. Si el vencimiento es inhábil, siguiente hábil.",
       "law": "Ley 39/2015",
       "article": "30.3–5",
-      "explanation": "No tratar el día siguiente como día cero. Ejemplo: notificación 8 de mayo; diez días naturales vencen el 18 de mayo y un mes el 8 de junio, suponiendo hábiles los vencimientos. La misma regla de inicio se aplica a publicación y silencio.",
+      "explanation": "No tratar el día siguiente como día cero. Ejemplo: notificación 8 de mayo; diez días naturales vencen el 18 de mayo y un mes el 8 de junio, suponiendo hábiles los vencimientos. La misma regla de inicio se aplica a publicación y silencio. Ejemplo con vencimiento inhábil: notificación jueves 17 de septiembre de 2026; inicio del cómputo el 18 de septiembre; vencimiento mensual ordinario sábado 17 de octubre; vencimiento definitivo lunes 19 de octubre, sin festivos adicionales. Calcular primero el vencimiento ordinario y comprobar después si es hábil.",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "priority": "A",
@@ -3176,11 +3176,11 @@
       "sourceSession": "S-002.2",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.2-B03",
-      "revision": 5,
+      "revision": 6,
       "front": "¿Puede la Administración cursar una notificación dentro de los diez días hábiles desde que dicta el acto e incumplir el plazo máximo para resolver y notificar?",
       "back": "Sí. Son obligaciones distintas: cursar en diez días hábiles no amplía el plazo máximo del procedimiento. A efectos de cumplir este último, basta el texto íntegro y el intento acreditado; en vía electrónica, la puesta a disposición dentro del plazo.",
       "article": "21, 40.2, 40.4 y 43.3",
-      "explanation": "El cumplimiento temporal de la Administración no equivale al comienzo del plazo de recurso del interesado. Una resolución dictada en plazo no basta por sí sola. Ejemplo: resolución el 16 de junio, plazo máximo hasta el 18 y puesta a disposición el 19: se cumple el plazo de diez días hábiles para cursar, pero no el plazo máximo del procedimiento. La práctica electrónica se produce al acceder al contenido (art. 43.2); la puesta a disposición tempestiva cumple la obligación del art. 40.4 aunque el acceso sea posterior.",
+      "explanation": "El cumplimiento temporal de la Administración no equivale al comienzo del plazo de recurso del interesado. Una resolución dictada en plazo no basta por sí sola. Ejemplo: resolución el 16 de junio, plazo máximo hasta el 18 y puesta a disposición el 19: se cumple el plazo de diez días hábiles para cursar, pero no el plazo máximo del procedimiento. La práctica electrónica se produce al acceder al contenido (art. 43.2); la puesta a disposición tempestiva cumple la obligación del art. 40.4 aunque el acceso sea posterior. Ejemplo inverso (2026, solo sábados y domingos inhábiles): resolución el 19 de octubre, plazo máximo hasta el 12 de noviembre, puesta a disposición electrónica el 11 y acceso el 17 de noviembre. Cumple el plazo máximo, pero incumple los diez días hábiles para cursar la notificación (vencimiento el 2 de noviembre). La notificación se practica con el acceso el día 17.",
       "mnemonic": "Dos relojes",
       "trainingStatus": "taught"
     },
@@ -13229,6 +13229,41 @@
       "origin": "generated",
       "conceptId": "provisional:lgp:extraordinarios-control-parlamentario",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-002.2-D7-T01",
+      "revision": 1,
+      "statement": "Una notificación contiene el texto íntegro de la resolución, pero omite otros requisitos legalmente exigidos. ¿Cuál de las siguientes afirmaciones es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La resolución es necesariamente nula de pleno derecho."
+        },
+        {
+          "id": "B",
+          "text": "La notificación nunca podrá producir efectos sin que se practique una nueva."
+        },
+        {
+          "id": "C",
+          "text": "La notificación puede surtir efectos desde una actuación del interesado que acredite el conocimiento del contenido y alcance de la resolución."
+        },
+        {
+          "id": "D",
+          "text": "La notificación produce necesariamente todos sus efectos desde su recepción."
+        }
+      ],
+      "correct": "C",
+      "article": "40.3",
+      "explanation": "La notificación defectuosa que contiene el texto íntegro surte efectos desde actuaciones del interesado que acrediten conocimiento del contenido y alcance del acto o desde la interposición del recurso procedente.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:notificacion-defectuosa",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
     }
   ],
   "visuals": [
