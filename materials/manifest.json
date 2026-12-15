@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 44,
-  "message": "S-001.1 D+15: clasificación económica y contraste normativo.",
+  "revision": 45,
+  "message": "S-003.1 cierre de formación: Estado, OA y Seguridad Social; tarjetas, test y patrones pendientes de validación.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -4086,6 +4086,231 @@
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "sourceSession": "S-001.1 D+15",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B06",
+      "revision": 1,
+      "front": "¿Cuándo autoriza el Consejo de Ministros extraordinarios y suplementos del Estado?",
+      "back": "Financiación con Fondo de Contingencia para obligaciones corrientes o anteriores con crédito anulado en origen.",
+      "article": "55.3 y 61.d",
+      "explanation": "Sin límite cuantitativo en el art. 55. Iniciativa de ministros afectados y propuesta de Hacienda; aplicación previa del Fondo según art. 50.2.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B07",
+      "revision": 1,
+      "front": "¿En qué supuestos del art. 55.2 procede tramitar un proyecto de ley?",
+      "back": "Obligaciones anteriores sin anulación en origen financiadas con Fondo o baja; obligaciones corrientes financiadas mediante baja en otros créditos; operaciones financieras.",
+      "article": "55.2.a–c",
+      "explanation": "No convertir esta enumeración en una regla residual absoluta.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B08",
+      "revision": 1,
+      "front": "¿Qué órganos intervienen y qué función corresponde a cada uno en el art. 55.2?",
+      "back": "Informe previo DGP; dictamen Consejo de Estado; Hacienda propone remisión; Consejo de Ministros remite proyecto; Cortes tramitan y aprueban la ley.",
+      "article": "55.2",
+      "explanation": "No confundir informe, dictamen, propuesta y autorización. No exige expresamente carácter favorable.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B09",
+      "revision": 1,
+      "front": "¿La anulación del crédito al cierre elimina también la obligación?",
+      "back": "No. Desaparece la dotación no afectada a obligaciones reconocidas, sin perjuicio de incorporaciones y demás reglas aplicables.",
+      "article": "34.3, 49.2, 55.2–3, 56.7 y 57.5",
+      "explanation": "Crédito y obligación son conceptos distintos. Obligaciones anteriores sin anulación en origen: vía legislativa en los regímenes estudiados.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B10",
+      "revision": 1,
+      "front": "¿Cómo se financian extraordinarios y suplementos de OA? ¿Qué sucede si debe modificarse el presupuesto de gastos del Estado?",
+      "back": "Remanente de tesorería al cierre anterior no aplicado o mayores ingresos. Si exige modificación estatal, ambas se acuerdan conjuntamente mediante el procedimiento del Estado.",
+      "article": "56.2",
+      "explanation": "",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B11",
+      "revision": 1,
+      "front": "¿Qué límites determinan la competencia ordinaria en OA?",
+      "back": "Director/presidente hasta 10 % del capítulo inicial y 500.000 €, salvo exclusiones. Hacienda si falla un límite del director o concurre exclusión y no se alcanza el 20 % ni se supera el millón. Consejo de Ministros en restantes casos.",
+      "article": "56.3",
+      "explanation": "Ambos límites del escalón deben cumplirse. 10 % incluido, 20 % excluido.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B12",
+      "revision": 1,
+      "front": "¿Qué gastos excluyen la autorización del director del OA?",
+      "back": "Gastos de personal y créditos del art. 44.2. Hacienda si cumple sus límites, y Consejo de Ministros en restantes casos.",
+      "article": "56.3.a–c",
+      "explanation": "No confundir art. 44.2 con art. 43.2.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B13",
+      "revision": 1,
+      "front": "¿Cómo se computan los límites de OA y SS? ¿Qué financiación se excluye?",
+      "back": "Acumulación durante el ejercicio. En OA, cómputo independiente según grupos del art. 56.4. No computan las modificaciones financiadas mediante incremento de aportación estatal.",
+      "article": "56.4 y 57.3",
+      "explanation": "Exclusión del cálculo competencial, no exención de autorización.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B14",
+      "revision": 1,
+      "front": "¿Quién autoriza un extraordinario en un capítulo inexistente del presupuesto inicial de un OA?",
+      "back": "Director hasta 500.000 €; Hacienda por encima de esa cantidad y hasta 1.000.000 €; Consejo de Ministros si se supera el millón.",
+      "article": "56.5",
+      "explanation": "No existe base porcentual.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B15",
+      "revision": 1,
+      "front": "¿A quién da cuenta el director de un OA? ¿Quién informa a Cortes?",
+      "back": "Director da cuenta al ministro de adscripción y al de Hacienda. Hacienda remite informe trimestral a Cortes a través de su Oficina Presupuestaria.",
+      "article": "56.3.a y 56.6",
+      "explanation": "",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B16",
+      "revision": 1,
+      "front": "¿Qué recursos pueden financiar estas modificaciones en SS y cuándo puede autorizarse una financiada con mayores aportaciones estatales?",
+      "back": "Remanente anterior no aplicado o mayores ingresos. Para aportaciones estatales superiores a las inicialmente previstas, una vez reconocido el derecho por la entidad.",
+      "article": "57.2",
+      "explanation": "No importar el requisito de previsión de cobro del art. 53.3.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B17",
+      "revision": 1,
+      "front": "¿Qué órganos pueden autorizar ordinariamente extraordinarios y suplementos de SS?",
+      "back": "Ministro competente en SS, o Sanidad para INGESA, hasta el 2 % del presupuesto inicial de gastos de la entidad. Gobierno si lo supera.",
+      "article": "57.2",
+      "explanation": "No hay límite absoluto ni competencia ordinaria del director.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B18",
+      "revision": 1,
+      "front": "¿Qué informe se exige en SS y qué particularidad tienen las mutuas?",
+      "back": "Informe previo de Hacienda, no expresamente favorable. En mutuas no es preceptivo y se da cuenta después a Hacienda.",
+      "article": "57.2",
+      "explanation": "Contrastar con informe favorable de Hacienda en transferencias de contributiva a no contributiva y universal, art. 63.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B19",
+      "revision": 1,
+      "front": "¿Quién remite el informe trimestral de extraordinarios y suplementos de OA y SS?",
+      "back": "Hacienda para OA; ministro competente en SS para SS, a través de la Oficina Presupuestaria de las Cortes.",
+      "article": "56.6 y 57.4",
+      "explanation": "",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-003.1/B20",
+      "revision": 1,
+      "front": "¿Qué procedimiento corresponde si no se anuló crédito en origen para obligaciones de ejercicios anteriores en OA y SS?",
+      "back": "Vía legislativa. OA, procedimiento del art. 55; SS, art. 57.5 con ministro proponente correspondiente a INGESA/IMSERSO o restantes entidades.",
+      "article": "56.7 y 57.5",
+      "explanation": "El importe no elimina la reserva de ley.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
       "referenceStatus": "provisional",
       "trainingStatus": "taught"
     }
@@ -12689,6 +12914,321 @@
       "origin": "generated",
       "conceptId": "provisional:lgp:estructura-ingresos",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P05",
+      "revision": 1,
+      "statement": "Se necesita un suplemento en el presupuesto del Estado para atender una obligación del ejercicio anterior para la que no se anuló crédito en origen. Se financia con Fondo de Contingencia. ¿Qué actuaciones previas exige expresamente el procedimiento del artículo 55.2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Informe favorable de Intervención Delegada y autorización de Hacienda."
+        },
+        {
+          "id": "B",
+          "text": "Informe de la Dirección General de Presupuestos y dictamen del Consejo de Estado."
+        },
+        {
+          "id": "C",
+          "text": "Informe favorable del Consejo de Estado y dictamen de la Dirección General de Presupuestos."
+        },
+        {
+          "id": "D",
+          "text": "Informe favorable de la Dirección General de Presupuestos y autorización del Tribunal de Cuentas."
+        }
+      ],
+      "correct": "B",
+      "article": "55.2",
+      "explanation": "Informe previo DGP y dictamen del Consejo de Estado.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-procedimiento-legislativo",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P07",
+      "revision": 1,
+      "statement": "Un OA dispone inicialmente de 4 millones de euros en el capítulo 6. Necesita un suplemento de 800.000 €. No existen modificaciones anteriores computables. ¿Quién autoriza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Ministros."
+        },
+        {
+          "id": "B",
+          "text": "El ministro de Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "El presidente o director del organismo."
+        },
+        {
+          "id": "D",
+          "text": "Las Cortes Generales."
+        }
+      ],
+      "correct": "A",
+      "article": "56.3",
+      "explanation": "Exactamente el 20 % excluye Hacienda. No determina vía legislativa.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-competencia-oa",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P09",
+      "revision": 1,
+      "statement": "Un OA necesita un crédito extraordinario de exactamente 1.000.000 € en un capítulo inexistente en su presupuesto inicial. Se cumplen los restantes requisitos. ¿Quién autoriza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El presidente o director del OA."
+        },
+        {
+          "id": "B",
+          "text": "El ministro de Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Ministros."
+        },
+        {
+          "id": "D",
+          "text": "Las Cortes Generales."
+        }
+      ],
+      "correct": "B",
+      "article": "56.5",
+      "explanation": "Solo límites absolutos; el millón está incluido.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-capitulo-inexistente",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P10",
+      "revision": 1,
+      "statement": "La financiación de un suplemento de crédito de un organismo autónomo exige modificar también el presupuesto de gastos del Estado. ¿Cómo deben acordarse las modificaciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Independientemente, conforme a los límites de cada presupuesto."
+        },
+        {
+          "id": "B",
+          "text": "Conjuntamente, siguiendo el procedimiento aplicable al organismo autónomo."
+        },
+        {
+          "id": "C",
+          "text": "Mediante autorización conjunta de los dos ministros afectados, con independencia de la cuantía."
+        },
+        {
+          "id": "D",
+          "text": "Conjuntamente, siguiendo el procedimiento aplicable a la modificación del Estado."
+        }
+      ],
+      "correct": "D",
+      "article": "56.2",
+      "explanation": "Procedimiento estatal conjunto.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-financiacion-oa",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P11",
+      "revision": 1,
+      "statement": "El INSS tiene un presupuesto inicial de gastos de 300 millones de euros. Necesita un suplemento de 6 millones y no existen modificaciones anteriores computables. ¿Quién autoriza y qué control exige el artículo 57.2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El ministro competente en Seguridad Social, previo informe de Hacienda."
+        },
+        {
+          "id": "B",
+          "text": "El Gobierno, previo informe favorable de Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "El ministro de Hacienda, previo informe de Intervención Delegada."
+        },
+        {
+          "id": "D",
+          "text": "El director del INSS, dando cuenta a Hacienda."
+        }
+      ],
+      "correct": "A",
+      "article": "57.2",
+      "explanation": "El 2 % está incluido en la competencia ministerial.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-competencia-ss",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P12",
+      "revision": 1,
+      "statement": "Una entidad de SS tiene un presupuesto inicial de gastos de 200 millones de euros. Ha tramitado un suplemento de 3 millones financiado mediante incremento de la aportación estatal y necesita otro de 2 millones financiado con remanente de tesorería. ¿Quién autoriza el segundo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Gobierno, porque las modificaciones acumuladas alcanzan el 2,5 %."
+        },
+        {
+          "id": "B",
+          "text": "El presidente o director de la entidad."
+        },
+        {
+          "id": "C",
+          "text": "El ministro competente, porque el importe computable representa el 1 %."
+        },
+        {
+          "id": "D",
+          "text": "El ministro de Hacienda, porque el segundo suplemento supera el millón de euros."
+        }
+      ],
+      "correct": "C",
+      "article": "57.2–3",
+      "explanation": "Se excluyen los tres millones anteriores; no existe competencia ordinaria del director.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-computo-ss",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P13",
+      "revision": 1,
+      "statement": "¿Qué particularidad establece la LGP para los extraordinarios y suplementos de las mutuas colaboradoras con la Seguridad Social?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No se exige informe previo de Hacienda, pero se da cuenta después de autorizar la modificación."
+        },
+        {
+          "id": "B",
+          "text": "Se exige informe favorable de Hacienda únicamente si se supera el 2 %."
+        },
+        {
+          "id": "C",
+          "text": "El director de la mutua puede autorizarlos sin límite cuantitativo."
+        },
+        {
+          "id": "D",
+          "text": "Todas estas modificaciones deben autorizarse mediante ley."
+        }
+      ],
+      "correct": "A",
+      "article": "57.2",
+      "explanation": "Informe no preceptivo; dación de cuenta posterior.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-mutuas",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P14",
+      "revision": 1,
+      "statement": "Una entidad de Seguridad Social necesita un suplemento financiado con una aportación del Estado superior a la inicialmente prevista. ¿Desde qué momento permite el artículo 57.2 autorizar la modificación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Desde que exista una previsión de ingreso, aunque no se haya reconocido el derecho."
+        },
+        {
+          "id": "B",
+          "text": "Únicamente desde el cobro efectivo."
+        },
+        {
+          "id": "C",
+          "text": "Desde que se efectúe el reconocimiento del derecho por la entidad."
+        },
+        {
+          "id": "D",
+          "text": "Desde que se formalice un compromiso firme, siempre que se prevea el cobro en el propio ejercicio."
+        }
+      ],
+      "correct": "C",
+      "article": "57.2",
+      "explanation": "Reconocimiento del derecho; no confundir con generación.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-financiacion-ss",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-003.1/P15",
+      "revision": 1,
+      "statement": "¿Quién remite a las Cortes Generales los informes trimestrales sobre los extraordinarios y suplementos autorizados en OA y Seguridad Social, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El ministro de adscripción y el presidente de cada entidad."
+        },
+        {
+          "id": "B",
+          "text": "Hacienda en OA y el ministro competente en Seguridad Social en SS."
+        },
+        {
+          "id": "C",
+          "text": "Hacienda en ambos regímenes."
+        },
+        {
+          "id": "D",
+          "text": "La Intervención General de la Administración del Estado en ambos regímenes."
+        }
+      ],
+      "correct": "B",
+      "article": "56.6 y 57.4",
+      "explanation": "Distinguir ambos regímenes.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "priority": "A",
+      "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-control-parlamentario",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
     }
   ],
   "visuals": [
@@ -16440,6 +16980,30 @@
       "article": "TUE 14,15,17; TFUE 253,254,283,286",
       "law": "TUE y TFUE",
       "block": "I",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-003.1/M01",
+      "revision": 1,
+      "word": "10–20 | ½–1",
+      "description": "OA: director hasta 10 % y 500.000 €; Hacienda por debajo de 20 % y hasta 1.000.000 €, si no puede el director; Gobierno restantes casos. Respetar exclusiones.",
+      "article": "56.3",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "type": "conceptual",
+      "status": "pending",
+      "referenceStatus": "provisional"
+    },
+    {
+      "id": "provisional:S-003.1/M02",
+      "revision": 1,
+      "word": "2 % · 2 escalones",
+      "description": "SS: ministro hasta 2 % del presupuesto inicial de gastos de la entidad; Gobierno por encima.",
+      "article": "57.2",
+      "law": "Ley 47/2003",
+      "block": "IV",
       "type": "conceptual",
       "status": "pending",
       "referenceStatus": "provisional"
