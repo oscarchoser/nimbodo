@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 46,
-  "message": "S-002.2 D+7: ejemplos de vencimiento inhábil y obligaciones temporales; variante de notificación defectuosa.",
+  "revision": 47,
+  "message": "S-002.2 D+7: rectificación editorial del ejemplo de vencimiento inhábil.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -1778,12 +1778,12 @@
     },
     {
       "id": "provisional:S-001.2-B19",
-      "revision": 7,
+      "revision": 8,
       "front": "¿Cómo se computan y vencen los plazos administrativos en días naturales, meses o años desde una notificación?",
       "back": "Inicio: día siguiente. Días naturales: ese día es el primero y se cuentan todos los días. Meses o años: mismo ordinal de la notificación en el mes o año final; si no existe, último día del mes. Si el vencimiento es inhábil, siguiente hábil.",
       "law": "Ley 39/2015",
       "article": "30.3–5",
-      "explanation": "No tratar el día siguiente como día cero. Ejemplo: notificación 8 de mayo; diez días naturales vencen el 18 de mayo y un mes el 8 de junio, suponiendo hábiles los vencimientos. La misma regla de inicio se aplica a publicación y silencio. Ejemplo con vencimiento inhábil: notificación jueves 17 de septiembre de 2026; inicio del cómputo el 18 de septiembre; vencimiento mensual ordinario sábado 17 de octubre; vencimiento definitivo lunes 19 de octubre, sin festivos adicionales. Calcular primero el vencimiento ordinario y comprobar después si es hábil.",
+      "explanation": "No tratar el día siguiente como día cero. Ejemplo: notificación 8 de mayo; diez días naturales vencen el 18 de mayo y un mes el 8 de junio, suponiendo hábiles los vencimientos. La misma regla de inicio se aplica a publicación y silencio. Ejemplo con vencimiento inhábil. Enunciado: una resolución se notifica el jueves 17 de septiembre de 2026. El 17 de octubre de 2026 es sábado y el lunes 19 de octubre es hábil. ¿Cuándo vence un plazo de recurso de un mes? Solución: inicio del cómputo el 18 de septiembre; vencimiento mensual ordinario el sábado 17 de octubre; vencimiento definitivo el lunes hábil 19 de octubre. Calcular primero el vencimiento ordinario y comprobar después si es hábil.",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "priority": "A",
