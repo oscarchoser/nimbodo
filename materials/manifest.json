@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 43,
-  "message": "S-003.1 formación parcial: requisitos y financiación en el Estado; competencias y procedimientos pendientes.",
+  "revision": 44,
+  "message": "S-001.1 D+15: clasificación económica y contraste normativo.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -1999,9 +1999,9 @@
     },
     {
       "id": "provisional:S-001.1-B10",
-      "revision": 4,
-      "front": "¿En qué capítulo del presupuesto de ingresos se imputa la recuperación del principal de un préstamo concedido?",
-      "back": "Ingresos 8: activos financieros.",
+      "revision": 5,
+      "front": "¿Cómo se clasifican los intereses percibidos de un préstamo y la devolución de su principal?",
+      "back": "Intereses: capítulo 5 de ingresos. Devolución del principal: capítulo 8 de ingresos.",
       "law": "Ley 47/2003",
       "article": "41; clasificación económica de ingresos, capítulo 8",
       "explanation": "La recuperación del principal corresponde a activos financieros (ingresos 8); los intereses cobrados por el préstamo corresponden al capítulo 5. Orden HAC/557/2026, anexos II y III (PGE 2027); Orden HAC/974/2025 (PGE 2026)",
@@ -2048,12 +2048,12 @@
     },
     {
       "id": "provisional:S-001.1-B13",
-      "revision": 3,
-      "front": "¿En qué capítulo del presupuesto de ingresos se imputa la venta de acciones?",
-      "back": "Ingresos 8: activos financieros.",
+      "revision": 4,
+      "front": "¿Cómo se clasifican la adquisición de acciones, su venta y los dividendos percibidos?",
+      "back": "Adquisición: capítulo 8 de gastos; venta: capítulo 8 de ingresos; dividendos: capítulo 5 de ingresos.",
       "law": "Ley 47/2003",
       "article": "41; Orden",
-      "explanation": "No es enajenación de inversión real (capítulo 6).",
+      "explanation": "No es enajenación de inversión real (capítulo 6). Las operaciones sobre participaciones financieras se distinguen de sus rendimientos patrimoniales.",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
@@ -4071,6 +4071,21 @@
       "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "sourceSession": "S-003.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-001.1/R15/B03",
+      "revision": 1,
+      "front": "¿Qué regulan los artículos 40, 41, 43, 44 y 52 de la LGP?",
+      "back": "40: estructura de gastos; 41: estructura de ingresos; 43: especificación del presupuesto del Estado; 44: especificación de OA y Seguridad Social; 52: transferencias de crédito.",
+      "article": "40, 41, 43, 44 y 52",
+      "explanation": "Clasificación, vinculación y modificación son conceptos distintos. TALÓN52 se refiere exclusivamente a transferencias.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1 D+15",
       "referenceStatus": "provisional",
       "trainingStatus": "taught"
     }
@@ -12498,6 +12513,181 @@
       "referenceStatus": "provisional",
       "origin": "generated",
       "conceptId": "provisional:lgp:requisitos-extraordinario",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-001.1/R15/P02",
+      "revision": 1,
+      "statement": "Una entidad estatal percibe intereses derivados de un depósito bancario. ¿En qué capítulo del presupuesto de ingresos se imputan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Capítulo 8, activos financieros."
+        },
+        {
+          "id": "B",
+          "text": "Capítulo 3, tasas, precios públicos y otros ingresos."
+        },
+        {
+          "id": "C",
+          "text": "Capítulo 5, ingresos patrimoniales."
+        },
+        {
+          "id": "D",
+          "text": "Capítulo 9, pasivos financieros."
+        }
+      ],
+      "correct": "C",
+      "article": "41 y Orden HAC/974/2025",
+      "explanation": "Los intereses percibidos constituyen rendimientos patrimoniales.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1 D+15",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:ingresos-patrimoniales",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-001.1/R15/P03",
+      "revision": 1,
+      "statement": "El Estado adquiere acciones de una sociedad mercantil y, posteriormente, percibe dividendos de dicha sociedad. ¿Cuál es la clasificación correcta de ambas operaciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gasto del capítulo 8 e ingreso del capítulo 5."
+        },
+        {
+          "id": "B",
+          "text": "Gasto del capítulo 6 e ingreso del capítulo 5."
+        },
+        {
+          "id": "C",
+          "text": "Gasto del capítulo 8 e ingreso del capítulo 8."
+        },
+        {
+          "id": "D",
+          "text": "Gasto del capítulo 7 e ingreso del capítulo 4."
+        }
+      ],
+      "correct": "A",
+      "article": "40 y 41; Orden HAC/974/2025",
+      "explanation": "La adquisición de acciones es una operación sobre activos financieros; el dividendo es un ingreso patrimonial.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1 D+15",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:activo-rendimiento",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-001.1/R15/P04",
+      "revision": 1,
+      "statement": "¿Qué artículo de la LGP regula la especificación de los presupuestos de los organismos autónomos y de la Seguridad Social?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Artículo 40."
+        },
+        {
+          "id": "B",
+          "text": "Artículo 41."
+        },
+        {
+          "id": "C",
+          "text": "Artículo 43."
+        },
+        {
+          "id": "D",
+          "text": "Artículo 44."
+        }
+      ],
+      "correct": "D",
+      "article": "44",
+      "explanation": "El artículo 44 regula la especificación de OA y Seguridad Social.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1 D+15",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:especificacion-oa-ss",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-001.1/R15/P06",
+      "revision": 1,
+      "statement": "El Estado debe devolver 800.000 € del principal de un préstamo que recibió anteriormente y abonar 25.000 € de intereses. ¿A cuánto asciende el gasto correspondiente a operaciones financieras?",
+      "options": [
+        {
+          "id": "A",
+          "text": "825.000 €."
+        },
+        {
+          "id": "B",
+          "text": "25.000 €."
+        },
+        {
+          "id": "C",
+          "text": "800.000 €."
+        },
+        {
+          "id": "D",
+          "text": "0 €, porque ambas operaciones constituyen gastos financieros corrientes."
+        }
+      ],
+      "correct": "C",
+      "article": "40 y Orden HAC/974/2025",
+      "explanation": "El principal se imputa al capítulo 9; los intereses pagados al capítulo 3, dentro de operaciones corrientes.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1 D+15",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:principal-intereses",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    },
+    {
+      "id": "provisional:S-001.1/R15/P07",
+      "revision": 1,
+      "statement": "¿Qué artículo de la LGP regula la clasificación orgánica y económica de los estados de ingresos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Artículo 41."
+        },
+        {
+          "id": "B",
+          "text": "Artículo 40."
+        },
+        {
+          "id": "C",
+          "text": "Artículo 43."
+        },
+        {
+          "id": "D",
+          "text": "Artículo 44."
+        }
+      ],
+      "correct": "A",
+      "article": "41",
+      "explanation": "El artículo 41 regula la estructura de los estados de ingresos.",
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Fundamentos y estructura presupuestaria",
+      "priority": "A",
+      "sourceSession": "S-001.1 D+15",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:estructura-ingresos",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
     }
   ],
