@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 52,
-  "message": "08B: conciliación de preguntas de procedimiento y recursos administrativos.",
+  "revision": 53,
+  "message": "08B: S-002.5; igualdad y protección de datos, tarjetas y siete PNG originales.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2568,18 +2568,18 @@
     },
     {
       "id": "provisional:05-refuerzo-06",
-      "revision": 3,
-      "front": "¿Qué naturaleza jurídica tiene la AEPD?",
-      "back": "Autoridad administrativa independiente de ámbito estatal.",
+      "revision": 4,
+      "front": "¿Naturaleza y relación gubernamental de AEPD?",
+      "back": "Autoridad administrativa independiente estatal; relación por Justicia",
       "block": "II",
       "unit": "Protección de datos",
       "law": "LO 3/2018",
-      "article": "art. 44.1.",
-      "explanation": "La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia; su nombre no la convierte en agencia estatal.",
-      "priority": "B",
+      "article": "44.1",
+      "explanation": "Art. 44.1: personalidad jurídica propia, plena independencia funcional y relación con el Gobierno a través del Ministerio de Justicia; no es una agencia estatal.",
+      "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "D-001",
-      "trainingStatus": "pending"
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:05-refuerzo-07",
@@ -4447,6 +4447,291 @@
       "priority": "A",
       "sourceSession": "S-003-R",
       "referenceStatus": "provisional",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P01",
+      "revision": 1,
+      "front": "¿Qué órgano coordina las políticas de igualdad entre ministerios?",
+      "back": "Comisión Interministerial de Igualdad entre mujeres y hombres.",
+      "block": "II",
+      "unit": "Igualdad",
+      "law": "LO 3/2007",
+      "article": "76",
+      "explanation": "LO 3/2007, art. 76: coordinación interministerial.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P02",
+      "revision": 1,
+      "front": "¿Qué órgano canaliza la participación de las mujeres y asesora?",
+      "back": "Consejo de Participación de la Mujer",
+      "block": "II",
+      "unit": "Igualdad",
+      "law": "LO 3/2007",
+      "article": "78",
+      "explanation": "LO 3/2007, art. 78: órgano colegiado de consulta y asesoramiento; no Instituto de las Mujeres.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P03",
+      "revision": 1,
+      "front": "¿Dónde actúan las Unidades de Igualdad?",
+      "back": "En los ministerios",
+      "block": "II",
+      "unit": "Igualdad",
+      "law": "LO 3/2007",
+      "article": "77",
+      "explanation": "LO 3/2007, art. 77: funciones de impulso, asesoramiento y seguimiento.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P04",
+      "revision": 1,
+      "front": "¿Quién decide fines y medios del tratamiento y quién trata por su cuenta?",
+      "back": "Responsable; encargado",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "4.7–8",
+      "explanation": "RGPD art. 4.7–8; el encargado opera por cuenta del responsable.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P05",
+      "revision": 1,
+      "front": "¿Puede una autoridad pública basarse en interés legítimo al desempeñar sus funciones?",
+      "back": "No",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "6.1.f",
+      "explanation": "RGPD art. 6.1.f: dicha base no se aplica a ese tratamiento.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P06",
+      "revision": 1,
+      "front": "¿Basta el consentimiento si la finalidad principal es identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico?",
+      "back": "No",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "LO 3/2018",
+      "article": "9.1",
+      "explanation": "LO 3/2018 art. 9.1: el consentimiento por sí solo no levanta la prohibición.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P07",
+      "revision": 1,
+      "front": "¿Qué derecho procede mientras se verifica la exactitud impugnada?",
+      "back": "Limitación",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "18.1.a",
+      "explanation": "RGPD art. 18.1.a: restringe el tratamiento, no supone borrado.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P08",
+      "revision": 1,
+      "front": "¿Cuáles son las dos condiciones acumulativas de portabilidad?",
+      "back": "Consentimiento o contrato, y tratamiento automatizado",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "20.1",
+      "explanation": "RGPD art. 20.1: no obligación legal como única base; tampoco misión pública o poderes públicos.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P09",
+      "revision": 1,
+      "front": "¿En qué formato se reciben los datos portables?",
+      "back": "Estructurado, de uso común y lectura mecánica",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "20.1–2",
+      "explanation": "RGPD art. 20.1: datos facilitados por el interesado; transferencia directa si técnicamente posible.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P10",
+      "revision": 1,
+      "front": "¿Plazo para comunicar actuaciones sobre derechos y posible ampliación?",
+      "back": "1 mes desde recepción; ampliable otros 2 meses; aviso motivado durante el primer mes",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "12.3",
+      "explanation": "RGPD art. 12.3: complejidad y número de solicitudes.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P11",
+      "revision": 1,
+      "front": "¿Son siempre gratuitos los derechos?",
+      "back": "Regla general sí; canon razonable o negativa si manifiestamente infundadas o excesivas",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD; LO 3/2018",
+      "article": "12.5 RGPD; 13.3 LO",
+      "explanation": "RGPD art. 12.5; LO 3/2018 art. 13.3: acceso repetitivo en seis meses salvo causa legítima.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P12",
+      "revision": 1,
+      "front": "¿Qué excepción contempla el RGPD a la designación obligatoria de DPD por autoridades u organismos públicos?",
+      "back": "Tribunales en ejercicio de su función judicial",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "37.1.a",
+      "explanation": "RGPD art. 37.1.a; no todos los tribunales en toda actividad.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P13",
+      "revision": 1,
+      "front": "¿Qué diferencia al DPD de la AEPD?",
+      "back": "DPD asesor y supervisor interno; AEPD autoridad externa de control",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD; LO 3/2018",
+      "article": "38–39 y 57–58 RGPD; 44 LO",
+      "explanation": "RGPD arts. 38–39 y 57–58; LO 3/2018 art. 44.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P15",
+      "revision": 1,
+      "front": "¿Quién ratifica la propuesta de Presidencia y Adjunto de AEPD y con qué mayoría?",
+      "back": "Comisión de Justicia del Congreso: 3/5 de sus miembros; segunda votación inmediata, mayoría absoluta y votos favorables de diputados de al menos dos grupos parlamentarios.",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "LO 3/2018",
+      "article": "48.3–4",
+      "explanation": "LO 3/2018 art. 48.3. Consejo de Ministros nombra por real decreto.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P16",
+      "revision": 1,
+      "front": "¿Mandato de Presidencia y Adjunto?",
+      "back": "Cinco años renovables por otro período de cinco",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "LO 3/2018",
+      "article": "48.5",
+      "explanation": "LO 3/2018, art. 48.5: mandato de cinco años, renovable por otro período de igual duración.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P17",
+      "revision": 1,
+      "front": "¿Notificación de brecha a autoridad y excepción?",
+      "back": "Sin dilación indebida, si es posible en 72 horas continuas desde constancia; no si riesgo improbable",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "33.1",
+      "explanation": "RGPD art. 33.1.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P18",
+      "revision": 1,
+      "front": "¿Plazos de videovigilancia?",
+      "back": "Supresión en máximo 1 mes desde captación; si se conservan para acreditar actos contra la integridad de personas, bienes o instalaciones, puesta a disposición de la autoridad competente en máximo 72 horas continuas desde conocimiento de la grabación.",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "LO 3/2018",
+      "article": "22.3",
+      "explanation": "LO 3/2018 art. 22.3.",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P19",
+      "revision": 1,
+      "front": "¿Qué régimen se aplica a entidades del art. 77 LO 3/2018?",
+      "back": "Declaración de infracción, medidas correctivas y, si procede, actuaciones disciplinarias; sin multa del art. 58.2.i RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "LO 3/2018",
+      "article": "77",
+      "explanation": "LO 3/2018 art. 77.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "id": "provisional:S-002.5-T-P20",
+      "revision": 1,
+      "front": "¿A quién corresponde el derecho de desconexión digital laboral?",
+      "back": "Trabajadores y empleados públicos; también teletrabajo y directivos",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "LO 3/2018",
+      "article": "88",
+      "explanation": "LO 3/2018 art. 88: política interna previa audiencia de representantes.",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
       "trainingStatus": "taught"
     }
   ],
@@ -17812,6 +18097,513 @@
             "titulo": "No confundir",
             "filas": [
               "Director de la entidad: no tiene competencia ordinaria para extraordinarios y suplementos. El 2 % exacto corresponde al ministro."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.5_F01",
+      "revision": 1,
+      "title": "Igualdad: conceptos y garantías",
+      "block": "II",
+      "unit": "Igualdad",
+      "law": "LO 3/2007",
+      "article": "3, 6–13 y 15",
+      "session": "S-002.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.5_F01.png",
+      "sourceFilename": "S-002.5_F01.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Igualdad: conceptos y garantías",
+        "norma": "LO 3/2007 · arts. 3, 6–13 y 15",
+        "sesion": "S-002.5",
+        "ficha": "1/7",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Identifica la conducta",
+            "filas": [
+              [
+                "Concepto",
+                "Clave"
+              ],
+              [
+                "Directa",
+                "Trato menos favorable por razón de sexo."
+              ],
+              [
+                "Indirecta",
+                "Criterio neutro con desventaja particular, salvo finalidad legítima y medios adecuados y necesarios."
+              ],
+              [
+                "Acoso sexual",
+                "Conducta sexual con propósito o efecto de atentar contra la dignidad."
+              ],
+              [
+                "Acoso por sexo",
+                "Conducta basada en el sexo que atenta contra la dignidad y crea un entorno intimidatorio, degradante u ofensivo."
+              ],
+              [
+                "Represalia",
+                "Trato adverso por reclamar contra discriminación."
+              ]
+            ],
+            "anchos": [
+              0.31,
+              0.69
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Garantías",
+            "filas": [
+              "Embarazo y maternidad: discriminación directa si hay trato desfavorable.",
+              "Nulidad y reparación efectiva y proporcionada; sanciones cuando procedan.",
+              "Acción positiva: obligatoria para poderes públicos, posible para privados; razonable, proporcional y mientras subsista la desigualdad."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Examen",
+            "filas": [
+              "Solo la persona acosada está legitimada en litigios por acoso sexual o por sexo.",
+              "La parte demandada prueba ausencia de discriminación y proporcionalidad conforme a leyes procesales; no en procesos penales."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.5_F02",
+      "revision": 1,
+      "title": "Igualdad en el empleo público",
+      "block": "II",
+      "unit": "Igualdad",
+      "law": "LO 3/2007",
+      "article": "51–57, 60–64 y DA 1.ª",
+      "session": "S-002.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.5_F02.png",
+      "sourceFilename": "S-002.5_F02.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Igualdad en el empleo público",
+        "norma": "LO 3/2007 · arts. 51–57, 60–64 y DA 1.ª",
+        "sesion": "S-002.5",
+        "ficha": "2/7",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Medidas en la AGE",
+            "filas": [
+              [
+                "Materia",
+                "Regla"
+              ],
+              [
+                "Presencia equilibrada",
+                "40–60 % por sexo; tribunales de selección: excepción objetiva, fundada y motivada."
+              ],
+              [
+                "Impacto de género",
+                "Convocatorias de acceso: informe, salvo urgencia; no se permite discriminar."
+              ],
+              [
+                "Conciliación",
+                "Computar períodos protegidos en concursos de provisión."
+              ],
+              [
+                "Cursos",
+                "Preferencia 1 año tras reincorporación desde permisos o excedencias del art. 60.1."
+              ],
+              [
+                "Promoción de mujeres",
+                "Reserva mínima del 40 % en cursos correspondientes; deben cumplir requisitos."
+              ],
+              [
+                "Formación",
+                "Acceso y carrera; cursos de igualdad y prevención de violencia de género para todo el personal."
+              ]
+            ],
+            "anchos": [
+              0.32,
+              0.68
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Control y prevención",
+            "filas": [
+              "Protocolo de acoso negociado con representantes; denuncias reservadas.",
+              "Datos de plantilla, titulación, destino y retribución media por sexo: al menos anualmente."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Plan AGE",
+            "filas": [
+              "Gobierno: aprobación al inicio de cada legislatura; Consejo de Ministros: evaluación anual."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.5_F03",
+      "revision": 1,
+      "title": "Instrumentos y órganos de igualdad",
+      "block": "II",
+      "unit": "Igualdad",
+      "law": "LO 3/2007; Ley 16/1983",
+      "article": "17–21, 45, 54, 64, 76–78 LO",
+      "session": "S-002.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.5_F03.png",
+      "sourceFilename": "S-002.5_F03.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Instrumentos y órganos de igualdad",
+        "norma": "LO 3/2007 · arts. 17–21, 45, 54, 64, 76–78; Ley 16/1983",
+        "sesion": "S-002.5",
+        "ficha": "3/7",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Instrumentos",
+            "filas": [
+              [
+                "Instrumento",
+                "Quién / cuándo"
+              ],
+              [
+                "Plan estratégico",
+                "Gobierno; periódicamente, sin intervalo fijo en art. 17."
+              ],
+              [
+                "Informe periódico",
+                "Gobierno; da cuenta a Cortes Generales."
+              ],
+              [
+                "Impacto de género",
+                "Proyectos de disposiciones generales y planes de especial relevancia sometidos al Consejo de Ministros."
+              ],
+              [
+                "Plan de empresa",
+                "50 o más trabajadores; también convenio o sustitución de sanciones accesorias acordada por autoridad laboral."
+              ]
+            ],
+            "anchos": [
+              0.37,
+              0.63
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Organización",
+            "filas": [
+              [
+                "Órgano",
+                "Función"
+              ],
+              [
+                "Comisión Interministerial",
+                "Coordina ministerios."
+              ],
+              [
+                "Unidad de Igualdad",
+                "Dentro de cada ministerio: asesora, impulsa y vela por aplicación."
+              ],
+              [
+                "Consejo de Participación",
+                "Consulta, asesoramiento y participación de mujeres."
+              ],
+              [
+                "Instituto de las Mujeres",
+                "Organismo autónomo adscrito a Igualdad."
+              ]
+            ],
+            "anchos": [
+              0.4,
+              0.6
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Examen",
+            "filas": [
+              "Estadísticas: variable sexo; excepción por informe motivado aprobado por órgano competente.",
+              "Consejo de Participación no es el Instituto."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.5_F04",
+      "revision": 1,
+      "title": "Protección de datos: fundamentos",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD; LO 3/2018",
+      "article": "2, 4–9 RGPD; 6–9 LO",
+      "session": "S-002.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.5_F04.png",
+      "sourceFilename": "S-002.5_F04.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Protección de datos: fundamentos",
+        "norma": "RGPD arts. 2, 4–9; LO 3/2018 arts. 6–9",
+        "sesion": "S-002.5",
+        "ficha": "4/7",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Sujetos y ámbito",
+            "filas": [
+              "Dato personal: información de persona física identificada o identificable.",
+              "Responsable decide fines y medios; encargado trata por su cuenta; interesado es el afectado.",
+              "Actividad exclusivamente personal o doméstica: excluida."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Principios y legitimación",
+            "filas": [
+              [
+                "Principios",
+                "Bases jurídicas"
+              ],
+              [
+                "Licitud, lealtad, transparencia; finalidad; minimización; exactitud; conservación; integridad y confidencialidad; responsabilidad proactiva.",
+                "Consentimiento; contrato; obligación legal; intereses vitales; misión de interés público o poderes públicos; interés legítimo."
+              ]
+            ],
+            "anchos": [
+              0.52,
+              0.48
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Consentimiento",
+            "filas": [
+              "Libre, específico, informado e inequívoco; retirada fácil, no retroactiva.",
+              "Desde 14 años según criterio AEPD; art. 7: mayor de 14 años. Por debajo, patria potestad o tutela; excepción de asistencia legal."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Examen",
+            "filas": [
+              "Interés legítimo no ampara a autoridad pública en ejercicio de sus funciones.",
+              "Si la finalidad principal es identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial/étnico, el consentimiento solo no basta (art. 9 LO)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.5_F05",
+      "revision": 1,
+      "title": "Derechos y plazos",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD; LO 3/2018",
+      "article": "12–22 RGPD; 12–18 LO",
+      "session": "S-002.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.5_F05.png",
+      "sourceFilename": "S-002.5_F05.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Derechos y plazos",
+        "norma": "RGPD arts. 12–22; LO 3/2018 arts. 12–18",
+        "sesion": "S-002.5",
+        "ficha": "5/7",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Derechos",
+            "filas": [
+              [
+                "Derecho",
+                "Clave"
+              ],
+              [
+                "Acceso",
+                "Conocer tratamiento y obtener copia."
+              ],
+              [
+                "Rectificación",
+                "Corregir o completar datos."
+              ],
+              [
+                "Supresión",
+                "Eliminar si procede; excepciones legales."
+              ],
+              [
+                "Limitación",
+                "Restringir uso sin eliminar, p. ej. mientras se verifica exactitud."
+              ],
+              [
+                "Oposición",
+                "Oponerse al tratamiento en supuestos del art. 21."
+              ],
+              [
+                "Portabilidad",
+                "Datos facilitados, formato estructurado, usual y legible por máquina."
+              ],
+              [
+                "Decisiones automatizadas",
+                "No quedar sujeto a decisiones solo automatizadas con efectos jurídicos o significativos, salvo excepciones."
+              ]
+            ],
+            "anchos": [
+              0.33,
+              0.67
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Plazos y coste",
+            "filas": [
+              "Respuesta: 1 mes desde recepción; prórroga de otros 2 meses si procede, avisada y motivada en el primer mes.",
+              "Acceso más de una vez en 6 meses: puede ser repetitivo, salvo causa legítima. Gratuidad general; solicitudes excesivas o manifiestamente infundadas: canon razonable o negativa."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Portabilidad",
+            "filas": [
+              "Requiere consentimiento o contrato Y medios automatizados. No por obligación legal como única base ni por poderes públicos."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.5_F06",
+      "revision": 1,
+      "title": "AEPD: organización y competencias",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "LO 3/2018; RD 389/2021; RGPD",
+      "article": "44–49 LO; 6 y 9 RD; 37–39 RGPD",
+      "session": "S-002.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.5_F06.png",
+      "sourceFilename": "S-002.5_F06.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "AEPD: organización y competencias",
+        "norma": "LO 3/2018 arts. 44–49; RD 389/2021 arts. 6 y 9; RGPD arts. 37–39",
+        "sesion": "S-002.5",
+        "ficha": "6/7",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Naturaleza",
+            "filas": [
+              "Autoridad administrativa independiente estatal; relación con Gobierno por Justicia.",
+              "DPD: asesora y supervisa con independencia; obligatorio en autoridades y organismos públicos salvo tribunales en función judicial.",
+              "AEPD: supervisión externa, investigación y potestades correctivas."
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Nombramiento Presidencia y Adjunto",
+            "filas": [
+              "Propuesta del Ministerio de Justicia; Gobierno remite al Congreso.",
+              "Comisión de Justicia: 3/5 de miembros; segunda votación inmediata, mayoría absoluta y votos de al menos dos grupos parlamentarios.",
+              "Consejo de Ministros: nombramiento por real decreto. Mandato 5 años, renovable otros 5."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Instrumentos",
+            "filas": [
+              "Plan estratégico: Presidencia, primer semestre del nombramiento, quinquenal.",
+              "Circulares: Presidencia; obligatorias tras publicación en BOE. Audiencia e información pública: mínimo 15 días hábiles, reducible a 7 días hábiles con motivación; omisión por graves razones de interés público justificadas."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Examen",
+            "filas": [
+              "Actos y disposiciones de Presidencia agotan vía administrativa; recurso directo ante Audiencia Nacional.",
+              "No es organismo autónomo ni agencia estatal."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-002.5_F07",
+      "revision": 1,
+      "title": "Seguridad, videovigilancia y derechos digitales",
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD; LO 3/2018",
+      "article": "33–34 RGPD; 22, 77, 80–91 LO",
+      "session": "S-002.5",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-002.5_F07.png",
+      "sourceFilename": "S-002.5_F07.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Seguridad, videovigilancia y derechos digitales",
+        "norma": "RGPD arts. 33–34; LO 3/2018 arts. 22, 77, 80–91",
+        "sesion": "S-002.5",
+        "ficha": "7/7",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Plazos esenciales",
+            "filas": [
+              [
+                "Supuesto",
+                "Regla"
+              ],
+              [
+                "Brecha: autoridad",
+                "Sin dilación indebida; si es posible 72 horas continuas desde constancia. No si riesgo improbable."
+              ],
+              [
+                "Brecha: afectado",
+                "Sin dilación indebida si alto riesgo probable; excepciones del art. 34."
+              ],
+              [
+                "Videovigilancia",
+                "Supresión máximo 1 mes desde captación."
+              ],
+              [
+                "Grabación como prueba",
+                "Poner a disposición de autoridad en máximo 72 horas continuas desde conocimiento de la grabación."
+              ]
+            ],
+            "anchos": [
+              0.38,
+              0.62
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Derechos digitales",
+            "filas": [
+              "Neutralidad: oferta transparente sin discriminación técnica o económica.",
+              "Acceso universal asequible, de calidad y no discriminatorio.",
+              "Desconexión: trabajadores y empleados públicos, también teletrabajo y directivos; política interna previa audiencia de representantes."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Examen",
+            "filas": [
+              "Art. 77 LO: entidades enumeradas, incluida AGE: declaración de infracción, medidas correctivas y posibles actuaciones disciplinarias; no multa del art. 58.2.i RGPD.",
+              "No confundir 72 horas de brecha con 72 horas de entrega de grabaciones: inicio diferente."
             ]
           }
         ]
