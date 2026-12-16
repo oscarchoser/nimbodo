@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 49,
-  "message": "S-003-R y S-003.1: publicación de nueve fichas PNG originales de plantilla 24.",
+  "revision": 50,
+  "message": "08B: conciliación de nombres de unidad en tarjetas y preguntas; sin cambios académicos ni de identificadores.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2487,14 +2487,14 @@
     },
     {
       "id": "provisional:D-002/transferencias",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Permite la LGP, como regla general, transferir crédito de operaciones de capital a operaciones corrientes?",
       "back": "No",
       "explanation": "LGP 52.1.a, excepciones 52.2",
       "law": "Ley 47/2003",
       "article": "LGP 52.1.a, excepciones 52.2",
       "block": "IV",
-      "unit": "Modificaciones presupuestarias",
+      "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "D-002",
@@ -2502,14 +2502,14 @@
     },
     {
       "id": "provisional:D-002/competencias",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Quién autoriza, en régimen general, una transferencia de crédito dentro de un programa que afecta a gastos de personal?",
       "back": "Hacienda, en régimen general si no reservada al Consejo de Ministros",
       "explanation": "LGP 62–63; distinguir ordinaria autorizable por titular del ministerio",
       "law": "Ley 47/2003",
       "article": "LGP 62–63",
       "block": "IV",
-      "unit": "Modificaciones presupuestarias",
+      "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "D-002",
@@ -2553,11 +2553,11 @@
     },
     {
       "id": "provisional:05-refuerzo-01",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuáles son los órganos superiores de la organización central de la AGE?",
       "back": "Ministros y secretarios de Estado.",
       "block": "I",
-      "unit": "Organización central AGE.",
+      "unit": "Organización central AGE",
       "law": "Ley 40/2015",
       "article": "art. 55.3.",
       "explanation": "Ministros y secretarios de Estado son los órganos superiores; subsecretarios y directores generales son directivos.",
@@ -2568,11 +2568,11 @@
     },
     {
       "id": "provisional:05-refuerzo-06",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué naturaleza jurídica tiene la AEPD?",
       "back": "Autoridad administrativa independiente de ámbito estatal.",
       "block": "II",
-      "unit": "Protección de datos.",
+      "unit": "Protección de datos",
       "law": "LO 3/2018",
       "article": "art. 44.1.",
       "explanation": "La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia; su nombre no la convierte en agencia estatal.",
@@ -2583,11 +2583,11 @@
     },
     {
       "id": "provisional:05-refuerzo-07",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Quién aprueba el Plan de Igualdad de la AGE y cuándo?",
       "back": "El Gobierno, al inicio de cada legislatura.",
       "block": "II",
-      "unit": "Igualdad.",
+      "unit": "Igualdad",
       "law": "LO 3/2007",
       "article": "art. 64.",
       "explanation": "El Gobierno aprueba el plan al inicio de cada legislatura, con los objetivos y medidas en el ámbito de la AGE y sus organismos públicos.",
@@ -2598,11 +2598,11 @@
     },
     {
       "id": "provisional:05-refuerzo-08",
-      "revision": 2,
+      "revision": 3,
       "front": "¿A qué grado corresponde la dependencia severa?",
       "back": "Grado II.",
       "block": "II",
-      "unit": "Dependencia.",
+      "unit": "Dependencia",
       "law": "Ley 39/2006",
       "article": "art. 26.1.b.",
       "explanation": "Grado II: dependencia severa. La regulación vigente contempla también el grado III+ de dependencia extrema; no altera la respuesta.",
@@ -2613,11 +2613,11 @@
     },
     {
       "id": "provisional:05-refuerzo-10",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Hasta cuándo puede declararse lesivo un acto favorable anulable?",
       "back": "Cuatro años desde que se dictó el acto; después procede impugnación judicial.",
       "block": "III",
-      "unit": "Revisión: lesividad.",
+      "unit": "Revisión: lesividad",
       "law": "Ley 39/2015",
       "article": "art. 107.2.",
       "explanation": "La declaración de lesividad de acto favorable anulable debe adoptarse dentro de cuatro años desde que se dictó, con audiencia; después se impugna ante lo contencioso. El procedimiento caduca a los seis meses (107.3).",
@@ -2628,11 +2628,11 @@
     },
     {
       "id": "provisional:05-refuerzo-11",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuándo prescriben las faltas disciplinarias muy graves, graves y leves?",
       "back": "Tres años, dos años y seis meses.",
       "block": "III",
-      "unit": "Personal: disciplina.",
+      "unit": "Personal: disciplina",
       "law": "TREBEP",
       "article": "art. 97.1 y 2.",
       "explanation": "Faltas muy graves, graves y leves: tres años, dos años y seis meses. Sanciones: tres años, dos años y un año. La prescripción de faltas comienza con la comisión o cese si continuadas; la de sanciones con la firmeza.",
@@ -2648,11 +2648,11 @@
     },
     {
       "id": "provisional:05-refuerzo-13",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué diferencia un crédito extraordinario de un suplemento en el presupuesto del Estado?",
       "back": "El extraordinario dota un crédito adecuado inexistente; el suplemento completa un crédito adecuado insuficiente y no ampliable. Deben concurrir los restantes requisitos del art. 55.1.",
       "block": "IV",
-      "unit": "Modificaciones presupuestarias.",
+      "unit": "Créditos extraordinarios y suplementos",
       "law": "LGP",
       "article": "art. 55.1.",
       "explanation": "Crear frente a completar. Gasto inaplazable hasta el ejercicio siguiente e imposibilidad de dotarlo mediante las restantes figuras del art. 51.",
@@ -2663,11 +2663,11 @@
     },
     {
       "id": "provisional:05-refuerzo-14",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es el límite global ordinario del anticipo de caja fija de un ministerio u organismo autónomo?",
       "back": "7 % del capítulo 2 del presupuesto vigente, salvo excepciones legales.",
       "block": "IV",
-      "unit": "Anticipos de caja fija.",
+      "unit": "Anticipos de caja fija",
       "law": "LGP",
       "article": "art. 78.3.",
       "explanation": "El límite global ordinario es 7 % de los créditos vigentes del capítulo de gastos corrientes en bienes y servicios del ministerio u organismo. Esta tarjeta es independiente de la pregunta histórica anulada; existen excepciones legales. Excepciones del art. 78.3: hasta 14 % para la Agencia Española de Cooperación Internacional y régimen particular del art. 23 del programa 222A del Interior (hasta el 10 % de esos créditos, exclusivamente para ese artículo).",
@@ -2678,11 +2678,11 @@
     },
     {
       "id": "provisional:05-refuerzo-15",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuál es el plazo general de rendición de pagos a justificar?",
       "back": "Tres meses; seis en expropiaciones y extranjero. En régimen ordinario, desde percepción de fondos (también mes siguiente a inversión).",
       "block": "IV",
-      "unit": "Pagos a justificar.",
+      "unit": "Pagos a justificar",
       "law": "LGP",
       "article": "art. 79.4; RD 640/1987, art. 10.",
       "explanation": "Regla general de tres meses para rendir cuenta, seis meses en expropiaciones y pagos en el extranjero. Ampliaciones excepcionales a seis y doce meses respectivamente, según el artículo. En régimen ordinario del RD 640/1987, cuenta dentro del mes siguiente a la inversión y en todo caso tres meses desde la percepción de fondos.",
@@ -2693,11 +2693,11 @@
     },
     {
       "id": "provisional:05-refuerzo-16",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Quién ejerce control externo y quién interno del sector público estatal?",
       "back": "Tribunal de Cuentas: externo; IGAE: interno.",
       "block": "IV",
-      "unit": "Control presupuestario.",
+      "unit": "Control presupuestario",
       "law": "CE",
       "article": "art. 136; LGP, art. 140.",
       "explanation": "El Tribunal de Cuentas es el órgano supremo fiscalizador y ejerce control externo; la IGAE ejerce el control interno del sector público estatal.",
@@ -2712,11 +2712,11 @@
     },
     {
       "id": "provisional:05-refuerzo-19",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién nombra al alto representante de la Unión y con qué requisitos?",
       "back": "Consejo Europeo por mayoría cualificada, con aprobación del presidente de la Comisión.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "law": "TUE",
       "article": "art. 18.1.",
       "explanation": "El Consejo Europeo nombra al alto representante por mayoría cualificada, con aprobación del presidente de la Comisión.",
@@ -2727,11 +2727,11 @@
     },
     {
       "id": "provisional:05-refuerzo-24",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué sucede con el plazo de resolución si se promueve recusación durante el procedimiento?",
       "back": "Suspensión obligatoria desde su planteamiento hasta resolución por el superior jerárquico del recusado.",
       "block": "III",
-      "unit": "S-001.2.",
+      "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
       "article": "art. 22.2.c.",
       "explanation": "La recusación promovida por interesados durante la tramitación impone suspensión desde su planteamiento hasta la resolución por el superior jerárquico del recusado.",
@@ -2742,11 +2742,11 @@
     },
     {
       "id": "provisional:05-refuerzo-28",
-      "revision": 3,
+      "revision": 4,
       "front": "¿En qué capítulo se financia maquinaria propia y en cuál se subvenciona maquinaria ajena sin contraprestación?",
       "back": "Propia: capítulo 6; transferencia de capital a terceros: capítulo 7.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "law": "LGP",
       "article": "art. 40.1.c; Orden HAC/974/2025.",
       "explanation": "Una transferencia sin contraprestación destinada a financiar capital de tercero se imputa al capítulo 7, no a inversión real propia (6).",
@@ -4001,9 +4001,9 @@
     },
     {
       "id": "provisional:S-002.6-P-B01",
-      "revision": 2,
+      "revision": 3,
       "block": "IV",
-      "unit": "Transferencias de crédito",
+      "unit": "Transferencias",
       "law": "Ley 47/2003",
       "priority": "A",
       "sourceSession": "S-002.6-P",
@@ -6349,7 +6349,7 @@
     },
     {
       "id": "provisional:D-001/P01",
-      "revision": 1,
+      "revision": 2,
       "statement": "De acuerdo con la Constitución Española, en la segunda votación de investidura del presidente del Gobierno, ¿qué mayoría se requiere?",
       "options": [
         {
@@ -6374,7 +6374,7 @@
       "law": "CE",
       "article": "art. 99.3.",
       "block": "I",
-      "unit": "Constitución: Gobierno e investidura.",
+      "unit": "Constitución: Gobierno e investidura",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -6383,7 +6383,7 @@
     },
     {
       "id": "provisional:D-001/P02",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿A quién corresponde el control de la constitucionalidad de las normas con fuerza de ley de las comunidades autónomas?",
       "options": [
         {
@@ -6408,7 +6408,7 @@
       "law": "CE",
       "article": "art. 153.a.",
       "block": "I",
-      "unit": "Constitución: organización territorial.",
+      "unit": "Constitución: organización territorial",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -6417,7 +6417,7 @@
     },
     {
       "id": "provisional:D-001/P03",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme a la Ley 50/1997, del Gobierno, ¿a quién corresponde crear, modificar y suprimir los departamentos ministeriales y las secretarías de Estado?",
       "options": [
         {
@@ -6442,7 +6442,7 @@
       "law": "Ley 50/1997",
       "article": "art. 2.2.j.",
       "block": "I",
-      "unit": "Gobierno.",
+      "unit": "Gobierno",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada / contraste temático; OEP 2019 ordinario P2 (clave C, test p. 3; plantilla p. 2) incluía la creación de ministerios como distractor D, no preguntaba directamente por el presidente. No atribuir origen oficial.",
@@ -6451,7 +6451,7 @@
     },
     {
       "id": "provisional:D-001/P04",
-      "revision": 1,
+      "revision": 2,
       "statement": "De acuerdo con la Ley 40/2015, ¿cuáles de los siguientes tienen la consideración de órganos superiores de la organización central de la AGE?",
       "options": [
         {
@@ -6476,7 +6476,7 @@
       "law": "Ley 40/2015",
       "article": "art. 55.3.",
       "block": "I",
-      "unit": "Organización central AGE.",
+      "unit": "Organización central AGE",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2025 ordinario, primer ejercicio, pregunta 3, respuesta oficial B. Test PDF p. 50, plantilla PDF p. 6 (páginas de recopilatorios 10 y 11). Coincidencia directa de regla; cambia el orden de opciones. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6485,7 +6485,7 @@
     },
     {
       "id": "provisional:D-001/P05",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según la Ley 40/2015, ¿mediante qué instrumento se crean los organismos autónomos estatales?",
       "options": [
         {
@@ -6510,7 +6510,7 @@
       "law": "Ley 40/2015",
       "article": "art. 91.1.",
       "block": "I",
-      "unit": "Sector público institucional.",
+      "unit": "Sector público institucional",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2022 ordinario, primer ejercicio, pregunta 6, respuesta oficial D. Test PDF p. 14, plantilla PDF p. 3 (páginas de recopilatorios 10 y 11). Original pregunta por organismos públicos en general; la adaptación por organismos autónomos. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6519,7 +6519,7 @@
     },
     {
       "id": "provisional:D-001/P06",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Qué institución de la Unión Europea ejerce conjuntamente con el Parlamento Europeo la función legislativa y la función presupuestaria?",
       "options": [
         {
@@ -6544,7 +6544,7 @@
       "law": "TUE",
       "article": "arts. 14.1 y 16.1.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -6553,7 +6553,7 @@
     },
     {
       "id": "provisional:D-001/P07",
-      "revision": 1,
+      "revision": 2,
       "statement": "Cuando el Consejo de la Unión Europea se pronuncia por mayoría cualificada a propuesta de la Comisión, ¿qué porcentajes se exigen con carácter general, sin perjuicio de las reglas adicionales aplicables?",
       "options": [
         {
@@ -6578,7 +6578,7 @@
       "law": "TUE",
       "article": "art. 16.4; TFUE, art. 238.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "A",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2019 ordinario, primer ejercicio, pregunta 15, respuesta oficial D. Test PDF p. 4, plantilla PDF p. 2 (páginas de recopilatorios 10 y 11). Misma regla 55/65; se precisa propuesta de la Comisión. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6587,7 +6587,7 @@
     },
     {
       "id": "provisional:D-001/P08",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según el artículo 288 del Tratado de Funcionamiento de la Unión Europea, ¿qué acto jurídico obliga al Estado miembro destinatario en cuanto al resultado que debe conseguirse, dejando a las autoridades nacionales la elección de la forma y los medios?",
       "options": [
         {
@@ -6612,7 +6612,7 @@
       "law": "TFUE",
       "article": "art. 288.",
       "block": "I",
-      "unit": "Derecho de la UE.",
+      "unit": "Derecho de la UE",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2022 ordinario, primer ejercicio, pregunta 14, respuesta oficial A. Test PDF p. 15, plantilla PDF p. 3 (páginas de recopilatorios 10 y 11). Misma definición; se invierte la forma de preguntar. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6621,7 +6621,7 @@
     },
     {
       "id": "provisional:D-001/P10",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme a la Ley 19/2013, transcurrido el plazo máximo para resolver una solicitud de acceso a información pública sin que se haya dictado y notificado resolución expresa:",
       "options": [
         {
@@ -6646,7 +6646,7 @@
       "law": "Ley 19/2013",
       "article": "art. 20.4.",
       "block": "II",
-      "unit": "S-001.5.",
+      "unit": "Transparencia",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -6655,7 +6655,7 @@
     },
     {
       "id": "provisional:D-001/P11",
-      "revision": 1,
+      "revision": 2,
       "statement": "De acuerdo con la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, la Agencia Española de Protección de Datos tiene naturaleza de:",
       "options": [
         {
@@ -6680,7 +6680,7 @@
       "law": "LO 3/2018",
       "article": "art. 44.1.",
       "block": "II",
-      "unit": "Protección de datos.",
+      "unit": "Protección de datos",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2019 ordinario, primer ejercicio, pregunta 33, respuesta oficial D. Test PDF p. 6, plantilla PDF p. 2 (páginas de recopilatorios 10 y 11). Misma naturaleza jurídica, opciones reordenadas. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6689,7 +6689,7 @@
     },
     {
       "id": "provisional:D-001/P12",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según el Reglamento General de Protección de Datos, ¿qué principio exige que los datos personales sean adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que se tratan?",
       "options": [
         {
@@ -6714,7 +6714,7 @@
       "law": "RGPD",
       "article": "art. 5.1.c.",
       "block": "II",
-      "unit": "Protección de datos.",
+      "unit": "Protección de datos",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -6723,7 +6723,7 @@
     },
     {
       "id": "provisional:D-001/P13",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, ¿quién debe aprobar el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado al inicio de cada legislatura?",
       "options": [
         {
@@ -6748,7 +6748,7 @@
       "law": "LO 3/2007",
       "article": "art. 64.",
       "block": "II",
-      "unit": "Igualdad.",
+      "unit": "Igualdad",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2019 ordinario, primer ejercicio, pregunta 38, respuesta oficial B. Test PDF p. 6, plantilla PDF p. 2 (páginas de recopilatorios 10 y 11). Mismo órgano y momento, distractores adaptados. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6757,7 +6757,7 @@
     },
     {
       "id": "provisional:D-001/P14",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme a la Ley 39/2006, de promoción de la autonomía personal y atención a las personas en situación de dependencia, la dependencia severa corresponde al:",
       "options": [
         {
@@ -6782,7 +6782,7 @@
       "law": "Ley 39/2006",
       "article": "art. 26.1.b.",
       "block": "II",
-      "unit": "Dependencia.",
+      "unit": "Dependencia",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -6791,7 +6791,7 @@
     },
     {
       "id": "provisional:D-001/P15",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de las siguientes competencias corresponde al Estado de acuerdo con el artículo 149.1 de la Constitución Española?",
       "options": [
         {
@@ -6816,7 +6816,7 @@
       "law": "CE",
       "article": "art. 149.1.23.ª.",
       "block": "II",
-      "unit": "Medio ambiente: competencias.",
+      "unit": "Medio ambiente: competencias",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2019 ordinario, primer ejercicio, pregunta 26, respuesta oficial B. Test PDF p. 5, plantilla PDF p. 2 (páginas de recopilatorios 10 y 11). Misma competencia; distractores adaptados. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6825,7 +6825,7 @@
     },
     {
       "id": "provisional:D-001/P16",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según la Ley General de derechos de las personas con discapacidad y de su inclusión social, ¿cómo se denomina el principio que permite a las personas con discapacidad llevar una vida en igualdad de condiciones, accediendo a los mismos lugares, ámbitos, bienes y servicios que las demás personas?",
       "options": [
         {
@@ -6850,7 +6850,7 @@
       "law": "RDL 1/2013",
       "article": "art. 2.i.",
       "block": "II",
-      "unit": "Discapacidad.",
+      "unit": "Discapacidad",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2019 ordinario, primer ejercicio, pregunta 37, respuesta oficial A. Test PDF p. 6, plantilla PDF p. 2 (páginas de recopilatorios 10 y 11). Misma definición; distractores adaptados. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6859,7 +6859,7 @@
     },
     {
       "id": "provisional:D-001/P17",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme a la Ley 39/2015, cuando las normas reguladoras de un procedimiento no fijen el plazo máximo para resolver y notificar la resolución expresa, este será de:",
       "options": [
         {
@@ -6884,7 +6884,7 @@
       "law": "Ley 39/2015",
       "article": "art. 21.3.",
       "block": "III",
-      "unit": "S-001.2.",
+      "unit": "Procedimiento administrativo",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -6893,7 +6893,7 @@
     },
     {
       "id": "provisional:D-001/P18",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un interesado presenta presencialmente una solicitud incompleta en un procedimiento administrativo ordinario. Según la Ley 39/2015, ¿qué plazo se le concederá inicialmente, con carácter general, para subsanar la falta?",
       "options": [
         {
@@ -6918,7 +6918,7 @@
       "law": "Ley 39/2015",
       "article": "arts. 68.1 y 30.2.",
       "block": "III",
-      "unit": "Procedimiento: subsanación.",
+      "unit": "Procedimiento administrativo",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -6928,7 +6928,7 @@
     },
     {
       "id": "provisional:D-001/P19",
-      "revision": 2,
+      "revision": 3,
       "statement": "Una sociedad mercantil recibe una notificación electrónica de una resolución administrativa. No accede a su contenido, pese a estar disponible y no existir impedimento técnico o material. ¿Cuándo se entenderá rechazada?",
       "options": [
         {
@@ -6953,7 +6953,7 @@
       "law": "Ley 39/2015",
       "article": "art. 43.2.",
       "block": "III",
-      "unit": "Notificación electrónica.",
+      "unit": "Notificaciones",
       "priority": "A",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2019 ordinario, primer ejercicio, pregunta 42, respuesta oficial A. Test PDF p. 6, plantilla PDF p. 2 (páginas de recopilatorios 10 y 11). Misma regla de diez días naturales, formulación como supuesto. No se acredita literalidad ni autoría oficial de la variante.",
@@ -6966,7 +6966,7 @@
     },
     {
       "id": "provisional:D-001/P20",
-      "revision": 1,
+      "revision": 2,
       "statement": "De acuerdo con la Ley 39/2015, un acto administrativo dictado por un órgano manifiestamente incompetente por razón de la materia es:",
       "options": [
         {
@@ -6991,7 +6991,7 @@
       "law": "Ley 39/2015",
       "article": "art. 47.1.b.",
       "block": "III",
-      "unit": "Acto administrativo: invalidez.",
+      "unit": "Acto administrativo: invalidez",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7000,7 +7000,7 @@
     },
     {
       "id": "provisional:D-001/P21",
-      "revision": 1,
+      "revision": 2,
       "statement": "Una resolución expresa no pone fin a la vía administrativa. El interesado desea impugnarla mediante un recurso administrativo ordinario. ¿Qué recurso procede y en qué plazo?",
       "options": [
         {
@@ -7025,7 +7025,7 @@
       "law": "Ley 39/2015",
       "article": "arts. 121-122 y 30.4.",
       "block": "III",
-      "unit": "Recursos administrativos.",
+      "unit": "Recursos administrativos",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7034,7 +7034,7 @@
     },
     {
       "id": "provisional:D-001/P22",
-      "revision": 1,
+      "revision": 2,
       "statement": "La Administración pretende declarar lesivo para el interés público un acto favorable para el interesado que resulta anulable. ¿Qué plazo máximo tiene para adoptar la declaración de lesividad desde que se dictó el acto?",
       "options": [
         {
@@ -7059,7 +7059,7 @@
       "law": "Ley 39/2015",
       "article": "art. 107.2.",
       "block": "III",
-      "unit": "Revisión: lesividad.",
+      "unit": "Revisión: lesividad",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7068,7 +7068,7 @@
     },
     {
       "id": "provisional:D-001/P23",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según la Ley 40/2015, señale la afirmación correcta sobre la delegación de competencias:",
       "options": [
         {
@@ -7093,7 +7093,7 @@
       "law": "Ley 40/2015",
       "article": "art. 9.1, 4 y 6.",
       "block": "III",
-      "unit": "Competencias: delegación.",
+      "unit": "Competencias: delegación",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7102,7 +7102,7 @@
     },
     {
       "id": "provisional:D-001/P24",
-      "revision": 1,
+      "revision": 2,
       "statement": "Una persona sufre daños físicos como consecuencia del funcionamiento de un servicio público. Conforme a la Ley 39/2015, ¿qué plazo tiene, con carácter general, para reclamar la responsabilidad patrimonial desde la curación o determinación del alcance de las secuelas?",
       "options": [
         {
@@ -7127,7 +7127,7 @@
       "law": "Ley 39/2015",
       "article": "art. 67.1.",
       "block": "III",
-      "unit": "Responsabilidad patrimonial.",
+      "unit": "Responsabilidad patrimonial",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7136,7 +7136,7 @@
     },
     {
       "id": "provisional:D-001/P25",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según la Ley 9/2017, de Contratos del Sector Público, ¿cuáles son los límites de valor estimado para considerar menores los contratos de obras y los de suministro o servicios, respectivamente?",
       "options": [
         {
@@ -7161,7 +7161,7 @@
       "law": "LCSP",
       "article": "arts. 101 y 118.1.",
       "block": "III",
-      "unit": "Contratos: contratos menores.",
+      "unit": "Contratos: contratos menores",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7170,7 +7170,7 @@
     },
     {
       "id": "provisional:D-001/P26",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un ministerio licita un contrato de servicios de prestación sucesiva. Sin que concurran circunstancias excepcionales que justifiquen una duración superior, ¿cuál es su plazo máximo de duración, incluidas las posibles prórrogas?",
       "options": [
         {
@@ -7195,7 +7195,7 @@
       "law": "LCSP",
       "article": "art. 29.4.",
       "block": "III",
-      "unit": "Contratos: duración.",
+      "unit": "Contratos: duración",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7204,7 +7204,7 @@
     },
     {
       "id": "provisional:D-001/P27",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme a la Ley 38/2003, General de Subvenciones, ¿cuál es el procedimiento ordinario de concesión de subvenciones?",
       "options": [
         {
@@ -7229,7 +7229,7 @@
       "law": "Ley 38/2003",
       "article": "art. 22.1.",
       "block": "III",
-      "unit": "Subvenciones.",
+      "unit": "Subvenciones",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7238,7 +7238,7 @@
     },
     {
       "id": "provisional:D-001/P28",
-      "revision": 1,
+      "revision": 2,
       "statement": "Según la Ley 33/2003, del Patrimonio de las Administraciones Públicas, ¿qué características corresponden a los bienes de dominio público?",
       "options": [
         {
@@ -7263,7 +7263,7 @@
       "law": "Ley 33/2003",
       "article": "art. 6.a; CE, art. 132.1.",
       "block": "III",
-      "unit": "Patrimonio público.",
+      "unit": "Patrimonio público",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7272,7 +7272,7 @@
     },
     {
       "id": "provisional:D-001/P29",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme al TREBEP, ¿qué período de servicios efectivos se exige, con carácter general, inmediatamente antes de solicitar la excedencia voluntaria por interés particular?",
       "options": [
         {
@@ -7297,7 +7297,7 @@
       "law": "TREBEP",
       "article": "art. 89.2.",
       "block": "III",
-      "unit": "Personal: situaciones administrativas.",
+      "unit": "Personal: situaciones administrativas",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7306,7 +7306,7 @@
     },
     {
       "id": "provisional:D-001/P30",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme al TREBEP, ¿cuándo prescriben las faltas disciplinarias muy graves, graves y leves, respectivamente?",
       "options": [
         {
@@ -7331,7 +7331,7 @@
       "law": "TREBEP",
       "article": "art. 97.1 y 2.",
       "block": "III",
-      "unit": "Personal: disciplina.",
+      "unit": "Personal: disciplina",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7340,7 +7340,7 @@
     },
     {
       "id": "provisional:D-001/P31",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme al artículo 134 de la Constitución Española, ¿con qué antelación mínima a la expiración de los Presupuestos Generales del Estado del año anterior debe el Gobierno presentar los nuevos presupuestos ante el Congreso?",
       "options": [
         {
@@ -7365,7 +7365,7 @@
       "law": "CE",
       "article": "art. 134.3.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7374,7 +7374,7 @@
     },
     {
       "id": "provisional:D-001/P32",
-      "revision": 1,
+      "revision": 2,
       "statement": "Si la Ley de Presupuestos Generales del Estado no se aprueba antes del primer día del ejercicio económico correspondiente:",
       "options": [
         {
@@ -7399,7 +7399,7 @@
       "law": "CE",
       "article": "art. 134.4; LGP, art. 38.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2022 extraordinario, primer ejercicio, pregunta 83, respuesta oficial A. Test PDF p. 34, plantilla PDF p. 4 (páginas de recopilatorios 10 y 11). Misma prórroga automática; se preserva el matiz de reglas aplicables. No se acredita literalidad ni autoría oficial de la variante.",
@@ -7408,7 +7408,7 @@
     },
     {
       "id": "provisional:D-001/P33",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un ministerio adquiere un inmueble para instalar de forma permanente sus oficinas. ¿A qué capítulo del presupuesto de gastos debe imputarse, con carácter general, dicha adquisición?",
       "options": [
         {
@@ -7433,7 +7433,7 @@
       "law": "LGP",
       "article": "art. 40.1.c; Orden HAC/974/2025, anexo clasificación económica.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7442,7 +7442,7 @@
     },
     {
       "id": "provisional:D-001/P34",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme a la Ley 47/2003, General Presupuestaria, los créditos para gastos del presupuesto del Estado se especificarán, como regla general y sin perjuicio de las excepciones legales, a nivel de:",
       "options": [
         {
@@ -7467,7 +7467,7 @@
       "law": "LGP",
       "article": "art. 43.1.",
       "block": "IV",
-      "unit": "S-001.3.",
+      "unit": "Especialidad y vinculación",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7476,7 +7476,7 @@
     },
     {
       "id": "provisional:D-001/P35",
-      "revision": 1,
+      "revision": 2,
       "statement": "Existe una necesidad de gasto que no puede demorarse hasta el ejercicio siguiente. El crédito presupuestario previsto para atenderla es insuficiente, no ampliable y no resulta posible dotarlo mediante las restantes figuras de modificación presupuestaria. ¿Qué modificación procede?",
       "options": [
         {
@@ -7501,7 +7501,7 @@
       "law": "LGP",
       "article": "art. 55.1.",
       "block": "IV",
-      "unit": "Modificaciones presupuestarias.",
+      "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7510,7 +7510,7 @@
     },
     {
       "id": "provisional:D-001/P36",
-      "revision": 1,
+      "revision": 2,
       "statement": "En la ejecución del presupuesto de gastos de la AGE, ¿qué documento contable se utiliza para reflejar el compromiso o disposición del gasto?",
       "options": [
         {
@@ -7535,7 +7535,7 @@
       "law": "Orden 1/2/1996, documentos contables AGE, apartado tercero; LGP",
       "article": "art. 73.",
       "block": "IV",
-      "unit": "Ejecución: documentos contables.",
+      "unit": "Ejecución del gasto",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7544,7 +7544,7 @@
     },
     {
       "id": "provisional:D-001/P37",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un ministerio pretende asumir un compromiso de gasto plurianual sujeto a los límites generales del artículo 47.2 de la Ley General Presupuestaria. ¿Qué porcentajes máximos se aplican al crédito inicial para los cuatro ejercicios posteriores?",
       "options": [
         {
@@ -7569,7 +7569,7 @@
       "law": "LGP",
       "article": "art. 47.2.",
       "block": "IV",
-      "unit": "Gastos plurianuales.",
+      "unit": "Gastos plurianuales",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada / antecedente temático: OEP 2022 extraordinario P86 (clave B, test p. 34; plantilla p. 4) incluía los porcentajes en una alternativa incorrecta por otro elemento. No es una adaptación directa.",
@@ -7578,7 +7578,7 @@
     },
     {
       "id": "provisional:D-001/P39",
-      "revision": 1,
+      "revision": 2,
       "statement": "Conforme a la Ley General Presupuestaria, ¿qué plazo general tienen los perceptores de órdenes de pago a justificar para rendir la cuenta justificativa de la aplicación de las cantidades recibidas, cuando no se trate de pagos de expropiaciones o en el extranjero ni exista ampliación?",
       "options": [
         {
@@ -7603,7 +7603,7 @@
       "law": "LGP",
       "article": "art. 79.4; RD 640/1987, art. 10.",
       "block": "IV",
-      "unit": "Pagos a justificar.",
+      "unit": "Pagos a justificar",
       "priority": "A",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2022 ordinario, primer ejercicio, pregunta 95, respuesta oficial A. Test PDF p. 24, plantilla PDF p. 3 (páginas de recopilatorios 10 y 11). El original pregunta por la regla y excepciones; la variante solo por regla general. No se acredita literalidad ni autoría oficial de la variante.",
@@ -7612,7 +7612,7 @@
     },
     {
       "id": "provisional:D-001/P40",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿A qué institución corresponde el control externo de la actividad económico-financiera del sector público estatal mediante el ejercicio de su función fiscalizadora?",
       "options": [
         {
@@ -7637,7 +7637,7 @@
       "law": "CE",
       "article": "art. 136; LGP, art. 140.",
       "block": "IV",
-      "unit": "Control presupuestario.",
+      "unit": "Control presupuestario",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7646,7 +7646,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P01",
-      "revision": 1,
+      "revision": 2,
       "statement": "En un procedimiento iniciado a solicitud del interesado, ¿desde qué momento se computa el plazo máximo para resolver y notificar?",
       "options": [
         {
@@ -7671,7 +7671,7 @@
       "law": "Ley 39/2015",
       "article": "art. 21.3.b.",
       "block": "III",
-      "unit": "S-001.2.",
+      "unit": "Procedimiento administrativo",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7680,7 +7680,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P02",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Qué institución de la Unión Europea dará a la Unión los impulsos necesarios para su desarrollo y definirá sus orientaciones y prioridades políticas generales?",
       "options": [
         {
@@ -7705,7 +7705,7 @@
       "law": "TUE",
       "article": "art. 15.1.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2024 ordinario, primer ejercicio, pregunta 13, respuesta oficial B. Test PDF p. 39, plantilla PDF p. 5 (páginas de recopilatorios 10 y 11). Coincidencia retrospectiva: misma función del Consejo Europeo; cambia el enunciado. No se acredita literalidad ni autoría oficial de la variante.",
@@ -7714,7 +7714,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P03",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿En qué capítulo del presupuesto de gastos se imputan los intereses de la deuda pública?",
       "options": [
         {
@@ -7739,7 +7739,7 @@
       "law": "LGP",
       "article": "art. 40.1.c; Orden HAC/974/2025.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7748,7 +7748,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P04",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de los siguientes principios debe regir la publicación de información sujeta a las obligaciones de publicidad activa?",
       "options": [
         {
@@ -7773,7 +7773,7 @@
       "law": "Ley 19/2013",
       "article": "art. 5.1.",
       "block": "II",
-      "unit": "S-001.5.",
+      "unit": "Transparencia",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7782,7 +7782,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P06",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un ministerio dispone de crédito suficiente a nivel de concepto para atender un gasto, pero el subconcepto al que debe imputarse carece de saldo suficiente. Si el crédito vincula jurídicamente a nivel de concepto y no concurren otras limitaciones, señale la respuesta correcta:",
       "options": [
         {
@@ -7807,7 +7807,7 @@
       "law": "LGP",
       "article": "arts. 42, 43 y 46; Orden 1/2/1996 de operatoria contable, regla 10.",
       "block": "IV",
-      "unit": "S-001.3.",
+      "unit": "Especialidad y vinculación",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7816,7 +7816,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P07",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Por qué mayoría elige el Parlamento Europeo al presidente de la Comisión Europea?",
       "options": [
         {
@@ -7841,7 +7841,7 @@
       "law": "TUE",
       "article": "art. 17.7.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7850,7 +7850,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P08",
-      "revision": 1,
+      "revision": 2,
       "statement": "Cuando una solicitud de acceso a información pública no identifica suficientemente la información solicitada, ¿qué plazo se concede al solicitante para que la concrete?",
       "options": [
         {
@@ -7875,7 +7875,7 @@
       "law": "Ley 19/2013",
       "article": "art. 19.2; Ley 39/2015, art. 30.2-3.",
       "block": "II",
-      "unit": "S-001.5.",
+      "unit": "Transparencia",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7884,7 +7884,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P09",
-      "revision": 1,
+      "revision": 2,
       "statement": "La Administración inicia de oficio un procedimiento sancionador. Transcurre el plazo máximo para resolver y notificar sin que se haya notificado resolución expresa, sin que concurran causas de suspensión ni paralización imputable al interesado. ¿Qué consecuencia se produce?",
       "options": [
         {
@@ -7909,7 +7909,7 @@
       "law": "Ley 39/2015",
       "article": "art. 25.1.b.",
       "block": "III",
-      "unit": "S-001.2.",
+      "unit": "Procedimiento administrativo",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7918,7 +7918,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P10",
-      "revision": 1,
+      "revision": 2,
       "statement": "Los créditos destinados a atender los gastos de personal de un ministerio, salvo aquellos sujetos a vinculación específica, se especificarán a nivel de:",
       "options": [
         {
@@ -7943,7 +7943,7 @@
       "law": "LGP",
       "article": "art. 43.1.",
       "block": "IV",
-      "unit": "S-001.3.",
+      "unit": "Especialidad y vinculación",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7952,7 +7952,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P11",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Quién nombra al alto representante de la Unión para Asuntos Exteriores y Política de Seguridad?",
       "options": [
         {
@@ -7977,7 +7977,7 @@
       "law": "TUE",
       "article": "art. 18.1.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -7986,7 +7986,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P14",
-      "revision": 1,
+      "revision": 2,
       "statement": "En el presupuesto de un organismo autónomo estatal, ¿a qué nivel se especificarán, con carácter general, los créditos destinados a gastos corrientes en bienes y servicios?",
       "options": [
         {
@@ -8011,7 +8011,7 @@
       "law": "LGP",
       "article": "art. 44.1.",
       "block": "IV",
-      "unit": "S-001.3.",
+      "unit": "Especialidad y vinculación",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8020,7 +8020,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P15",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de las siguientes afirmaciones relativas al Consejo Europeo es correcta?",
       "options": [
         {
@@ -8045,7 +8045,7 @@
       "law": "TUE",
       "article": "art. 15.3.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2019 ordinario, primer ejercicio, pregunta 17, respuesta oficial D. Test PDF p. 4, plantilla PDF p. 2 (páginas de recopilatorios 10 y 11). Misma periodicidad; distractores sobre otras reglas. No se acredita literalidad ni autoría oficial de la variante.",
@@ -8054,7 +8054,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P18",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un organismo público concede a una entidad privada una subvención destinada exclusivamente a financiar la adquisición de maquinaria que se incorporará a su inmovilizado. ¿En qué capítulo del presupuesto de gastos del organismo se clasificará esta operación?",
       "options": [
         {
@@ -8079,7 +8079,7 @@
       "law": "LGP",
       "article": "art. 40.1.c; Orden HAC/974/2025.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8088,7 +8088,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P19",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de las siguientes instituciones de la Unión Europea está integrada por un representante de cada Estado miembro de rango ministerial, facultado para comprometer al Gobierno del Estado al que representa y ejercer el derecho de voto?",
       "options": [
         {
@@ -8113,7 +8113,7 @@
       "law": "TUE",
       "article": "art. 16.2.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "B",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8122,7 +8122,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P20",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de las siguientes circunstancias constituye una causa de inadmisión de una solicitud de acceso a información pública?",
       "options": [
         {
@@ -8147,7 +8147,7 @@
       "law": "Ley 19/2013",
       "article": "art. 18.1.c.",
       "block": "II",
-      "unit": "S-001.5.",
+      "unit": "Transparencia",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8156,7 +8156,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P21",
-      "revision": 1,
+      "revision": 2,
       "statement": "En un procedimiento iniciado a solicitud del interesado se produce silencio administrativo estimatorio. Si posteriormente la Administración dicta resolución expresa:",
       "options": [
         {
@@ -8181,7 +8181,7 @@
       "law": "Ley 39/2015",
       "article": "art. 24.3.a.",
       "block": "III",
-      "unit": "S-001.2.",
+      "unit": "Procedimiento administrativo",
       "priority": "A",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2022 extraordinario, primer ejercicio, pregunta 91, respuesta oficial C. Test PDF p. 35, plantilla PDF p. 4 (páginas de recopilatorios 10 y 11). Misma limitación de la resolución posterior al silencio positivo. No se acredita literalidad ni autoría oficial de la variante.",
@@ -8190,7 +8190,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P22",
-      "revision": 1,
+      "revision": 2,
       "statement": "En la aplicación presupuestaria 13.91.111N.223, ¿qué representa cada uno de sus componentes?",
       "options": [
         {
@@ -8215,7 +8215,7 @@
       "law": "LGP",
       "article": "art. 40.1; clasificación económica y orgánica de los PGE.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2024 ordinario, primer ejercicio, pregunta 86, respuesta oficial A. Test PDF p. 47, plantilla PDF p. 5 (páginas de recopilatorios 10 y 11). Misma aplicación presupuestaria y clasificación; alternativas abreviadas. No se acredita literalidad ni autoría oficial de la variante.",
@@ -8224,7 +8224,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P23",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Qué duración tiene el mandato de los miembros del Tribunal de Cuentas de la Unión Europea?",
       "options": [
         {
@@ -8249,7 +8249,7 @@
       "law": "TFUE",
       "article": "art. 286.2.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2022 ordinario, primer ejercicio, pregunta 12, respuesta oficial A. Test PDF p. 15, plantilla PDF p. 3 (páginas de recopilatorios 10 y 11). Mismo mandato; se añade el distractor de no renovación. No se acredita literalidad ni autoría oficial de la variante.",
@@ -8258,7 +8258,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P24",
-      "revision": 1,
+      "revision": 2,
       "statement": "Respecto a las solicitudes de acceso a información pública, señale la afirmación INCORRECTA:",
       "options": [
         {
@@ -8283,7 +8283,7 @@
       "law": "Ley 19/2013",
       "article": "arts. 12 y 17.3.",
       "block": "II",
-      "unit": "S-001.5.",
+      "unit": "Transparencia",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8292,7 +8292,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P26",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de los siguientes gastos NO se imputará al capítulo 1 del presupuesto de gastos?",
       "options": [
         {
@@ -8317,7 +8317,7 @@
       "law": "LGP",
       "article": "art. 40.1.c; clasificación económica de los PGE.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2024 ordinario, primer ejercicio, pregunta 87, respuesta oficial C. Test PDF p. 47, plantilla PDF p. 5 (páginas de recopilatorios 10 y 11). Misma exclusión de dietas del capítulo 1, otros distractores. No se acredita literalidad ni autoría oficial de la variante.",
@@ -8326,7 +8326,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P27",
-      "revision": 1,
+      "revision": 2,
       "statement": "Señale la afirmación correcta respecto al mandato del presidente del Consejo Europeo:",
       "options": [
         {
@@ -8351,7 +8351,7 @@
       "law": "TUE",
       "article": "art. 15.5.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2024 ordinario, primer ejercicio, pregunta 17, respuesta oficial A. Test PDF p. 40, plantilla PDF p. 5 (páginas de recopilatorios 10 y 11). Mismo mandato y mayoría; se omite órgano en las opciones adaptadas. No se acredita literalidad ni autoría oficial de la variante.",
@@ -8360,7 +8360,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P28",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál es el plazo para interponer una reclamación ante el Consejo de Transparencia y Buen Gobierno contra una resolución expresa en materia de acceso a la información pública?",
       "options": [
         {
@@ -8385,7 +8385,7 @@
       "law": "Ley 19/2013",
       "article": "art. 24.2; Ley 39/2015, art. 30.4.",
       "block": "II",
-      "unit": "S-001.5.",
+      "unit": "Transparencia",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8394,7 +8394,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P29",
-      "revision": 1,
+      "revision": 2,
       "statement": "Se notifica a un interesado un requerimiento para realizar un trámite en el plazo de cinco días hábiles un miércoles. No existen festivos durante el período de cómputo. ¿Cuándo finalizará el plazo?",
       "options": [
         {
@@ -8419,7 +8419,7 @@
       "law": "Ley 39/2015",
       "article": "art. 30.2, 3 y 6.",
       "block": "III",
-      "unit": "S-001.2.",
+      "unit": "Procedimiento administrativo",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8428,7 +8428,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P30",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿A qué nivel se especificarán, con carácter general, los créditos destinados a inversiones reales en el presupuesto del Estado?",
       "options": [
         {
@@ -8453,7 +8453,7 @@
       "law": "LGP",
       "article": "art. 43.1.",
       "block": "IV",
-      "unit": "S-001.3.",
+      "unit": "Especialidad y vinculación",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8462,7 +8462,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P31",
-      "revision": 1,
+      "revision": 2,
       "statement": "Una persona interpone un recurso de alzada contra la desestimación por silencio administrativo de una solicitud. Transcurre el plazo para resolver el recurso sin que se dicte y notifique resolución expresa. La solicitud no se refiere a ninguna de las materias expresamente exceptuadas de la regla del doble silencio. ¿Qué efecto se produce?",
       "options": [
         {
@@ -8487,7 +8487,7 @@
       "law": "Ley 39/2015",
       "article": "arts. 24.1, párrafo tercero, y 122.2.",
       "block": "III",
-      "unit": "S-001.2.",
+      "unit": "Procedimiento administrativo",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8496,7 +8496,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P32",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de las siguientes afirmaciones sobre la especialidad de los créditos presupuestarios es correcta?",
       "options": [
         {
@@ -8521,7 +8521,7 @@
       "law": "LGP",
       "article": "art. 42.",
       "block": "IV",
-      "unit": "S-001.3.",
+      "unit": "Especialidad y vinculación",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8530,7 +8530,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P33",
-      "revision": 1,
+      "revision": 2,
       "statement": "Salvo disposición en contrario de los Tratados, el Parlamento Europeo adoptará sus decisiones:",
       "options": [
         {
@@ -8555,7 +8555,7 @@
       "law": "TFUE",
       "article": "art. 231.",
       "block": "I",
-      "unit": "S-001.4.",
+      "unit": "Instituciones de la UE",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2024 ordinario, primer ejercicio, pregunta 16, respuesta oficial D. Test PDF p. 39, plantilla PDF p. 5 (páginas de recopilatorios 10 y 11). Misma mayoría ordinaria; distractores adaptados. No se acredita literalidad ni autoría oficial de la variante.",
@@ -8564,7 +8564,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P34",
-      "revision": 1,
+      "revision": 2,
       "statement": "En materia de acceso a la información pública, ¿cuál es el plazo máximo para resolver y notificar una reclamación ante el Consejo de Transparencia y Buen Gobierno, y qué efecto tiene su vencimiento sin resolución?",
       "options": [
         {
@@ -8589,7 +8589,7 @@
       "law": "Ley 19/2013",
       "article": "art. 24.4.",
       "block": "II",
-      "unit": "S-001.5.",
+      "unit": "Transparencia",
       "priority": "A",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2022 extraordinario, primer ejercicio, pregunta 32, respuesta oficial B. Test PDF p. 29, plantilla PDF p. 4 (páginas de recopilatorios 10 y 11). Mismo plazo y efecto; opciones reordenadas y adaptadas. No se acredita literalidad ni autoría oficial de la variante.",
@@ -8598,7 +8598,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P36",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de los siguientes gastos se imputará al capítulo 8 del presupuesto de gastos del Estado?",
       "options": [
         {
@@ -8623,7 +8623,7 @@
       "law": "LGP",
       "article": "art. 40.1.c; clasificación económica PGE.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8632,7 +8632,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P38",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un órgano administrativo adquiere un compromiso de gasto por una cuantía superior al importe del crédito autorizado. No existe ninguna habilitación legal que ampare dicha actuación. ¿Qué consecuencia jurídica establece la legislación presupuestaria?",
       "options": [
         {
@@ -8657,7 +8657,7 @@
       "law": "LGP",
       "article": "art. 46.",
       "block": "IV",
-      "unit": "S-001.3.",
+      "unit": "Especialidad y vinculación",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -8666,7 +8666,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P39",
-      "revision": 1,
+      "revision": 2,
       "statement": "El órgano competente para resolver un procedimiento acuerda motivadamente la ampliación excepcional del plazo máximo para resolver y notificar. Contra dicho acuerdo:",
       "options": [
         {
@@ -8691,7 +8691,7 @@
       "law": "Ley 39/2015",
       "article": "art. 23.2.",
       "block": "III",
-      "unit": "S-001.2.",
+      "unit": "Procedimiento administrativo",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a partir de un contraste temático. Antecedente verificado: OEP 2019 ordinario, primer ejercicio P62, respuesta oficial D (Test p. 9; plantilla p. 2). El original preguntaba qué resolución era recurrible y su opción C era un distractor; no es la misma pregunta. No etiquetar como oficial ni como adaptación directa.",
@@ -8700,7 +8700,7 @@
     },
     {
       "id": "provisional:S-001.6-T/P40",
-      "revision": 1,
+      "revision": 2,
       "statement": "Los estados de gastos de los Presupuestos Generales del Estado se estructuran conforme a las siguientes clasificaciones:",
       "options": [
         {
@@ -8725,7 +8725,7 @@
       "law": "LGP",
       "article": "art. 40.1.",
       "block": "IV",
-      "unit": "S-001.1.",
+      "unit": "Fundamentos y estructura presupuestaria",
       "priority": "A",
       "origin": "generated",
       "sourceDetail": "Generada a efectos del banco; posible adaptación temática sin correspondencia individual acreditada.",
@@ -12560,7 +12560,7 @@
     },
     {
       "id": "provisional:S-002.6-T/P28",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un crédito fue incrementado mediante un suplemento de crédito durante el ejercicio. Con carácter general y sin concurrir ninguna excepción legal a las restricciones de las transferencias, ¿puede minorarse posteriormente mediante una transferencia?",
       "options": [
         {
@@ -12585,7 +12585,7 @@
       "explanation": "La prohibición general afecta a la minoración de créditos extraordinarios, suplementados o ampliados durante el ejercicio, no a su incremento.",
       "law": "Ley 47/2003",
       "block": "IV",
-      "unit": "Transferencias de crédito",
+      "unit": "Transferencias",
       "priority": "A",
       "sourceSession": "S-002.6-T",
       "referenceStatus": "provisional",
@@ -12597,7 +12597,7 @@
     },
     {
       "id": "provisional:S-002.1/R7/P02",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un ministerio pretende incrementar mediante una transferencia el crédito destinado a arrendamientos de edificios, con baja en otros gastos corrientes del mismo servicio. Se cumplen las restricciones generales. ¿Quién puede autorizarla?",
       "options": [
         {
@@ -12622,7 +12622,7 @@
       "explanation": "Incrementar estos créditos excede la competencia ordinaria del titular del departamento.",
       "law": "Ley 47/2003",
       "block": "IV",
-      "unit": "Transferencias de crédito",
+      "unit": "Transferencias",
       "priority": "A",
       "sourceSession": "S-002.1 D+7",
       "referenceStatus": "provisional",
@@ -12632,7 +12632,7 @@
     },
     {
       "id": "provisional:S-002.1/R7/P03",
-      "revision": 1,
+      "revision": 2,
       "statement": "El director de una entidad de la Seguridad Social pretende transferir crédito del capítulo 4 de un programa al capítulo 7 del mismo programa. No concurren otras restricciones. ¿Qué procede?",
       "options": [
         {
@@ -12657,7 +12657,7 @@
       "explanation": "Cambiar de capítulo en esta dirección no está prohibido por sí mismo, pero excede la competencia del director; régimen general.",
       "law": "Ley 47/2003",
       "block": "IV",
-      "unit": "Transferencias de crédito",
+      "unit": "Transferencias",
       "priority": "A",
       "sourceSession": "S-002.1 D+7",
       "referenceStatus": "provisional",
@@ -12667,7 +12667,7 @@
     },
     {
       "id": "provisional:S-002.1/R7/P06",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿En cuál de los siguientes supuestos establece expresamente la LGP una excepción a las restricciones generales de las transferencias?",
       "options": [
         {
@@ -12692,7 +12692,7 @@
       "explanation": "La excepción opera desde el programa de imprevistos y funciones no clasificadas, no hacia él.",
       "law": "Ley 47/2003",
       "block": "IV",
-      "unit": "Transferencias de crédito",
+      "unit": "Transferencias",
       "priority": "A",
       "sourceSession": "S-002.1 D+7",
       "referenceStatus": "provisional",
