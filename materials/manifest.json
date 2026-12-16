@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 50,
-  "message": "08B: conciliación de nombres de unidad en tarjetas y preguntas; sin cambios académicos ni de identificadores.",
+  "revision": 51,
+  "message": "08B: conciliación de materiales generales de generaciones y créditos extraordinarios y suplementos.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -3418,11 +3418,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B13",
-      "revision": 3,
-      "front": "¿Qué generaciones de crédito reserva la LGP al ministro de Hacienda en el presupuesto del Estado?",
-      "back": "B: bienes y servicios; C: inmovilizado; E: ingresos afectados.",
-      "article": "62.1.b",
-      "explanation": "Régimen general. Ejemplo: ministerio que obtiene ingresos adicionales efectivos por servicios y financia gastos de la misma naturaleza: generación autorizada por Hacienda, no por el ministro del departamento.",
+      "revision": 4,
+      "front": "¿Cómo se distribuye la competencia ordinaria de las generaciones BCE entre Estado, organismos autónomos y Seguridad Social?",
+      "back": "Estado: Hacienda autoriza B, C y E. OA: presidente/director autoriza B y E; Hacienda, C. SS: presidente/director autoriza B y E; ministro competente en Seguridad Social (Sanidad para INGESA), C.",
+      "article": "53.2.b/c/e, 62.1.b y 63.1–3",
+      "explanation": "B = venta de bienes y prestación de servicios; C = enajenación de inmovilizado; E = ingresos legalmente afectados. En el Estado, los ingresos adicionales efectivos por servicios generan crédito autorizado por Hacienda, no por el ministro del departamento. En OA, la competencia del presidente/director está sujeta al régimen de avocación del art. 63.2.",
       "mnemonic": "BCE",
       "trainingStatus": "taught"
     },
@@ -4091,11 +4091,11 @@
     },
     {
       "id": "provisional:S-003.1/B06",
-      "revision": 1,
-      "front": "¿Cuándo autoriza el Consejo de Ministros extraordinarios y suplementos del Estado?",
-      "back": "Financiación con Fondo de Contingencia para obligaciones corrientes o anteriores con crédito anulado en origen.",
-      "article": "55.3 y 61.d",
-      "explanation": "Sin límite cuantitativo en el art. 55. Iniciativa de ministros afectados y propuesta de Hacienda; aplicación previa del Fondo según art. 50.2.",
+      "revision": 2,
+      "front": "¿Cuándo y mediante qué procedimiento autoriza el Gobierno extraordinarios y suplementos del Estado financiados con Fondo de Contingencia?",
+      "back": "Para obligaciones del ejercicio corriente o de ejercicios anteriores con crédito anulado en origen: iniciativa del ministro afectado, propuesta de Hacienda y autorización del Gobierno. La aplicación del Fondo exige acuerdo previo del Consejo de Ministros a propuesta de Hacienda.",
+      "article": "50.2, 55.3 y 61.d",
+      "explanation": "No hay límite cuantitativo en el art. 55. Se diferencian el acuerdo previo de aplicación del Fondo y la autorización de la modificación; las obligaciones de ejercicios anteriores sin anulación en origen siguen el art. 55.2.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
@@ -4256,11 +4256,11 @@
     },
     {
       "id": "provisional:S-003.1/B17",
-      "revision": 1,
-      "front": "¿Qué órganos pueden autorizar ordinariamente extraordinarios y suplementos de SS?",
-      "back": "Ministro competente en SS, o Sanidad para INGESA, hasta el 2 % del presupuesto inicial de gastos de la entidad. Gobierno si lo supera.",
-      "article": "57.2",
-      "explanation": "No hay límite absoluto ni competencia ordinaria del director.",
+      "revision": 2,
+      "front": "¿Quién autoriza extraordinarios y suplementos de una entidad de Seguridad Social según el límite acumulado y qué informe se exige?",
+      "back": "Hasta el 2 % inclusive del presupuesto inicial de gastos de la entidad: ministro competente en Seguridad Social (Sanidad para INGESA). Si supera el 2 %: Gobierno. Previo informe de Hacienda, salvo mutuas, que dan cuenta después. El director no tiene esta competencia.",
+      "article": "57.2–3 y 61.c",
+      "explanation": "El límite se calcula acumulando las modificaciones del ejercicio del presupuesto de la entidad, excluidas las financiadas con incremento de aportación estatal. No hay límite absoluto ni competencia ordinaria del director. El informe previo de Hacienda no se exige como favorable.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
@@ -13924,6 +13924,80 @@
       "origin": "generated",
       "conceptId": "provisional:lpac:extraordinario-inadmision",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    },
+    {
+      "id": "provisional:S-002.3-D7-T01",
+      "revision": 1,
+      "statement": "Un ministerio obtiene efectivamente ingresos adicionales por la prestación de servicios y recibe ingresos adicionales legalmente afectados a una actuación determinada. Si concurren los restantes requisitos para generar crédito, ¿quién autoriza las respectivas generaciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministro del departamento en ambos casos."
+        },
+        {
+          "id": "B",
+          "text": "Ministro de Hacienda en ambos casos."
+        },
+        {
+          "id": "C",
+          "text": "Ministro del departamento en el primero y Hacienda en el segundo."
+        },
+        {
+          "id": "D",
+          "text": "Hacienda en el primero y ministro del departamento en el segundo."
+        }
+      ],
+      "correct": "B",
+      "article": "53.2.b/e y 62.1.b",
+      "explanation": "En el presupuesto del Estado, Hacienda tiene competencia para B y E (también C), no el ministro del departamento.",
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:generacion-competencia-estado",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-16"
+    },
+    {
+      "id": "provisional:S-003.1-D1-T09",
+      "revision": 1,
+      "statement": "Un ministerio necesita un crédito extraordinario para una obligación no financiera del ejercicio corriente, financiado con Fondo de Contingencia, y concurren los requisitos del artículo 55.1. ¿Cuál es el procedimiento de autorización?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hacienda autoriza a iniciativa del ministro afectado."
+        },
+        {
+          "id": "B",
+          "text": "Gobierno autoriza a propuesta de Hacienda y a iniciativa del ministro afectado."
+        },
+        {
+          "id": "C",
+          "text": "Ministro afectado autoriza previo informe favorable de Hacienda."
+        },
+        {
+          "id": "D",
+          "text": "Cortes Generales autorizan mediante ley."
+        }
+      ],
+      "correct": "B",
+      "article": "50.2, 55.3 y 61.d",
+      "explanation": "El Gobierno autoriza la modificación por iniciativa del ministro afectado y propuesta de Hacienda. La aplicación del Fondo debe acordarla previamente el Consejo de Ministros, a propuesta de Hacienda.",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-003.1 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lgp:extraordinarios-procedimiento-gobierno",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-16"
     }
   ],
   "visuals": [
