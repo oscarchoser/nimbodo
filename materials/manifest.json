@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 51,
-  "message": "08B: conciliación de materiales generales de generaciones y créditos extraordinarios y suplementos.",
+  "revision": 52,
+  "message": "08B: conciliación de preguntas de procedimiento y recursos administrativos.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -13996,6 +13996,80 @@
       "origin": "generated",
       "conceptId": "provisional:lgp:extraordinarios-procedimiento-gobierno",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-16"
+    },
+    {
+      "id": "provisional:S-003-R-D1-T06",
+      "revision": 1,
+      "statement": "Un órgano administrativo recibe un recurso cuya resolución corresponde a un órgano perteneciente a otra Administración Pública. ¿Qué procede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resolver el fondo del recurso por razones de economía procedimental."
+        },
+        {
+          "id": "B",
+          "text": "Desestimar el recurso por falta de competencia."
+        },
+        {
+          "id": "C",
+          "text": "Archivar el recurso sin realizar ninguna actuación posterior."
+        },
+        {
+          "id": "D",
+          "text": "Aplicar la causa de inadmisión por incompetencia y remitir el recurso al órgano competente."
+        }
+      ],
+      "correct": "D",
+      "article": "116.a",
+      "explanation": "La incompetencia entre Administraciones es causa de inadmisión, pero no permite archivar sin más: debe remitirse el recurso al órgano competente y notificarlo a los interesados (art. 14.1 de la Ley 40/2015).",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:inadmisión",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "validity": "verified",
+      "verifiedDate": "2026-12-16"
+    },
+    {
+      "id": "provisional:S-003-R-D1-T09",
+      "revision": 1,
+      "statement": "Una resolución administrativa firme se dictó como consecuencia de una conducta constitutiva de cohecho, declarada mediante sentencia judicial firme. ¿De qué plazo dispone el interesado para interponer el recurso extraordinario de revisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuatro años desde la notificación de la resolución administrativa."
+        },
+        {
+          "id": "B",
+          "text": "Un mes desde la firmeza de la sentencia judicial."
+        },
+        {
+          "id": "C",
+          "text": "Tres meses desde la notificación de la resolución administrativa."
+        },
+        {
+          "id": "D",
+          "text": "Tres meses desde que quedó firme la sentencia judicial."
+        }
+      ],
+      "correct": "D",
+      "article": "125.1.d y 125.2",
+      "explanation": "En este supuesto, el plazo es de tres meses desde la firmeza judicial, computados de fecha a fecha conforme al art. 30.4, no desde la notificación del acto administrativo. El plazo de cuatro años corresponde al error de hecho del art. 125.1.a.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:extraordinario-plazo",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "validity": "verified",
       "verifiedDate": "2026-12-16"
     }
