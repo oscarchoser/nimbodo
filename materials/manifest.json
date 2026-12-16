@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 48,
-  "message": "S-003-R: formación de recursos administrativos, tarjetas, test y asociaciones; fichas pendientes de transferencia binaria.",
+  "revision": 49,
+  "message": "S-003-R y S-003.1: publicación de nueve fichas PNG originales de plantilla 24.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -17095,6 +17095,575 @@
             "filas": [
               "Tribunal de Cuentas: el tratado no fija máximo de renovaciones.",
               "TJ y TG: renovación parcial cada tres años."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003-R-F01",
+      "revision": 1,
+      "title": "Elegir el recurso",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "law": "Ley 39/2015",
+      "article": "112–114, 121–125",
+      "session": "S-003-R",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003-R_F01.png",
+      "sourceFilename": "S-003-R_F01.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Elegir el recurso",
+        "norma": "Ley 39/2015 · Arts. 112–114, 121–125",
+        "sesion": "S-003-R (provisional)",
+        "ficha": "01",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Recorrido",
+            "filas": [
+              "Resolución o trámite cualificado que no agota vía: alzada ante el superior.",
+              "Acto que agota vía: reposición potestativa ante el mismo órgano o contencioso, salvo régimen especial.",
+              "Acto firme en vía administrativa: extraordinario solo por causa tasada."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "IIII",
+            "filas": [
+              "Decide directa o indirectamente el fondo.",
+              "Impide continuar el procedimiento.",
+              "Indefensión.",
+              "Perjuicio irreparable a derechos o intereses legítimos."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Límites",
+            "filas": [
+              "No cabe reposición contra resolución de alzada ni segunda reposición.",
+              "No cabe recurso administrativo directo contra reglamentos."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003-R-F02",
+      "revision": 1,
+      "title": "Fin de la vía administrativa",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "law": "Ley 39/2015",
+      "article": "114",
+      "session": "S-003-R",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003-R_F02.png",
+      "sourceFilename": "S-003-R_F02.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Fin de la vía administrativa",
+        "norma": "Ley 39/2015 · Art. 114",
+        "sesion": "S-003-R (provisional)",
+        "ficha": "02",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Regla general",
+            "filas": [
+              "Alzada y procedimientos sustitutivos del art. 112.2.",
+              "Órganos sin superior jerárquico, salvo disposición legal contraria.",
+              "Acuerdos, pactos, convenios y contratos finalizadores.",
+              "Responsabilidad patrimonial y procedimiento complementario del art. 90.4.",
+              "Otras resoluciones por disposición legal o reglamentaria."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "AGE",
+            "filas": [
+              "Actos de miembros y órganos del Gobierno.",
+              "Ministros y secretarios de Estado en competencias propias.",
+              "Directores generales o superiores: competencias de personal.",
+              "Máximos órganos de dirección de organismos y entidades: según estatutos, salvo ley contraria."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003-R-F03",
+      "revision": 1,
+      "title": "Alzada y reposición",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "law": "Ley 39/2015",
+      "article": "21, 24, 30, 121–124",
+      "session": "S-003-R",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003-R_F03.png",
+      "sourceFilename": "S-003-R_F03.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Alzada y reposición",
+        "norma": "Ley 39/2015 · Arts. 21, 24, 30, 121–124",
+        "sesion": "S-003-R (provisional)",
+        "ficha": "03",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Comparación",
+            "filas": [
+              [
+                "Regla",
+                "Alzada",
+                "Reposición"
+              ],
+              [
+                "Interponer acto expreso",
+                "1 mes",
+                "1 mes"
+              ],
+              [
+                "Acto presunto",
+                "Desde día siguiente al silencio, sin plazo cerrado",
+                "Igual"
+              ],
+              [
+                "Resolver y notificar",
+                "3 meses",
+                "1 mes"
+              ],
+              [
+                "Resuelve",
+                "Superior",
+                "Mismo órgano"
+              ],
+              [
+                "Silencio",
+                "Negativo, salvo excepción art. 24.1",
+                "Negativo"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Remisión de alzada",
+            "filas": [
+              "Se presenta ante autor del acto o superior. Autor remite en 10 días hábiles con informe y copia completa y ordenada.",
+              "Los tres meses se cuentan desde entrada en registro de Administración competente, no desde remisión interna."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Reposición",
+            "filas": [
+              "Una vez interpuesta, esperar resolución expresa o silencio antes del contencioso."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003-R-F04",
+      "revision": 1,
+      "title": "Suspensión de la ejecución",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "law": "Ley 39/2015",
+      "article": "117",
+      "session": "S-003-R",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003-R_F04.png",
+      "sourceFilename": "S-003-R_F04.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Suspensión de la ejecución",
+        "norma": "Ley 39/2015 · Art. 117",
+        "sesion": "S-003-R (provisional)",
+        "ficha": "04",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Regla y competencia",
+            "filas": [
+              "Recurrir no suspende salvo disposición contraria.",
+              "Órgano que resuelve: de oficio o a solicitud, previa ponderación razonada del perjuicio al recurrente frente al interés público y terceros."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Daño – nulidad",
+            "filas": [
+              "Perjuicio de imposible o difícil reparación.",
+              "Impugnación fundada en causa de nulidad de pleno derecho del acto (art. 47.1)."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Un mes",
+            "filas": [
+              "Desde entrada de solicitud de suspensión en registro electrónico de Administración u organismo competente: si no se dicta y notifica resolución, ejecución suspendida.",
+              "No supone estimar el recurso ni suspender su plazo de resolución."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Publicidad",
+            "filas": [
+              "Pluralidad indeterminada: publicar suspensión en el periódico oficial del acto. No es causa para suspender."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003-R-F05",
+      "revision": 1,
+      "title": "Inadmisión y tramitación",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "law": "Ley 39/2015",
+      "article": "115–119",
+      "session": "S-003-R",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003-R_F05.png",
+      "sourceFilename": "S-003-R_F05.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Inadmisión y tramitación",
+        "norma": "Ley 39/2015 · Arts. 115–119",
+        "sesion": "S-003-R (provisional)",
+        "ficha": "05",
+        "secciones": [
+          {
+            "tipo": "memoriza",
+            "titulo": "Cinco interrogantes",
+            "filas": [
+              "¿Dónde? Competente de otra Administración; remitirle.",
+              "¿Quién? Falta de legitimación.",
+              "¿Qué? Acto no recurrible.",
+              "¿Cuándo? Plazo vencido.",
+              "¿Cómo? Carencia manifiesta de fundamento."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Audiencia y resolución",
+            "filas": [
+              "Nuevos hechos o documentos a considerar; traslado a otros interesados: 10–15 días hábiles.",
+              "Estimar total/parcial, desestimar o inadmitir. Defecto formal sin decisión de fondo: retroacción, posible convalidación.",
+              "Decidir cuestiones de forma y fondo; audiencia previa si no alegadas; congruencia y no agravación."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Denominación",
+            "filas": [
+              "Error de nombre no impide tramitar si se deduce el verdadero carácter."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003-R-F06",
+      "revision": 1,
+      "title": "Extraordinario de revisión",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "law": "Ley 39/2015",
+      "article": "125–126",
+      "session": "S-003-R",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003-R_F06.png",
+      "sourceFilename": "S-003-R_F06.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Extraordinario de revisión",
+        "norma": "Ley 39/2015 · Arts. 125–126",
+        "sesion": "S-003-R (provisional)",
+        "ficha": "06",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Causas y plazos",
+            "filas": [
+              [
+                "Causa",
+                "Plazo y referencia"
+              ],
+              [
+                "Error de hecho de documentos ya incorporados",
+                "4 años desde notificación del acto"
+              ],
+              [
+                "Documentos esenciales que evidencian error",
+                "3 meses desde conocimiento"
+              ],
+              [
+                "Documentos o testimonios falsos de influencia esencial",
+                "3 meses desde firmeza judicial"
+              ],
+              [
+                "Acto consecuencia de conducta punible",
+                "3 meses desde firmeza judicial"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Régimen",
+            "filas": [
+              "Acto firme en vía administrativa. Mismo órgano: interponer y resolver.",
+              "Resolver y notificar en 3 meses desde interposición; silencio negativo."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Sin dictamen",
+            "filas": [
+              "Inadmisión motivada: ninguna causa tasada o recursos sustancialmente iguales ya desestimados en fondo."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Referencias",
+            "filas": [
+              "Notificación, no firmeza del acto; conocimiento, no aparición; firmeza de sentencia, no fecha de sentencia."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.1/F01",
+      "revision": 1,
+      "title": "Estado: extraordinario o suplemento",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "law": "Ley 47/2003",
+      "article": "50, 52, 55 y 61",
+      "session": "S-003.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.1_F01.png",
+      "sourceFilename": "S-003.1_F01.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "sesion": "S-003.1",
+        "titulo": "Estado: extraordinario o suplemento",
+        "norma": "Ley 47/2003 · arts. 50, 52, 55 y 61",
+        "ficha": "F01",
+        "secciones": [
+          {
+            "tipo": "pasos",
+            "titulo": "Legalidad",
+            "filas": [
+              "Gasto que no puede demorarse al ejercicio siguiente. No hay otra modificación legal que permita dotarlo.",
+              "Extraordinario: no existe crédito adecuado. Suplemento: existe, pero es insuficiente y no ampliable."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Financiación y competencia",
+            "filas": [
+              [
+                "Necesidad / financiación",
+                "Autorización"
+              ],
+              [
+                "No financiera: Fondo de Contingencia; obligación corriente o anterior con crédito anulado",
+                "Consejo de Ministros"
+              ],
+              [
+                "No financiera: obligación corriente con baja en otros créditos no financieros; anterior sin anulación (Fondo o baja)",
+                "Ley"
+              ],
+              [
+                "Financiera: Deuda Pública o baja en créditos financieros",
+                "Ley"
+              ]
+            ],
+            "anchos": [
+              0.7,
+              0.3
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Procedimiento legislativo",
+            "filas": [
+              "DGP: informe previo. Consejo de Estado: dictamen. Hacienda propone la remisión; Consejo de Ministros remite; Cortes aprueban la ley."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "En la vía gubernamental: iniciativa ministros afectados y propuesta de Hacienda. Aplicación del Fondo: art. 50.2. No hay umbral de euros en el art. 55."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.1/F02",
+      "revision": 1,
+      "title": "Organismos autónomos: dos límites",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "law": "Ley 47/2003",
+      "article": "56",
+      "session": "S-003.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.1_F02.png",
+      "sourceFilename": "S-003.1_F02.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "sesion": "S-003.1",
+        "titulo": "Organismos autónomos: dos límites",
+        "norma": "Ley 47/2003 · art. 56",
+        "ficha": "F02",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Financiación",
+            "filas": [
+              "Remanente de tesorería anterior no aplicado o mayores ingresos. Si exige modificar gastos del Estado: conjuntamente, por el procedimiento estatal."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Competencia ordinaria",
+            "filas": [
+              [
+                "Órgano",
+                "% capítulo inicial",
+                "Euros"
+              ],
+              [
+                "Director / presidente",
+                "Hasta 10 %",
+                "Hasta 500.000"
+              ],
+              [
+                "Hacienda (si no puede el director)",
+                "Menos de 20 %",
+                "Hasta 1.000.000"
+              ],
+              [
+                "Consejo de Ministros",
+                "Restantes casos",
+                "Restantes casos"
+              ]
+            ],
+            "anchos": [
+              0.39,
+              0.31,
+              0.3
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Dos límites a la vez",
+            "filas": [
+              "10 % incluido; 20 % excluido. Director excluido en personal y art. 44.2: Hacienda si cumple sus límites."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Cómputo y excepciones",
+            "filas": [
+              "Acumulado anual; cómputo independiente según grupos del art. 56.4. No computa incremento de aportación estatal.",
+              "Extraordinario en capítulo inexistente: solo límites absolutos (art. 56.5). Obligación anterior sin anulación: ley."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Control",
+            "filas": [
+              "Director da cuenta a adscripción y Hacienda. Hacienda informa trimestralmente a Cortes."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.1/F03",
+      "revision": 1,
+      "title": "Seguridad Social: el límite del 2 %",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "law": "Ley 47/2003",
+      "article": "57",
+      "session": "S-003.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.1_F03.png",
+      "sourceFilename": "S-003.1_F03.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "sesion": "S-003.1",
+        "titulo": "Seguridad Social: el límite del 2 %",
+        "norma": "Ley 47/2003 · art. 57",
+        "ficha": "F03",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Financiación",
+            "filas": [
+              "Remanente de tesorería anterior no aplicado o mayores ingresos. Mayor aportación del Estado: reconocimiento del derecho antes de autorizar."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Competencia ordinaria",
+            "filas": [
+              [
+                "Órgano",
+                "% presupuesto inicial de gastos de la entidad"
+              ],
+              [
+                "Ministro competente en SS (Sanidad para INGESA)",
+                "Hasta 2 %"
+              ],
+              [
+                "Gobierno",
+                "Superior al 2 %"
+              ]
+            ],
+            "anchos": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Cómputo",
+            "filas": [
+              "Acumulado anual. Excluir modificaciones financiadas con incremento de aportación estatal."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Control",
+            "filas": [
+              "Informe previo de Hacienda para ambos órganos. No se exige expresamente favorable. Mutuas: informe no preceptivo; dación de cuenta posterior a Hacienda."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Excepción y seguimiento",
+            "filas": [
+              "Obligación anterior sin anulación: ley; propuesta ministerial según entidad (art. 57.5). Informe DGP y dictamen Consejo de Estado.",
+              "Informe trimestral a Cortes: ministro competente en SS."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "Director de la entidad: no tiene competencia ordinaria para extraordinarios y suplementos. El 2 % exacto corresponde al ministro."
             ]
           }
         ]
