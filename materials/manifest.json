@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 54,
-  "message": "08B: conciliación de vinculación presupuestaria y disponibilidades líquidas.",
+  "revision": 55,
+  "message": "08B: conciliación de decisiones automatizadas, portabilidad e interés legítimo.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -4732,6 +4732,60 @@
       "priority": "B",
       "referenceStatus": "provisional",
       "sourceSession": "S-002.5",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "validity": "verified",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-002.5-T-P21",
+      "front": "¿Cuándo opera el derecho a no quedar sometido a decisiones individuales automatizadas?",
+      "back": "Cuando la decisión se basa únicamente en un tratamiento automatizado y produce efectos jurídicos o consecuencias igualmente significativas, salvo excepciones.",
+      "article": "22.1",
+      "explanation": "No basta el uso de una herramienta informática ni cualquier elaboración de perfiles.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "validity": "verified",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-002.5-T-P22",
+      "front": "¿Qué excepciones contempla el RGPD a ese derecho?",
+      "back": "Necesidad para celebrar o ejecutar un contrato; autorización por el Derecho de la UE o de un Estado miembro con garantías adecuadas; consentimiento explícito.",
+      "article": "22.2",
+      "explanation": "No basta la conveniencia organizativa o la ausencia de oposición.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "validity": "verified",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-002.5-T-P23",
+      "front": "¿Qué garantías mínimas se aplican cuando la decisión automatizada se basa en necesidad contractual o consentimiento explícito?",
+      "back": "Intervención humana por parte del responsable, expresar el punto de vista propio e impugnar la decisión.",
+      "article": "22.3",
+      "explanation": "Son garantías mínimas en los supuestos del artículo 22.2.a) y c).",
       "trainingStatus": "taught"
     }
   ],
@@ -14430,6 +14484,186 @@
       "correct": "C",
       "article": "44.1 y 44.2.d)",
       "explanation": "La regla general es el concepto. La excepción de vinculación específica por beneficiario identificado no se aplica a transferencias corrientes o de capital al exterior."
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "validity": "verified",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-002.5-D1-Q02",
+      "article": "20.1",
+      "statement": "Una empresa conserva y trata automáticamente determinados datos personales exclusivamente para cumplir una obligación tributaria. ¿Procede la portabilidad por ese motivo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, la obligación legal no es por sí sola una base que permita ejercer ese derecho."
+        },
+        {
+          "id": "B",
+          "text": "Sí, porque el tratamiento es automatizado."
+        },
+        {
+          "id": "C",
+          "text": "Sí, siempre que los datos pertenezcan al solicitante."
+        },
+        {
+          "id": "D",
+          "text": "No, porque la portabilidad solo se aplica a entidades públicas."
+        }
+      ],
+      "correct": "A",
+      "explanation": "La portabilidad requiere tratamiento automatizado y una base de consentimiento o contrato; la obligación legal por sí sola no la habilita.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "validity": "verified",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-002.5-D1-Q03",
+      "article": "6.1.f",
+      "statement": "Una autoridad pública, al desempeñar sus funciones, pretende fundamentar un tratamiento de datos en su interés legítimo. ¿Es correcto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, siempre que exista proporcionalidad."
+        },
+        {
+          "id": "B",
+          "text": "Sí, cuando no se traten categorías especiales de datos."
+        },
+        {
+          "id": "C",
+          "text": "Sí, previa comunicación al delegado de protección de datos."
+        },
+        {
+          "id": "D",
+          "text": "No, esa base jurídica no resulta aplicable en el ejercicio de sus funciones."
+        }
+      ],
+      "correct": "D",
+      "explanation": "El interés legítimo no es una base aplicable a los tratamientos de las autoridades públicas en ejercicio de sus funciones.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "validity": "verified",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-002.5-D1-Q05",
+      "article": "22.1",
+      "statement": "Como regla general, el derecho a no quedar sometido a decisiones individuales automatizadas se refiere a decisiones:",
+      "options": [
+        {
+          "id": "A",
+          "text": "En las que intervenga cualquier herramienta informática."
+        },
+        {
+          "id": "B",
+          "text": "Basadas exclusivamente en tratamientos automatizados que produzcan efectos jurídicos o afecten significativamente de modo similar."
+        },
+        {
+          "id": "C",
+          "text": "Adoptadas exclusivamente por una Administración pública mediante sistemas informáticos."
+        },
+        {
+          "id": "D",
+          "text": "Que incluyan cualquier elaboración de perfiles, con independencia de sus consecuencias."
+        }
+      ],
+      "correct": "B",
+      "explanation": "El derecho opera ante una decisión exclusivamente automatizada con efectos jurídicos o un impacto semejante de importancia.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "validity": "verified",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-002.5-D1-Q06",
+      "article": "22.2.a",
+      "statement": "¿En cuál de estos supuestos puede operar una excepción al derecho a no quedar sometido a una decisión exclusivamente automatizada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando el responsable considere que reduce sus costes."
+        },
+        {
+          "id": "B",
+          "text": "Cuando el interesado no se haya opuesto expresamente."
+        },
+        {
+          "id": "C",
+          "text": "Cuando el tratamiento automatizado sea más rápido que el manual."
+        },
+        {
+          "id": "D",
+          "text": "Cuando la decisión resulte necesaria para celebrar o ejecutar un contrato con el interesado."
+        }
+      ],
+      "correct": "D",
+      "explanation": "La necesidad contractual es una de las tres excepciones del artículo 22.2; requiere las garantías del apartado 3.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-002.5",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "validity": "verified",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-002.5-D1-Q07",
+      "article": "22.3",
+      "statement": "Cuando una decisión exclusivamente automatizada se ampara en el consentimiento explícito del interesado, ¿qué garantías mínimas debe ofrecer el responsable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Intervención humana, posibilidad de expresar su punto de vista e impugnar la decisión."
+        },
+        {
+          "id": "B",
+          "text": "Únicamente la posibilidad de retirar el consentimiento."
+        },
+        {
+          "id": "C",
+          "text": "Autorización previa del delegado de protección de datos."
+        },
+        {
+          "id": "D",
+          "text": "Revisión obligatoria de la decisión por la AEPD."
+        }
+      ],
+      "correct": "A",
+      "explanation": "El interesado debe poder solicitar intervención humana al responsable, exponer su postura y cuestionar la decisión.",
+      "origin": "generated"
     }
   ],
   "visuals": [
