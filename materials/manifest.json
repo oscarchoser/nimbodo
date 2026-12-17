@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 53,
-  "message": "08B: S-002.5; igualdad y protección de datos, tarjetas y siete PNG originales.",
+  "revision": 54,
+  "message": "08B: conciliación de vinculación presupuestaria y disponibilidades líquidas.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2247,12 +2247,12 @@
     },
     {
       "id": "provisional:S-001.3-B25",
-      "revision": 3,
-      "front": "En la vinculación específica de créditos presupuestarios, ¿qué transferencias se exceptúan de la regla de destinatario identificado?",
-      "back": "Corrientes o de capital al exterior.",
+      "revision": 4,
+      "front": "¿Qué vinculación económica tienen las transferencias corrientes o de capital al exterior con beneficiario expresamente identificado, si no concurre otra excepción?",
+      "back": "Concepto. Las transferencias corrientes o de capital al exterior están exceptuadas de la vinculación específica por beneficiario identificado.",
       "law": "Ley 47/2003",
-      "article": "43.2 d), 44.2 d)",
-      "explanation": "No todas las transferencias corrientes.",
+      "article": "43.1, 43.2.d), 44.1, 44.2.d)",
+      "explanation": "La identificación del beneficiario no determina por sí sola vinculación específica en este caso.",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "priority": "A",
@@ -2345,15 +2345,15 @@
     },
     {
       "id": "provisional:S-001.3-B31",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué disponibilidades líquidas de las entidades del sector público estatal quedan exceptuadas del requerimiento de Hacienda de ingresarlas en el Tesoro?",
       "back": "Cotizaciones sociales y conceptos de recaudación conjunta.",
       "law": "Ley 47/2003",
       "article": "45",
-      "explanation": "Excepción a la segunda facultad.",
+      "explanation": "El acuerdo previo del órgano colegiado de administración, cuando exista, es un requisito del ingreso exigible, pero no elimina las excepciones relativas a cotizaciones sociales y conceptos de recaudación conjunta.",
       "block": "IV",
       "unit": "Especialidad y vinculación",
-      "priority": "B",
+      "priority": "A",
       "sourceSession": "S-001.3",
       "referenceStatus": "provisional",
       "trainingStatus": "taught"
@@ -14357,6 +14357,79 @@
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "validity": "verified",
       "verifiedDate": "2026-12-16"
+    },
+    {
+      "revision": 1,
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-001.3-D15-T02",
+      "statement": "Una entidad del sector público estatal dispone de un exceso de liquidez procedente de conceptos de recaudación conjunta. ¿Puede el ministro de Hacienda requerir su ingreso en el Tesoro?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, siempre que autorice el órgano colegiado de administración."
+        },
+        {
+          "id": "B",
+          "text": "Sí, pero únicamente por una parte del exceso."
+        },
+        {
+          "id": "C",
+          "text": "Sí, cuando no sea necesario para financiar la actividad presupuestada."
+        },
+        {
+          "id": "D",
+          "text": "No, porque estas disponibilidades están exceptuadas legalmente."
+        }
+      ],
+      "correct": "D",
+      "article": "45",
+      "explanation": "Los conceptos de recaudación conjunta y las cotizaciones sociales están exceptuados de esta facultad. El acuerdo previo del órgano colegiado, si existe, no permite eludir la excepción.",
+      "conceptId": "provisional:lgp:liquidez-excepcion"
+    },
+    {
+      "revision": 1,
+      "law": "Ley 47/2003",
+      "block": "IV",
+      "unit": "Especialidad y vinculación",
+      "origin": "generated",
+      "priority": "A",
+      "sourceSession": "S-001.3",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-17",
+      "id": "provisional:S-001.3-D15-T04",
+      "statement": "Un organismo autónomo tiene consignada una transferencia de capital al exterior con identificación expresa del beneficiario. ¿Cuál es su nivel de vinculación económica, si no concurre ninguna otra excepción?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Capítulo."
+        },
+        {
+          "id": "B",
+          "text": "Artículo."
+        },
+        {
+          "id": "C",
+          "text": "Concepto."
+        },
+        {
+          "id": "D",
+          "text": "Su concreta clasificación económica por estar identificado el beneficiario."
+        }
+      ],
+      "correct": "C",
+      "article": "44.1 y 44.2.d)",
+      "explanation": "La regla general es el concepto. La excepción de vinculación específica por beneficiario identificado no se aplica a transferencias corrientes o de capital al exterior."
     }
   ],
   "visuals": [
