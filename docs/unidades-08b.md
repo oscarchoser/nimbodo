@@ -28,3 +28,10 @@ En IV, «Modificaciones presupuestarias» es una categoría genérica: clasifica
 Los archivos de test archivados conservan su nomenclatura histórica original; no son la fuente operativa de los filtros del catálogo. No reimportarlos sin reconciliación.
 
 08B debe incluir este criterio en futuros relevos. No se requiere ninguna intervención del alumno.
+
+## Control editorial de tarjetas autónomas (revisión 56)
+
+- Antes de publicar o revisar una tarjeta, leer el enunciado aislado, como aparecería en un repaso mezclado sin unidad, ley, artículo, tarjeta anterior ni explicación visibles. Debe permitir identificar el asunto y el régimen jurídico relevante sin adivinarlo.
+- Sustituir referencias dependientes de otra tarjeta («ese derecho», «estas modificaciones», «qué informe», «qué plazo») por el objeto preciso. Especificar figura jurídica, institución, sujeto, fase del procedimiento y contexto presupuestario cuando distingan respuestas. Desarrollar siglas ambiguas; evitar preguntas telegráficas y referencias a un artículo sin nombrar su materia.
+- Mantener la pregunta breve y natural; aportar el contexto necesario sin adelantar la respuesta. No alargar enunciados ya autosuficientes ni convertir cada tarjeta en un supuesto. Conservar respuesta, fuente, ID, unidad y prioridad salvo revisión académica justificada. Incrementar revisiones de los registros modificados y la global siguiendo el flujo ordinario de 08B.
+- Aplicar en cada transferencia A–G y en los futuros relevos de 08B. No modificar datos privados ni funcionalidades de la aplicación por una corrección editorial.
