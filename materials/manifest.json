@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 57,
-  "message": "08B: Invalidez y revisión de actos administrativos",
+  "revision": 58,
+  "message": "08B: conciliación de competencias y controles de créditos extraordinarios y suplementos.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -4212,11 +4212,11 @@
     },
     {
       "id": "provisional:S-003.1/B14",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Quién autoriza un crédito extraordinario en un capítulo inexistente del presupuesto inicial de un organismo autónomo?",
-      "back": "Director hasta 500.000 €; Hacienda por encima de esa cantidad y hasta 1.000.000 €; Consejo de Ministros si se supera el millón.",
+      "back": "Presidente o director del organismo autónomo: hasta 500.000 € inclusive. Ministro de Hacienda: más de 500.000 € y hasta 1.000.000 € inclusive. Consejo de Ministros: más de 1.000.000 €.",
       "article": "56.5",
-      "explanation": "No existe base porcentual.",
+      "explanation": "En un capítulo inexistente del presupuesto inicial de gastos del organismo autónomo se aplican los límites absolutos del art. 56.5, no porcentajes.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
@@ -4272,9 +4272,9 @@
     },
     {
       "id": "provisional:S-003.1/B18",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué informe previo se exige para autorizar créditos extraordinarios y suplementos de crédito en la Seguridad Social y qué particularidad tienen las mutuas?",
-      "back": "Informe previo de Hacienda, no expresamente favorable. En mutuas no es preceptivo y se da cuenta después a Hacienda.",
+      "back": "Como regla general, informe previo preceptivo del Ministerio de Hacienda; el art. 57.2 no exige expresamente que sea favorable. En las mutuas colaboradoras con la Seguridad Social no es preceptivo: una vez autorizada la modificación, se da cuenta a Hacienda.",
       "article": "57.2",
       "explanation": "Contrastar con informe favorable de Hacienda en transferencias de contributiva a no contributiva y universal, art. 63.",
       "law": "Ley 47/2003",
@@ -13703,7 +13703,7 @@
     },
     {
       "id": "provisional:S-003.1/P11",
-      "revision": 1,
+      "revision": 2,
       "statement": "El INSS tiene un presupuesto inicial de gastos de 300 millones de euros. Necesita un suplemento de 6 millones y no existen modificaciones anteriores computables. ¿Quién autoriza y qué control exige el artículo 57.2?",
       "options": [
         {
@@ -13725,7 +13725,7 @@
       ],
       "correct": "A",
       "article": "57.2",
-      "explanation": "El 2 % está incluido en la competencia ministerial.",
+      "explanation": "Hasta el 2 % acumulado computable, incluido el 2 % exacto, autoriza el ministro competente en Seguridad Social (salvo particularidad del INGESA); por encima, el Gobierno. No autoriza el director de la entidad. Se exige informe previo de Hacienda, no expresamente favorable; excepción de las mutuas. Art. 57.2–3.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
