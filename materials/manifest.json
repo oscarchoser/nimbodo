@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 58,
-  "message": "08B: conciliación de competencias y controles de créditos extraordinarios y suplementos.",
+  "revision": 59,
+  "message": "08B: conciliación de repaso de recursos administrativos e invalidez y revisión.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -15277,7 +15277,7 @@
       "sourceSession": "S-003-I",
       "referenceStatus": "provisional",
       "id": "provisional:S-003-I-Q13",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de las siguientes afirmaciones sobre la revocación es correcta?",
       "options": [
         {
@@ -15299,11 +15299,11 @@
       ],
       "correct": "B",
       "article": "109.1",
-      "explanation": "Art. 109.1.",
+      "explanation": "La revocación de actos desfavorables o de gravamen exige que no se haya consumado la prescripción y respetar los restantes límites del art. 109.1. El plazo de cuatro años corresponde a la declaración de lesividad (art. 107.2), no a la revocación.",
       "origin": "generated",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
-      "verifiedDate": "2026-12-17"
+      "verifiedDate": "2026-12-18"
     },
     {
       "block": "III",
@@ -15349,7 +15349,7 @@
       "sourceSession": "S-003-I",
       "referenceStatus": "provisional",
       "id": "provisional:S-003-I-Q15",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Quién es competente para revisar de oficio los actos dictados por un director general de un ministerio que no depende de una Secretaría de Estado?",
       "options": [
         {
@@ -15370,12 +15370,156 @@
         }
       ],
       "correct": "A",
-      "article": "111.b",
-      "explanation": "Art. 111.b.",
+      "article": "111.b.1.º",
+      "explanation": "El ministro revisa los actos del órgano directivo de su departamento que no depende de una Secretaría de Estado (art. 111.b.1.º). Si depende de un secretario de Estado, corresponde a este último (art. 111.b.2.º).",
       "origin": "generated",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
-      "verifiedDate": "2026-12-17"
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "provisional:S-003-R-D3-Q02",
+      "revision": 1,
+      "statement": "Agotada la vía administrativa, subsiste una suspensión cautelar de la ejecución del acto solicitada previamente por el interesado y cuyos efectos se extienden a la vía contencioso-administrativa. Si interpone recurso contencioso-administrativo solicitando la suspensión del mismo acto, ¿qué sucede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La suspensión termina al interponerse el recurso judicial."
+        },
+        {
+          "id": "B",
+          "text": "La suspensión se prolonga necesariamente hasta la sentencia firme."
+        },
+        {
+          "id": "C",
+          "text": "La Administración dispone de otro mes para decidir sobre la suspensión."
+        },
+        {
+          "id": "D",
+          "text": "La suspensión se mantiene hasta el pronunciamiento judicial sobre dicha solicitud."
+        }
+      ],
+      "correct": "D",
+      "article": "117.4",
+      "explanation": "La medida cautelar vigente continúa hasta que el órgano judicial se pronuncia sobre la petición de suspensión, no necesariamente hasta la sentencia firme.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "provisional:S-003-R-D3-Q03",
+      "revision": 1,
+      "statement": "¿Quién es directamente responsable del cumplimiento de la obligación de remitir un recurso de alzada al órgano competente cuando se presenta ante el órgano que dictó el acto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El titular del órgano que dictó el acto recurrido."
+        },
+        {
+          "id": "B",
+          "text": "El titular del órgano competente para resolver el recurso."
+        },
+        {
+          "id": "C",
+          "text": "El funcionario responsable del registro electrónico."
+        },
+        {
+          "id": "D",
+          "text": "El superior jerárquico del órgano competente para resolver."
+        }
+      ],
+      "correct": "A",
+      "article": "121.2",
+      "explanation": "La responsabilidad directa recae en el titular del órgano autor del acto. Debe remitir el recurso en diez días hábiles, acompañado de su informe y copia íntegra y ordenada del expediente (arts. 121.2 y 30.2).",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "provisional:S-003-I-D1-Q08",
+      "revision": 1,
+      "statement": "En un organismo público estatal, ¿quién es competente para revisar de oficio los actos dictados por su máximo órgano rector?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El propio máximo órgano rector."
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Ministros en todo caso."
+        },
+        {
+          "id": "C",
+          "text": "El órgano al que está adscrito el organismo público."
+        },
+        {
+          "id": "D",
+          "text": "El secretario general del organismo público."
+        }
+      ],
+      "correct": "C",
+      "article": "111.c.1.º",
+      "explanation": "El órgano de adscripción revisa los actos del máximo órgano rector; este último revisa los de sus órganos dependientes (art. 111.c.2.º).",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Invalidez y revisión",
+      "priority": "A",
+      "sourceSession": "S-003-I D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "provisional:S-003-I-D1-Q10",
+      "revision": 1,
+      "statement": "La Administración considera que aplicó incorrectamente una norma al resolver un procedimiento y desea sustituir su interpretación jurídica por otra. ¿Puede hacerlo mediante la rectificación de errores?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, si lo solicita el interesado."
+        },
+        {
+          "id": "B",
+          "text": "Sí, mientras no haya prescrito la acción."
+        },
+        {
+          "id": "C",
+          "text": "Sí, cuando el acto haya adquirido firmeza."
+        },
+        {
+          "id": "D",
+          "text": "No, porque no se trata de un mero error material, de hecho o aritmético."
+        }
+      ],
+      "correct": "D",
+      "article": "109.2",
+      "explanation": "La rectificación no permite modificar la interpretación jurídica ni reconsiderar el fondo de la decisión: solo corregir errores materiales, de hecho o de cálculo.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Invalidez y revisión",
+      "priority": "A",
+      "sourceSession": "S-003-I D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-18"
     }
   ],
   "visuals": [
