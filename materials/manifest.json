@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 59,
-  "message": "08B: conciliación de repaso de recursos administrativos e invalidez y revisión.",
+  "revision": 60,
+  "message": "08B: conciliación de nombramientos y cese judicial de instituciones de la UE.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -12254,7 +12254,7 @@
     },
     {
       "id": "provisional:S-002.4-EF-P13",
-      "revision": 1,
+      "revision": 2,
       "statement": "Señala la relación INCORRECTA entre órgano competente y nombramiento en las instituciones de la UE.",
       "options": [
         {
@@ -12276,7 +12276,7 @@
       ],
       "correct": "B",
       "article": "TFUE 253, 283.2 y 286.2",
-      "explanation": "El Consejo de la UE nombra a los miembros del Tribunal de Cuentas.",
+      "explanation": "El Consejo de la UE adopta la lista de miembros del Tribunal de Cuentas a partir de las propuestas nacionales, previa consulta al Parlamento Europeo (art. 286.2 TFUE); no el Consejo Europeo.",
       "law": "TFUE",
       "block": "I",
       "unit": "Instituciones de la UE",
@@ -12284,7 +12284,9 @@
       "referenceStatus": "provisional",
       "priority": null,
       "origin": "generated",
-      "conceptId": "provisional:ue:nombramientos-contraste"
+      "conceptId": "provisional:ue:nombramientos-contraste",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E286",
+      "verifiedDate": "2026-12-18"
     },
     {
       "id": "provisional:S-002.4-EF-P15",
@@ -15519,6 +15521,80 @@
       "origin": "generated",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "provisional:UE-20261218-P02",
+      "revision": 1,
+      "statement": "¿Qué institución adopta la lista de miembros del Tribunal de Cuentas de la Unión Europea, a partir de las propuestas de los Estados miembros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Europeo, previa consulta al Parlamento Europeo."
+        },
+        {
+          "id": "B",
+          "text": "El Parlamento Europeo, previa consulta al Consejo."
+        },
+        {
+          "id": "C",
+          "text": "El Consejo, previa aprobación del Parlamento Europeo."
+        },
+        {
+          "id": "D",
+          "text": "El Consejo, previa consulta al Parlamento Europeo."
+        }
+      ],
+      "correct": "D",
+      "article": "286.2",
+      "explanation": "Los Estados miembros presentan propuestas y el Consejo de la UE adopta la lista, tras consultar al Parlamento Europeo; no se exige su aprobación ni interviene el Consejo Europeo como órgano de nombramiento.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+15 + S-002.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:tc-nombramiento",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E286",
+      "validity": "verified",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "provisional:UE-20261218-P03",
+      "revision": 1,
+      "statement": "Un comisario europeo ha cometido una falta grave. ¿Quién puede acordar su cese judicial y a instancia de quién?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Tribunal de Justicia, a instancia del Consejo por mayoría simple o de la Comisión."
+        },
+        {
+          "id": "B",
+          "text": "El Tribunal de Justicia, a instancia del Consejo por mayoría cualificada o del Parlamento Europeo."
+        },
+        {
+          "id": "C",
+          "text": "El Consejo Europeo, a instancia del Tribunal de Justicia o de la Comisión."
+        },
+        {
+          "id": "D",
+          "text": "El Tribunal de Justicia, exclusivamente a instancia del presidente de la Comisión."
+        }
+      ],
+      "correct": "A",
+      "article": "247",
+      "explanation": "La decisión judicial corresponde al Tribunal de Justicia. Pueden solicitarla el Consejo de la UE, mediante mayoría simple, o la Comisión Europea. No confundir con la dimisión exigida por el presidente ni con la censura parlamentaria colectiva.",
+      "block": "I",
+      "unit": "Instituciones de la UE",
+      "law": "TFUE",
+      "priority": null,
+      "sourceSession": "S-001.4 D+15 + S-002.4 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:ue:com-cese",
+      "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E247",
+      "validity": "verified",
       "verifiedDate": "2026-12-18"
     }
   ],
