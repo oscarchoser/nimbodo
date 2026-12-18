@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 60,
-  "message": "08B: conciliación de nombramientos y cese judicial de instituciones de la UE.",
+  "revision": 61,
+  "message": "08B: organización de la AGE, fichas y materiales S-003.4",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2553,11 +2553,11 @@
     },
     {
       "id": "provisional:05-refuerzo-01",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Cuáles son los órganos superiores de la organización central de la AGE?",
       "back": "Ministros y secretarios de Estado.",
       "block": "I",
-      "unit": "Organización central AGE",
+      "unit": "Organización de la AGE",
       "law": "Ley 40/2015",
       "article": "art. 55.3.",
       "explanation": "Ministros y secretarios de Estado son los órganos superiores; subsecretarios y directores generales son directivos.",
@@ -4959,6 +4959,156 @@
       "article": "111",
       "explanation": "LPAC 111.",
       "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T01",
+      "revision": 1,
+      "front": "¿Qué órganos son obligatorios en todos los ministerios de la AGE?",
+      "back": "Subsecretaría y, bajo su dependencia, Secretaría General Técnica.",
+      "article": "58.2",
+      "explanation": "Las Secretarías de Estado y las Secretarías Generales son opcionales; los órganos superiores se estudian en la tarjeta existente.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T02",
+      "revision": 1,
+      "front": "En la organización central de la AGE, ¿qué categoría tienen el secretario general y el secretario general técnico (SGT)?",
+      "back": "Secretario general: categoría de subsecretario. SGT: categoría de director general.",
+      "article": "60, 64.3 y 65.2",
+      "explanation": "La categoría jerárquica no equivale a los requisitos de nombramiento ni a las funciones.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T03",
+      "revision": 1,
+      "front": "¿Quién crea una Subdirección General de la AGE y quién nombra a su titular?",
+      "back": "Se crea por real decreto del Consejo de Ministros. El titular lo nombra el ministro, secretario de Estado o subsecretario del que dependa.",
+      "article": "59.1 y 67.2",
+      "explanation": "Iniciativa del ministro interesado y propuesta del ministro indicado en el art. 59.1. No confundir crear un órgano con nombrar a su titular.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T04",
+      "revision": 1,
+      "front": "¿Quién propone y quién nombra al secretario general técnico (SGT) de un ministerio?",
+      "back": "Lo propone el ministro del departamento y lo nombra o separa el Consejo de Ministros por real decreto.",
+      "article": "65",
+      "explanation": "Depende inmediatamente del subsecretario; ha de ser funcionario de carrera A1 y reunir los requisitos de idoneidad.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T05",
+      "revision": 1,
+      "front": "¿Puede nombrarse director general de un ministerio a quien nunca fue funcionario de carrera?",
+      "back": "Sí, excepcionalmente si el real decreto de estructura lo permite atendiendo a las funciones específicas y se justifica en memoria razonada.",
+      "article": "66.2",
+      "explanation": "Regla general: funcionario de carrera A1, o persona que perdió esa condición por jubilación, con los requisitos de idoneidad aplicables.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T06",
+      "revision": 1,
+      "front": "En un ministerio, ¿quién ejerce la jefatura superior del personal y quién impone la separación del servicio por falta muy grave?",
+      "back": "El subsecretario ejerce la jefatura superior del personal y la potestad disciplinaria por faltas graves y muy graves salvo separación. El ministro impone la separación.",
+      "article": "61 y 63.1",
+      "explanation": "Distinguir la competencia disciplinaria del subsecretario de la sanción reservada al ministro.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T07",
+      "revision": 1,
+      "front": "¿Se exige ser funcionario A1 para ser delegado o subdelegado del Gobierno y quién los nombra?",
+      "back": "Delegado: no se exige A1; Consejo de Ministros por real decreto a propuesta del presidente del Gobierno. Subdelegado: funcionario de carrera A1, nombrado por el delegado mediante libre designación.",
+      "article": "72.4 y 74",
+      "explanation": "El delegado debe cumplir los requisitos de idoneidad y criterios de competencia profesional y experiencia.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T08",
+      "revision": 1,
+      "front": "¿De quién depende orgánica y funcionalmente un delegado del Gobierno?",
+      "back": "Orgánicamente, del presidente del Gobierno; funcionalmente, del ministerio competente por razón de la materia.",
+      "article": "69.3 y 72.3",
+      "explanation": "No confundir la dependencia del titular con la adscripción orgánica de la Delegación del Gobierno.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T09",
+      "revision": 1,
+      "front": "En una comunidad autónoma uniprovincial sin subdelegado del Gobierno, ¿quién asume sus competencias y quién suple al delegado?",
+      "back": "El delegado asume las competencias del subdelegado. El secretario general suple al delegado en caso de ausencia, vacante o enfermedad.",
+      "article": "72.5 y 74",
+      "explanation": "Asunción de competencias y suplencia del titular son dos operaciones distintas.",
+      "trainingStatus": "taught"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-T10",
+      "revision": 1,
+      "front": "¿Qué ley regula específicamente el Servicio Exterior del Estado y cuál se aplica supletoriamente?",
+      "back": "Ley 2/2014, de la Acción y del Servicio Exterior del Estado; Ley 40/2015, supletoria.",
+      "article": "80",
+      "explanation": "Alcance normativo introductorio; la norma especial y su normativa de desarrollo prevalecen.",
+      "trainingStatus": "taught"
     }
   ],
   "questions": [
@@ -6962,7 +7112,7 @@
     },
     {
       "id": "provisional:D-001/P04",
-      "revision": 2,
+      "revision": 3,
       "statement": "De acuerdo con la Ley 40/2015, ¿cuáles de los siguientes tienen la consideración de órganos superiores de la organización central de la AGE?",
       "options": [
         {
@@ -6987,7 +7137,7 @@
       "law": "Ley 40/2015",
       "article": "art. 55.3.",
       "block": "I",
-      "unit": "Organización central AGE",
+      "unit": "Organización de la AGE",
       "priority": "B",
       "origin": "adapted",
       "sourceDetail": "Adaptada — correspondencia jurídica con pregunta original verificada retrospectivamente: OEP 2025 ordinario, primer ejercicio, pregunta 3, respuesta oficial B. Test PDF p. 50, plantilla PDF p. 6 (páginas de recopilatorios 10 y 11). Coincidencia directa de regla; cambia el orden de opciones. No se acredita literalidad ni autoría oficial de la variante.",
@@ -15596,6 +15746,330 @@
       "legalSource": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E247",
       "validity": "verified",
       "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P04",
+      "revision": 1,
+      "statement": "Se pretende crear una Subdirección General integrada en una Secretaría de Estado. ¿Quién crea el órgano y quién nombra a su titular, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministro y el Consejo de Ministros."
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Ministros y el Secretario de Estado del que depende."
+        },
+        {
+          "id": "C",
+          "text": "El Presidente del Gobierno y el Secretario de Estado del que depende."
+        },
+        {
+          "id": "D",
+          "text": "El Consejo de Ministros y el Director General del que depende."
+        }
+      ],
+      "correct": "B",
+      "article": "59.1 y 67.2",
+      "explanation": "La creación del órgano se realiza mediante real decreto del Consejo de Ministros; el titular lo nombra el secretario de Estado del que depende.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P05",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones sobre los requisitos para ser Director General es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Puede nombrarse libremente a cualquier persona con experiencia en la gestión privada."
+        },
+        {
+          "id": "B",
+          "text": "Debe ser necesariamente funcionario de carrera A1 en activo."
+        },
+        {
+          "id": "C",
+          "text": "Puede nombrarse a una persona que no sea funcionaria si lo permite el Real Decreto de estructura por razones específicas debidamente motivadas."
+        },
+        {
+          "id": "D",
+          "text": "La excepción a la condición de funcionario depende exclusivamente de una decisión del Ministro."
+        }
+      ],
+      "correct": "C",
+      "article": "66.2",
+      "explanation": "La excepción debe preverla el real decreto de estructura por funciones específicas, con memoria razonada. La regla también comprende a quienes perdieron la condición de funcionario A1 por jubilación.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P06",
+      "revision": 1,
+      "statement": "¿Quién nombra al Secretario General Técnico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Ministros, a propuesta del Ministro del departamento."
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Ministros, exclusivamente a propuesta del Presidente del Gobierno."
+        },
+        {
+          "id": "C",
+          "text": "El Subsecretario, como superior jerárquico directo."
+        },
+        {
+          "id": "D",
+          "text": "El Ministro del departamento, previa propuesta del Subsecretario."
+        }
+      ],
+      "correct": "A",
+      "article": "65.3",
+      "explanation": "Nombramiento por real decreto del Consejo de Ministros, a propuesta del ministro del departamento.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P07",
+      "revision": 1,
+      "statement": "Según la Ley 40/2015, ¿cuál de estas competencias corresponde específicamente al Subsecretario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nombrar y separar a los Directores Generales."
+        },
+        {
+          "id": "B",
+          "text": "Ejercer la potestad reglamentaria en las materias propias del departamento."
+        },
+        {
+          "id": "C",
+          "text": "Imponer la separación del servicio por faltas muy graves."
+        },
+        {
+          "id": "D",
+          "text": "Convocar y resolver los concursos de personal funcionario."
+        }
+      ],
+      "correct": "D",
+      "article": "63.1.n",
+      "explanation": "Convocar y resolver concursos de personal funcionario es competencia del subsecretario; la separación del servicio corresponde al ministro.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P08",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones sobre el Secretario General es INCORRECTA?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Es un órgano directivo."
+        },
+        {
+          "id": "B",
+          "text": "Tiene categoría de Director General."
+        },
+        {
+          "id": "C",
+          "text": "Puede tener atribuidas funciones de dirección de un sector de actividad administrativa."
+        },
+        {
+          "id": "D",
+          "text": "Su nombramiento no exige necesariamente pertenecer al subgrupo A1."
+        }
+      ],
+      "correct": "B",
+      "article": "64.3",
+      "explanation": "El secretario general tiene categoría de subsecretario, no de director general. El SGT sí tiene categoría de director general.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P09",
+      "revision": 1,
+      "statement": "¿Cuál es la dependencia orgánica y funcional del Delegado del Gobierno, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Presidente del Gobierno y ministerio competente por razón de la materia."
+        },
+        {
+          "id": "B",
+          "text": "Ministerio del Interior y Presidente del Gobierno."
+        },
+        {
+          "id": "C",
+          "text": "Presidente de la comunidad autónoma y Ministerio del Interior."
+        },
+        {
+          "id": "D",
+          "text": "Ministerio competente en organización territorial y presidente de la comunidad autónoma."
+        }
+      ],
+      "correct": "A",
+      "article": "72.3",
+      "explanation": "Distinguir dependencia orgánica del titular de la adscripción de la Delegación.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P10",
+      "revision": 1,
+      "statement": "¿Cuál de las siguientes afirmaciones sobre el nombramiento del Delegado del Gobierno es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe realizarse mediante libre designación entre funcionarios A1."
+        },
+        {
+          "id": "B",
+          "text": "Es nombrado por el Presidente del Gobierno mediante Real Decreto propio."
+        },
+        {
+          "id": "C",
+          "text": "Es nombrado mediante Real Decreto del Consejo de Ministros a propuesta del Presidente del Gobierno, sin exigencia general de ser funcionario A1."
+        },
+        {
+          "id": "D",
+          "text": "Es nombrado mediante Real Decreto del Consejo de Ministros a propuesta del presidente autonómico."
+        }
+      ],
+      "correct": "C",
+      "article": "72.4",
+      "explanation": "El nombramiento atiende a competencia profesional, experiencia e idoneidad; no hay exigencia general de ser A1.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P11",
+      "revision": 1,
+      "statement": "En una comunidad autónoma uniprovincial que carece de Subdelegado, se produce la ausencia del Delegado del Gobierno. ¿Quién lo suple?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Subdelegado de una provincia limítrofe."
+        },
+        {
+          "id": "B",
+          "text": "El Secretario de Estado competente en política territorial."
+        },
+        {
+          "id": "C",
+          "text": "El presidente de la comunidad autónoma."
+        },
+        {
+          "id": "D",
+          "text": "El Secretario General de la Delegación."
+        }
+      ],
+      "correct": "D",
+      "article": "72.5",
+      "explanation": "En comunidad uniprovincial sin subdelegado, la suplencia corresponde al secretario general de la Delegación.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003.4-P14",
+      "revision": 1,
+      "statement": "¿Qué norma regula específicamente la composición, organización, funciones y personal del Servicio Exterior del Estado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Ley 2/2014, siendo la Ley 40/2015 de aplicación supletoria."
+        },
+        {
+          "id": "B",
+          "text": "La Ley 40/2015, siendo la Ley 2/2014 de aplicación supletoria."
+        },
+        {
+          "id": "C",
+          "text": "La Ley 50/1997, exclusivamente."
+        },
+        {
+          "id": "D",
+          "text": "La Ley 39/2015, con carácter preferente."
+        }
+      ],
+      "correct": "A",
+      "article": "80",
+      "explanation": "La Ley 2/2014 y su normativa de desarrollo regulan específicamente el Servicio Exterior; la Ley 40/2015 es supletoria.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-18"
     }
   ],
   "visuals": [
@@ -20363,6 +20837,430 @@
             "filas": [
               "Revisión de oficio: caducidad si de oficio, silencio negativo a solicitud. Lesividad: caducidad.",
               "* Límite general del art. 110. No confundir revisión de nulidad con recurso extraordinario de revisión del art. 125."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.4-F01",
+      "revision": 1,
+      "title": "Estructura de la AGE",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "article": "54–58 y 60",
+      "session": "S-003.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.4_F01.png",
+      "sourceFilename": "S-003.4_F01.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Estructura de la AGE",
+        "norma": "Ley 40/2015 · arts. 54–58 y 60",
+        "sesion": "S-003.4 (provisional)",
+        "ficha": "S-003.4-F01",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Tres ámbitos",
+            "filas": [
+              "Central: ministerios y servicios comunes.",
+              "Territorial: delegaciones y subdelegaciones.",
+              "Exterior: embajadas y representaciones permanentes."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Jerarquía central",
+            "filas": [
+              [
+                "Órgano",
+                "Clase / categoría"
+              ],
+              [
+                "Ministro y Secretario de Estado",
+                "Superiores"
+              ],
+              [
+                "Subsecretario y Secretario General",
+                "Directivos / categoría de Subsecretario"
+              ],
+              [
+                "Director General y Secretario General Técnico",
+                "Directivos / categoría de Director General"
+              ],
+              [
+                "Subdirector General",
+                "Directivo; no alto cargo"
+              ]
+            ],
+            "anchos": [
+              0.51,
+              0.49
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Estructura obligatoria",
+            "filas": [
+              "Subsecretaría bajo el Ministro; Secretaría General Técnica bajo la Subsecretaría. Secretaría de Estado y Secretaría General: opcionales."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Mismo rango ≠ mismas funciones",
+            "filas": [
+              "La adscripción de los órganos sectoriales depende de la estructura de cada ministerio."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.4-F02",
+      "revision": 1,
+      "title": "Crear órganos y nombrar titulares",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015; Ley 50/1997; CE",
+      "article": "56–59, 61–67; 15; 100",
+      "session": "S-003.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.4_F02.png",
+      "sourceFilename": "S-003.4_F02.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Crear órganos y nombrar titulares",
+        "norma": "Ley 40/2015 · arts. 56–59, 61–67; Ley 50/1997 · art. 15; CE · art. 100",
+        "sesion": "S-003.4 (provisional)",
+        "ficha": "S-003.4-F02",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Creación, modificación y supresión",
+            "filas": [
+              [
+                "Nivel",
+                "Instrumento"
+              ],
+              [
+                "Ministerios y Secretarías de Estado (número, denominación y competencias)",
+                "RD del Presidente del Gobierno"
+              ],
+              [
+                "Subsecretaría a Subdirección General",
+                "RD del Consejo de Ministros"
+              ],
+              [
+                "Órganos de nivel inferior",
+                "Orden del Ministro respectivo, previa autorización"
+              ],
+              [
+                "Unidades sin condición de órgano",
+                "RPT"
+              ]
+            ],
+            "anchos": [
+              0.51,
+              0.49
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Iniciativa y propuesta",
+            "filas": [
+              "Para los órganos de Subsecretaría a Subdirección: iniciativa del Ministro interesado y propuesta del Ministro de Hacienda y Administraciones Públicas (denominación legal del art. 59).",
+              "Para órganos inferiores: autorización previa de este último Ministro."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Crear no es nombrar",
+            "filas": [
+              "Una Subdirección General se crea por RD del Consejo de Ministros; su titular lo nombra el Ministro, Secretario de Estado o Subsecretario del que dependa."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.4-F03",
+      "revision": 1,
+      "title": "Nombramientos y requisitos",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "CE; Ley 50/1997; Ley 40/2015",
+      "article": "100; 15; 63–67",
+      "session": "S-003.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.4_F03.png",
+      "sourceFilename": "S-003.4_F03.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Nombramientos y requisitos",
+        "norma": "CE · art. 100; Ley 50/1997 · art. 15; Ley 40/2015 · arts. 63–67",
+        "sesion": "S-003.4 (provisional)",
+        "ficha": "S-003.4-F03",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Nombramiento y cese: órgano / propuesta",
+            "filas": [
+              [
+                "Cargo",
+                "Nombra / propuesta"
+              ],
+              [
+                "Ministro",
+                "Rey / Presidente del Gobierno"
+              ],
+              [
+                "Secretario de Estado",
+                "RD Consejo de Ministros / Presidente o miembro del Gobierno del Departamento"
+              ],
+              [
+                "Subsecretario y SGT",
+                "RD Consejo de Ministros / Ministro"
+              ],
+              [
+                "Secretario General y Director General",
+                "RD Consejo de Ministros / Ministro o Presidente"
+              ],
+              [
+                "Subdirector General",
+                "Ministro, Secretario de Estado o Subsecretario del que dependa"
+              ]
+            ],
+            "anchos": [
+              0.39,
+              0.61
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Regla y excepciones A1",
+            "filas": [
+              "Subsecretario, SGT y Subdirector: funcionarios de carrera A1; Subsecretario admite jubilados que perdieron esa condición.",
+              "Director General: A1 o jubilado en esos términos; excepción prevista en RD de estructura y motivada en memoria razonada.",
+              "Secretario General: cualificación y experiencia en gestión pública o privada; no exige A1. Ministro y Secretario de Estado tampoco.",
+              "Subdirector: A1 del Estado u otras AAPP si la norma lo prevé; nombramiento con igualdad, mérito y capacidad."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.4-F04",
+      "revision": 1,
+      "title": "Competencias: quién hace qué",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "article": "55 bis, 61–68",
+      "session": "S-003.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.4_F04.png",
+      "sourceFilename": "S-003.4_F04.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Competencias: quién hace qué",
+        "norma": "Ley 40/2015 · arts. 55 bis, 61–68",
+        "sesion": "S-003.4 (provisional)",
+        "ficha": "S-003.4-F04",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Funciones de examen",
+            "filas": [
+              [
+                "Órgano",
+                "Función característica"
+              ],
+              [
+                "Ministro",
+                "Objetivos, planes y recursos; potestad reglamentaria del departamento"
+              ],
+              [
+                "Secretario de Estado",
+                "Ejecuta la acción del Gobierno en su sector; nombra y separa sus subdirectores"
+              ],
+              [
+                "Subsecretario",
+                "Representación ordinaria; jefatura superior del personal; servicios comunes"
+              ],
+              [
+                "Secretario General",
+                "Dirige órganos dependientes de su sector; competencias del RD de estructura"
+              ],
+              [
+                "Secretario General Técnico",
+                "Producción normativa, asistencia jurídica y publicaciones"
+              ],
+              [
+                "Director General / Subdirector",
+                "Proyectos y supervisión / ejecución inmediata y gestión ordinaria"
+              ]
+            ],
+            "anchos": [
+              0.41,
+              0.59
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Personal y disciplina",
+            "filas": [
+              "Subsecretario: pruebas selectivas de personal funcionario y laboral; concursos de funcionarios; faltas graves y muy graves salvo separación del servicio.",
+              "Ministro: sanción de separación del servicio por falta muy grave."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Representación equilibrada",
+            "filas": [
+              "Secretarios de Estado y órganos directivos: cada sexo entre 40 % y 60 % en cada departamento ministerial."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.4-F05",
+      "revision": 1,
+      "title": "Delegado y Subdelegado",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "article": "55, 69–70, 72–75",
+      "session": "S-003.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.4_F05.png",
+      "sourceFilename": "S-003.4_F05.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Delegado y Subdelegado",
+        "norma": "Ley 40/2015 · arts. 55, 69–70, 72–75",
+        "sesion": "S-003.4 (provisional)",
+        "ficha": "S-003.4-F05",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Contraste",
+            "filas": [
+              [
+                "",
+                "Delegado",
+                "Subdelegado"
+              ],
+              [
+                "Ámbito",
+                "Comunidad autónoma",
+                "Provincia"
+              ],
+              [
+                "Rango / nivel",
+                "Subsecretario",
+                "Subdirector General"
+              ],
+              [
+                "Nombramiento",
+                "RD Consejo de Ministros, propuesta del Presidente",
+                "Delegado, libre designación"
+              ],
+              [
+                "A1 obligatorio",
+                "No",
+                "Sí"
+              ],
+              [
+                "Alto cargo",
+                "Sí",
+                "No"
+              ]
+            ],
+            "anchos": [
+              0.25,
+              0.375,
+              0.375
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Dependencia y funciones",
+            "filas": [
+              "Delegado: orgánica del Presidente del Gobierno; funcional del ministerio por materia. Representa al Gobierno; nombra a subdelegados.",
+              "Subdelegado: depende del Delegado; seguridad y protección civil en la provincia.",
+              "Delegación (estructura): adscrita orgánicamente al ministerio indicado en el art. 69.3, distinto de la dependencia del Delegado."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Uniprovinciales y suplencia",
+            "filas": [
+              "Subdelegación opcional por RD si se justifica. Sin Subdelegado, el Delegado asume sus competencias.",
+              "Suplencia del Delegado: Subdelegado designado; en defecto, el de la sede; si uniprovincial sin Subdelegado, Secretario General."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-003.4-F06",
+      "revision": 1,
+      "title": "Servicios territoriales y exterior",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015; Ley 2/2014",
+      "article": "69–71, 76–80; 42",
+      "session": "S-003.4",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-003.4_F06.png",
+      "sourceFilename": "S-003.4_F06.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Servicios territoriales y exterior",
+        "norma": "Ley 40/2015 · arts. 69–71, 76–80; Ley 2/2014 · art. 42",
+        "sesion": "S-003.4 (provisional)",
+        "ficha": "S-003.4-F06",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Integración territorial",
+            "filas": [
+              [
+                "Servicio",
+                "Dependencia"
+              ],
+              [
+                "Integrado",
+                "Delegado o Subdelegado, vía Secretaría General; instrucciones técnicas del Ministerio por materia"
+              ],
+              [
+                "No integrado",
+                "Órgano central competente por materia"
+              ]
+            ],
+            "anchos": [
+              0.35,
+              0.65
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Servicios comunes",
+            "filas": [
+              "Delegaciones y Subdelegaciones: Secretaría General obligatoria para servicios comunes."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Exterior: norma especial primero",
+            "filas": [
+              "Ley 2/2014: Servicio Exterior. Ley 40/2015: supletoria.",
+              "Misiones diplomáticas: ante otros Estados. Representaciones permanentes: ante UE y organizaciones internacionales. Oficinas consulares: funciones consulares.",
+              "Embajadores y representantes permanentes: órganos directivos.",
+              "Misiones y representaciones permanentes: creación y supresión por RD del Consejo de Ministros."
             ]
           }
         ]
