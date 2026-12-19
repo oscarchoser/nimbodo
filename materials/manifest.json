@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 63,
-  "message": "08B: repaso de políticas públicas — S-001.5 D+15 y S-002.5 D+3 (19/12/2026)",
+  "revision": 64,
+  "message": "08B: conciliación de repaso de invalidez y revisión",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -16322,6 +16322,114 @@
       ],
       "correct": "D",
       "explanation": "Ambos los aprueba el Gobierno. El Plan Estratégico se aprueba periódicamente sin intervalo legal fijado en el art. 17; el Plan de Igualdad de la AGE se aprueba al inicio de cada legislatura y su cumplimiento se evalúa anualmente por el Consejo de Ministros."
+    },
+    {
+      "revision": 1,
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Invalidez y revisión",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003-I D+3",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19",
+      "origin": "generated",
+      "id": "provisional:S-003-I-D3-Q01",
+      "article": "111.a",
+      "statement": "¿Quién es competente para revisar de oficio un acto administrativo nulo dictado por un ministro?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El propio ministro."
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Estado."
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Ministros."
+        },
+        {
+          "id": "D",
+          "text": "El presidente del Gobierno."
+        }
+      ],
+      "correct": "C",
+      "explanation": "La competencia corresponde al Consejo de Ministros, tanto para revisar sus propios actos y disposiciones como los de los ministros."
+    },
+    {
+      "revision": 1,
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Invalidez y revisión",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003-I D+3",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19",
+      "origin": "generated",
+      "id": "provisional:S-003-I-D3-Q03",
+      "article": "106.3",
+      "statement": "Un ciudadano solicita la revisión de oficio de un acto alegando exclusivamente una causa de anulabilidad. ¿Cómo puede actuar el órgano competente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe solicitar dictamen al Consejo de Estado antes de inadmitir."
+        },
+        {
+          "id": "B",
+          "text": "Debe tramitar necesariamente la solicitud como declaración de lesividad."
+        },
+        {
+          "id": "C",
+          "text": "Debe desestimar la solicitud mediante una resolución sobre el fondo."
+        },
+        {
+          "id": "D",
+          "text": "Puede inadmitir motivadamente la solicitud sin recabar dictamen del Consejo de Estado."
+        }
+      ],
+      "correct": "D",
+      "explanation": "La falta de fundamento en una causa de nulidad del artículo 47.1 permite inadmitir motivadamente, sin dictamen consultivo. No se exige decidir sobre el fondo ni iniciar una declaración de lesividad."
+    },
+    {
+      "revision": 1,
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Invalidez y revisión",
+      "priority": "A",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003-I D+3",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19",
+      "origin": "generated",
+      "id": "provisional:S-003-I-D3-Q06",
+      "article": "107.2",
+      "statement": "¿Cuál de las siguientes afirmaciones sobre la declaración de lesividad es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No es susceptible de recurso autónomo, sin perjuicio de su examen en el correspondiente proceso judicial."
+        },
+        {
+          "id": "B",
+          "text": "Anula directamente el acto favorable al interesado."
+        },
+        {
+          "id": "C",
+          "text": "Es susceptible de recurso potestativo de reposición en todo caso."
+        },
+        {
+          "id": "D",
+          "text": "Puede adoptarse sin dar audiencia a quienes aparezcan como interesados en el acto."
+        }
+      ],
+      "correct": "A",
+      "explanation": "La declaración de lesividad no es recurrible por sí misma, aunque el juez puede examinarla como presupuesto de admisibilidad de la acción. Requiere audiencia previa y no anula directamente el acto."
     }
   ],
   "visuals": [
