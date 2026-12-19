@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 61,
-  "message": "08B: organización de la AGE, fichas y materiales S-003.4",
+  "revision": 62,
+  "message": "08B: conciliación del repaso de organización de la AGE S-003.4 D+1.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -16070,6 +16070,150 @@
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
       "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "provisional:S-003.4-D1-P03",
+      "revision": 1,
+      "statement": "Entre los siguientes cargos de la AGE, ¿cuál admite expresamente el nombramiento de personas que hayan perdido la condición de funcionario de carrera A1 como consecuencia de su jubilación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secretario General Técnico."
+        },
+        {
+          "id": "B",
+          "text": "Subsecretario."
+        },
+        {
+          "id": "C",
+          "text": "Subdirector General."
+        },
+        {
+          "id": "D",
+          "text": "Subdelegado del Gobierno."
+        }
+      ],
+      "correct": "B",
+      "article": "63.3",
+      "explanation": "El supuesto de jubilación está expresamente previsto para los subsecretarios y también para los directores generales (art. 66.2). No se extiende por analogía a los restantes cargos.",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.4-D1-P04",
+      "revision": 1,
+      "statement": "¿Cómo se crea un órgano ministerial de nivel inferior a Subdirección General?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mediante Real Decreto del Presidente del Gobierno."
+        },
+        {
+          "id": "B",
+          "text": "Mediante modificación de la RPT en todos los casos."
+        },
+        {
+          "id": "C",
+          "text": "Mediante Real Decreto del Consejo de Ministros."
+        },
+        {
+          "id": "D",
+          "text": "Mediante orden del Ministro respectivo, previa autorización ministerial exigida legalmente."
+        }
+      ],
+      "correct": "D",
+      "article": "59.2",
+      "explanation": "Mediante orden del ministro respectivo, con autorización previa del ministro indicado en el art. 59.2 (Hacienda y Administraciones Públicas en la denominación literal). Las unidades sin condición de órgano se crean mediante RPT (art. 59.3).",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.4-D1-P07",
+      "revision": 1,
+      "statement": "El Delegado del Gobierno ejerce competencias estatales en materia de seguridad ciudadana. ¿De quién depende orgánicamente y funcionalmente, en este caso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Del Ministerio del Interior, tanto orgánica como funcionalmente."
+        },
+        {
+          "id": "B",
+          "text": "Del Ministerio competente en política territorial y del Presidente del Gobierno, respectivamente."
+        },
+        {
+          "id": "C",
+          "text": "Del Presidente del Gobierno y del Ministerio del Interior, respectivamente."
+        },
+        {
+          "id": "D",
+          "text": "Del Presidente de la comunidad autónoma y del Ministerio del Interior, respectivamente."
+        }
+      ],
+      "correct": "C",
+      "article": "72.3 y 73.3",
+      "explanation": "La dependencia orgánica del titular es del presidente del Gobierno. La funcional corresponde al ministerio competente por materia; en seguridad ciudadana, Interior.",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.4-D1-P10",
+      "revision": 1,
+      "statement": "En una comunidad autónoma pluriprovincial, el Delegado del Gobierno está ausente y no ha designado a ningún Subdelegado para suplirlo. ¿Quién lo sustituye?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Secretario General de la Delegación."
+        },
+        {
+          "id": "B",
+          "text": "El Subdelegado de la provincia con mayor población."
+        },
+        {
+          "id": "C",
+          "text": "El Subdelegado de mayor antigüedad."
+        },
+        {
+          "id": "D",
+          "text": "El Subdelegado de la provincia donde radica la sede de la Delegación."
+        }
+      ],
+      "correct": "D",
+      "article": "72.5",
+      "explanation": "Primero suple el subdelegado designado; en defecto de designación, el de la provincia sede de la Delegación. En una comunidad uniprovincial sin subdelegado, corresponde al secretario general.",
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": null,
+      "sourceSession": "S-003.4 D+1",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-19"
     }
   ],
   "visuals": [
