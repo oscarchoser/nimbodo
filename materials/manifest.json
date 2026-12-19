@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 65,
-  "message": "08B: conciliación de selección de test acumulativo S-003.6-T",
+  "revision": 66,
+  "message": "08B: conciliación S-003.6-P y rectificación de competencia en transferencias",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2976,12 +2976,12 @@
     },
     {
       "id": "provisional:S-002.1/ministros",
-      "revision": 5,
+      "revision": 6,
       "front": "¿Dentro de qué ámbito presupuestario pueden los ministros autorizar ordinariamente transferencias de crédito en el presupuesto del Estado?",
-      "back": "Mismo programa o programas del mismo servicio.",
+      "back": "Mismo programa, aunque cambie el servicio dentro del departamento, o programas distintos del mismo servicio. Informe previo favorable de Intervención Delegada y restantes requisitos legales.",
       "law": "Ley 47/2003",
       "article": "63.1.a",
-      "explanation": "Límite estructural: mismo programa o programas del mismo servicio. Informe previo favorable de Intervención Delegada y restantes límites del art. 63.1.a. El informe es requisito de control, distinto de la autorización; también se exige en el ejercicio de competencias de generación del art. 63.1.b. Entre servicios distintos del mismo ministerio, la autorización corresponde ordinariamente a Hacienda (art. 62.1.a), si no existe competencia excepcional.",
+      "explanation": "Son dos ámbitos alternativos del art. 63.1.a. Solo si cambian tanto programa como servicio queda fuera de esta competencia por razón de estructura; entonces rige la competencia residual de Hacienda (art. 62.1.a), salvo especialidad. Comprobar restricciones del art. 52, límites de personal y créditos del art. 43.2. El informe previo favorable de Intervención Delegada se exige también en las generaciones del art. 63.1.b.",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
@@ -2989,10 +2989,13 @@
       "sourceSession": "S-002.1",
       "mnemonic": "MISMO",
       "answerList": [
-        "Mismo programa.",
+        "Créditos del mismo programa, aunque cambie el servicio dentro del departamento.",
         "Programas del mismo servicio."
       ],
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-20"
     },
     {
       "id": "provisional:S-002.1/creditos-nuevos",
@@ -4107,18 +4110,21 @@
     },
     {
       "id": "provisional:S-003.1/B07",
-      "revision": 2,
+      "revision": 3,
       "front": "En el presupuesto del Estado, ¿en qué supuestos exige el artículo 55.2 de la LGP tramitar un proyecto de ley para autorizar créditos extraordinarios o suplementos de crédito?",
       "back": "Obligaciones anteriores sin anulación en origen financiadas con Fondo o baja; obligaciones corrientes financiadas mediante baja en otros créditos; operaciones financieras.",
       "article": "55.2.a–c",
-      "explanation": "No convertir esta enumeración en una regla residual absoluta.",
+      "explanation": "Para obligaciones corrientes no financieras financiadas con baja en otros créditos no financieros, procede la vía legislativa: informe DGP y dictamen del Consejo de Estado, propuesta de Hacienda al Consejo de Ministros y remisión del proyecto de ley a Cortes. La baja de financiación no es por sí misma una transferencia del art. 52. No convertir la enumeración del art. 55.2 en una regla residual absoluta.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "sourceSession": "S-003.1",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-20"
     },
     {
       "id": "provisional:S-003.1/B08",
@@ -4197,18 +4203,21 @@
     },
     {
       "id": "provisional:S-003.1/B13",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cómo se computan los límites de autorización de créditos extraordinarios y suplementos de crédito en organismos autónomos y Seguridad Social? ¿Qué financiación se excluye del cómputo?",
-      "back": "Acumulación durante el ejercicio. En OA, cómputo independiente según grupos del art. 56.4. No computan las modificaciones financiadas mediante incremento de aportación estatal.",
+      "back": "OA: límites sobre el crédito inicial del capítulo; SS: sobre el presupuesto inicial total de gastos de la entidad. Acumular las modificaciones computables del ejercicio y excluir las financiadas con incremento de aportación estatal.",
       "article": "56.4 y 57.3",
-      "explanation": "Exclusión del cálculo competencial, no exención de autorización.",
+      "explanation": "En OA, cómputo independiente según se trate de gastos de personal, créditos del art. 44.2 o los restantes gastos. La exclusión afecta al cálculo de los límites competenciales, no exime de autorización. No confundir generación anticipada del art. 53.3 con la financiación de extraordinarios y suplementos de los arts. 56.2 y 57.2.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "sourceSession": "S-003.1",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-20"
     },
     {
       "id": "provisional:S-003.1/B14",
@@ -4859,13 +4868,16 @@
       "sourceSession": "S-003-I",
       "referenceStatus": "provisional",
       "id": "provisional:S-003-I-TAR05",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué requisitos y límites temporales tiene la revisión de oficio de un acto administrativo nulo de pleno derecho?",
       "back": "Causa 47.1, acto que agota vía administrativa o no recurrido en plazo, dictamen previo favorable del Consejo de Estado u órgano equivalente. Inicio de oficio o a solicitud, sin plazo fijo con límites del 110.",
       "article": "106.1 y 110",
-      "explanation": "LPAC 106.1 y 110.",
+      "explanation": "El dictamen debe ser previo y favorable; uno desfavorable impide declarar la nulidad mediante esta vía. El inicio no está sometido a un plazo fijo, sin perjuicio de los límites del art. 110; el procedimiento sí está sujeto al plazo del art. 106.5.",
       "trainingStatus": "taught",
-      "mnemonic": "Consejo · juez · retirar · corregir / Infinito–6"
+      "mnemonic": "Consejo · juez · retirar · corregir / Infinito–6",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-20"
     },
     {
       "block": "III",
@@ -9956,8 +9968,8 @@
     },
     {
       "id": "provisional:S-002.1-final-P11",
-      "revision": 1,
-      "statement": "Se pretende realizar una transferencia permitida entre programas de distintos servicios de una misma sección ministerial. ¿A quién corresponde ordinariamente autorizarla?",
+      "revision": 2,
+      "statement": "Se pretende realizar una transferencia permitida entre créditos de programas distintos y servicios distintos de una misma sección ministerial, sin especialidades. ¿A quién corresponde ordinariamente autorizarla?",
       "options": [
         {
           "id": "A",
@@ -9982,10 +9994,13 @@
       "origin": "generated",
       "law": "Ley 47/2003",
       "article": "62.1.a y 63.1.a",
-      "explanation": "Competencia residual de Hacienda.",
+      "explanation": "Hacienda ejerce la competencia residual: cambian tanto el programa como el servicio. Si solo cambiara el servicio, manteniéndose el programa dentro del departamento, podría autorizar el titular ministerial, con informe previo favorable de Intervención Delegada y restantes requisitos del art. 63.1.a.",
       "referenceStatus": "provisional",
       "priority": "A",
-      "sourceSession": "S-002.1"
+      "sourceSession": "S-002.1",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-20"
     },
     {
       "id": "provisional:S-002.1-final-P13",
