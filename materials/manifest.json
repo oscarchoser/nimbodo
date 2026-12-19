@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 62,
-  "message": "08B: conciliación del repaso de organización de la AGE S-003.4 D+1.",
+  "revision": 63,
+  "message": "08B: repaso de políticas públicas — S-001.5 D+15 y S-002.5 D+3 (19/12/2026)",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -16214,6 +16214,114 @@
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
       "verifiedDate": "2026-12-19"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19",
+      "sourceSession": "S-002.5 D+3",
+      "id": "provisional:S-002.5-D3-Q01",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "20.1.b",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "statement": "Una entidad trata exclusivamente en archivos manuales datos personales facilitados por un cliente para ejecutar un contrato. ¿Concurre el requisito relativo al medio de tratamiento necesario para ejercer el derecho a la portabilidad de esos datos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, porque existe un contrato."
+        },
+        {
+          "id": "B",
+          "text": "No, porque el tratamiento debe efectuarse por medios automatizados."
+        },
+        {
+          "id": "C",
+          "text": "Sí, si el cliente presta además su consentimiento."
+        },
+        {
+          "id": "D",
+          "text": "Sí, siempre que los datos estén ordenados alfabéticamente."
+        }
+      ],
+      "correct": "B",
+      "explanation": "La base contractual no basta: la portabilidad exige también que el tratamiento sea automatizado. Un archivo exclusivamente manual no cumple esta segunda condición."
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19",
+      "sourceSession": "S-002.5 D+3",
+      "id": "provisional:S-002.5-D3-Q04",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "22.2.b",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "statement": "¿Puede una norma nacional autorizar decisiones exclusivamente automatizadas que produzcan efectos jurídicos para el interesado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, únicamente pueden autorizarse mediante normas de la Unión Europea."
+        },
+        {
+          "id": "B",
+          "text": "No, salvo que también exista consentimiento explícito."
+        },
+        {
+          "id": "C",
+          "text": "Sí, cuando resulte aplicable al responsable y establezca garantías adecuadas."
+        },
+        {
+          "id": "D",
+          "text": "Sí, sin necesidad de establecer garantías adicionales."
+        }
+      ],
+      "correct": "C",
+      "explanation": "La excepción normativa puede proceder tanto del Derecho de la UE como del de un Estado miembro, si se aplica al responsable y protege adecuadamente los derechos, libertades e intereses legítimos de la persona afectada."
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "priority": "B",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19",
+      "sourceSession": "S-002.5 D+3",
+      "id": "provisional:S-002.5-D3-Q09",
+      "unit": "Igualdad",
+      "law": "LO 3/2007",
+      "article": "17 y 64",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115",
+      "statement": "¿Qué diferencia existe entre el Plan Estratégico de Igualdad de Oportunidades y el Plan de Igualdad de la AGE del artículo 64 de la LO 3/2007?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ambos deben aprobarse anualmente."
+        },
+        {
+          "id": "B",
+          "text": "Ambos deben aprobarse al inicio de cada legislatura."
+        },
+        {
+          "id": "C",
+          "text": "El Plan Estratégico lo aprueban las Cortes Generales y el de la AGE, el Gobierno."
+        },
+        {
+          "id": "D",
+          "text": "El Gobierno aprueba periódicamente el Plan Estratégico y al inicio de cada legislatura el Plan de Igualdad de la AGE."
+        }
+      ],
+      "correct": "D",
+      "explanation": "Ambos los aprueba el Gobierno. El Plan Estratégico se aprueba periódicamente sin intervalo legal fijado en el art. 17; el Plan de Igualdad de la AGE se aprueba al inicio de cada legislatura y su cumplimiento se evalúa anualmente por el Consejo de Ministros."
     }
   ],
   "visuals": [
