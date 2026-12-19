@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 64,
-  "message": "08B: conciliación de repaso de invalidez y revisión",
+  "revision": 65,
+  "message": "08B: conciliación de selección de test acumulativo S-003.6-T",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -16430,6 +16430,258 @@
       ],
       "correct": "A",
       "explanation": "La declaración de lesividad no es recurrible por sí misma, aunque el juez puede examinarla como presupuesto de admisibilidad de la acción. Requiere audiencia previa y no anula directamente el acto."
+    },
+    {
+      "id": "provisional:S-003.6-T/P04",
+      "revision": 1,
+      "block": "II",
+      "unit": "Protección de datos",
+      "law": "RGPD",
+      "article": "20.1–2",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "priority": "A",
+      "statement": "Una empresa trata de forma automatizada datos personales facilitados por un cliente para ejecutar un contrato. El cliente quiere trasladarlos directamente a otro responsable. ¿Qué derecho puede ejercer, si resulta técnicamente posible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exclusivamente el derecho de acceso."
+        },
+        {
+          "id": "B",
+          "text": "El derecho de oposición, que obliga a comunicar los datos al nuevo responsable."
+        },
+        {
+          "id": "C",
+          "text": "El derecho a la portabilidad de los datos."
+        },
+        {
+          "id": "D",
+          "text": "El derecho de supresión, que comprende necesariamente la transmisión a otro responsable."
+        }
+      ],
+      "correct": "C",
+      "explanation": "La portabilidad requiere consentimiento o contrato y tratamiento automatizado. Permite la transmisión directa entre responsables cuando sea técnicamente viable, sin perjuicio de los derechos de terceros.",
+      "origin": "generated",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003.6-T",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.6-T/P06",
+      "revision": 1,
+      "block": "III",
+      "unit": "Invalidez y revisión",
+      "law": "Ley 39/2015",
+      "article": "47.1.b y 52.3",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "priority": "A",
+      "statement": "Un acto administrativo incurre en un vicio de incompetencia jerárquica que no determina su nulidad de pleno derecho. ¿Cuál de las siguientes actuaciones es jurídicamente posible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Convalidarlo por el órgano competente cuando sea superior jerárquico del que dictó el acto."
+        },
+        {
+          "id": "B",
+          "text": "Rectificarlo como si se tratara de un error aritmético."
+        },
+        {
+          "id": "C",
+          "text": "Convalidarlo exclusivamente mediante dictamen favorable del Consejo de Estado."
+        },
+        {
+          "id": "D",
+          "text": "Declarar que la incompetencia jerárquica constituye siempre nulidad de pleno derecho."
+        }
+      ],
+      "correct": "A",
+      "explanation": "La convalidación subsana vicios de anulabilidad. En caso de incompetencia no determinante de nulidad, la realiza el órgano competente si es superior jerárquico de quien dictó el acto.",
+      "origin": "generated",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003.6-T",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.6-T/P13",
+      "revision": 1,
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "article": "74",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "priority": "B",
+      "statement": "En una comunidad autónoma pluriprovincial, ¿quién nombra al subdelegado del Gobierno y mediante qué procedimiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Ministros, mediante real decreto."
+        },
+        {
+          "id": "B",
+          "text": "El ministro del Interior, mediante concurso específico."
+        },
+        {
+          "id": "C",
+          "text": "El presidente del Gobierno, mediante real decreto."
+        },
+        {
+          "id": "D",
+          "text": "El delegado del Gobierno, mediante libre designación entre funcionarios de carrera que reúnan los requisitos legales."
+        }
+      ],
+      "correct": "D",
+      "explanation": "El delegado del Gobierno nombra por libre designación entre funcionarios de carrera A1 del Estado, comunidades autónomas o entidades locales.",
+      "origin": "generated",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003.6-T",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.6-T/P14",
+      "revision": 1,
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "law": "Ley 47/2003",
+      "article": "50.1",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "priority": "A",
+      "statement": "Un ministerio desea financiar una nueva campaña institucional decidida discrecionalmente, para la que no tiene crédito adecuado. Aunque considere urgente realizarla, ¿puede utilizar el Fondo de Contingencia para financiarla?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, dado el carácter discrecional de la actuación."
+        },
+        {
+          "id": "B",
+          "text": "Sí, siempre que la campaña se realice antes de finalizar el ejercicio."
+        },
+        {
+          "id": "C",
+          "text": "Sí, mediante un crédito extraordinario autorizado por Hacienda."
+        },
+        {
+          "id": "D",
+          "text": "Sí, si el importe no supera el 2 % de los gastos no financieros."
+        }
+      ],
+      "correct": "A",
+      "explanation": "Una necesidad inaplazable debe ser además no discrecional para poder financiarse con el Fondo. La urgencia por sí sola no elimina la prohibición de sufragar decisiones discrecionales sin cobertura presupuestaria.",
+      "origin": "generated",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003.6-T",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.6-T/P16",
+      "revision": 1,
+      "block": "II",
+      "unit": "Igualdad",
+      "law": "LO 3/2007",
+      "article": "8",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115",
+      "priority": "B",
+      "statement": "Una trabajadora recibe un trato desfavorable directamente relacionado con su embarazo. A efectos de la legislación de igualdad efectiva, constituye:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discriminación indirecta por razón de sexo."
+        },
+        {
+          "id": "B",
+          "text": "Una diferencia de trato que solo es discriminatoria si existe intención acreditada de perjudicarla."
+        },
+        {
+          "id": "C",
+          "text": "Discriminación directa por razón de sexo."
+        },
+        {
+          "id": "D",
+          "text": "Una discriminación exclusivamente vinculada a su situación familiar."
+        }
+      ],
+      "correct": "C",
+      "explanation": "El trato desfavorable por embarazo o maternidad es discriminación directa por razón de sexo, sin necesidad de acreditar intención de perjudicar.",
+      "origin": "generated",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003.6-T",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.6-T/P26",
+      "revision": 1,
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "law": "Ley 47/2003",
+      "article": "55.2.b",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "priority": "A",
+      "statement": "El Estado necesita un suplemento de crédito para atender una obligación no financiera del ejercicio corriente. No cabe utilizar las restantes figuras de modificación y se financiará mediante baja en otros créditos no financieros, sin recurrir al Fondo de Contingencia. ¿Qué procedimiento corresponde?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tramitar un proyecto de ley para su remisión a las Cortes Generales."
+        },
+        {
+          "id": "B",
+          "text": "Autorizarlo directamente por el Consejo de Ministros."
+        },
+        {
+          "id": "C",
+          "text": "Autorizarlo directamente por el ministro de Hacienda."
+        },
+        {
+          "id": "D",
+          "text": "Autorizarlo por el ministro gestor previo informe favorable de la Intervención Delegada."
+        }
+      ],
+      "correct": "A",
+      "explanation": "Hacienda propone al Consejo de Ministros remitir un proyecto de ley a las Cortes, previo informe de la DGP y dictamen del Consejo de Estado. La autorización gubernamental del art. 55.3 corresponde al supuesto financiado con Fondo de Contingencia.",
+      "origin": "generated",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003.6-T",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "provisional:S-003.6-T/P30",
+      "revision": 1,
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "law": "Ley 47/2003",
+      "article": "56.3–4",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "priority": "A",
+      "statement": "Un organismo autónomo tiene un capítulo de gastos corrientes en bienes y servicios con una dotación inicial de 4.000.000 de euros. Durante el ejercicio ha autorizado suplementos computables por 250.000 euros en ese capítulo. Necesita ahora otro de 200.000 euros financiado con remanente de tesorería no aplicado del ejercicio anterior. No hay incremento de aportación estatal ni otras circunstancias especiales. ¿Quién debe autorizarlo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El ministro de Hacienda."
+        },
+        {
+          "id": "B",
+          "text": "El presidente o director del organismo autónomo."
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Ministros."
+        },
+        {
+          "id": "D",
+          "text": "El ministro del departamento de adscripción."
+        }
+      ],
+      "correct": "A",
+      "explanation": "Se acumulan 450.000 €, el 11,25 % del crédito inicial del capítulo. Aunque no rebasa 500.000 €, supera el 10 % del director. Hacienda puede autorizarlo al quedar por debajo del 20 % y no exceder 1.000.000 €.",
+      "origin": "generated",
+      "referenceStatus": "provisional",
+      "sourceSession": "S-003.6-T",
+      "validity": "verified",
+      "verifiedDate": "2026-12-19"
     }
   ],
   "visuals": [
