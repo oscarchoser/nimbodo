@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 67,
-  "message": "08B: conciliación de preguntas generales S-003.4 D+3",
+  "revision": 68,
+  "message": "08B: integración de materiales generales sobre fases de ejecución del gasto",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2517,7 +2517,7 @@
     },
     {
       "id": "provisional:D-002/RC-A-D-OK",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Cuál es la secuencia ordinaria de documentos contables en la ejecución del gasto de un contrato del Estado?",
       "back": "RC, A, D, OK",
       "explanation": "LGP 73, reglas 77–78: reserva, aprobación, compromiso, obligación/propuesta de pago",
@@ -2534,7 +2534,7 @@
         "D",
         "OK"
       ],
-      "trainingStatus": "pending"
+      "trainingStatus": "taught"
     },
     {
       "id": "provisional:D-002/pago",
@@ -5121,6 +5121,211 @@
       "article": "80",
       "explanation": "Alcance normativo introductorio; la norma especial y su normativa de desarrollo prevalecen.",
       "trainingStatus": "taught"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B01",
+      "revision": 1,
+      "front": "¿Qué operación inicia la ejecución del gasto?",
+      "back": "La aprobación del gasto.",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "73.2",
+      "explanation": "el RC es una operación de gestión del crédito, no una fase jurídica del art. 73.",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B02",
+      "revision": 1,
+      "front": "Enumera las cinco fases del gasto.",
+      "back": "Aprobación, compromiso, reconocimiento de la obligación, ordenación del pago y pago material.",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "73.1",
+      "explanation": "la propuesta de pago no constituye una fase adicional de esta enumeración.",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21",
+      "answerList": [
+        "Aprobación",
+        "Compromiso",
+        "Reconocimiento de la obligación",
+        "Ordenación del pago",
+        "Pago material"
+      ]
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B03",
+      "revision": 1,
+      "front": "¿Qué distingue aprobación y compromiso?",
+      "back": "El compromiso vincula jurídicamente con terceros; la aprobación no produce esa vinculación.",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "73.2–3",
+      "explanation": "art. 73.2–3 LGP.",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B04",
+      "revision": 1,
+      "front": "¿Qué se acredita antes de reconocer una obligación?",
+      "back": "Documentalmente, la realización de la prestación o el derecho del acreedor, conforme al gasto aprobado y comprometido.",
+      "priority": "A",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "73.4; regla 23.2",
+      "explanation": "art. 73.4 LGP; regla 23.2. Instrucción de operatoria contable del gasto del Estado (AGE).",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B05",
+      "revision": 1,
+      "front": "¿Qué operaciones recoge un OK?",
+      "back": "Reconocimiento de la obligación y propuesta de pago, no ordenación ni pago material.",
+      "priority": "A",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "73.4; regla 23",
+      "explanation": "Regla 23.4: en operaciones específicas de Deuda Pública pueden expedirse O y K por separado.",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B06",
+      "revision": 1,
+      "front": "Diferencia AD y ADOK.",
+      "back": "AD acumula aprobación y compromiso. ADOK añade reconocimiento y propuesta de pago.",
+      "priority": "A",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "73.7; regla 24",
+      "explanation": "acumular fases no elimina los requisitos ni implica pago material. Instrucción de operatoria contable del gasto del Estado (AGE).",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B07",
+      "revision": 1,
+      "front": "Diferencia RC negativo y baja por anulación.",
+      "back": "RC negativo anula o reduce una retención; la baja por anulación minora el crédito presupuestario.",
+      "priority": "A",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "51; regla 18",
+      "explanation": "regla 18; art. 51 LGP. Instrucción de operatoria contable del gasto del Estado (AGE).",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B08",
+      "revision": 1,
+      "front": "¿Quién gestiona el gasto en Estado, OOAA y SS?",
+      "back": "Estado: ministros y titulares de órganos con dotación diferenciada; solicitan el pago al ordenador general estatal. OOAA y entidades con presupuesto limitativo: presidentes o directores; competencia de pago propia. Entidades gestoras y servicios comunes SS: directores; solicitan el pago al ordenador general de la SS.",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "74.1–3",
+      "explanation": "Abarca aprobación, compromiso y reconocimiento de obligaciones, con las salvedades legales y distribución de competencias. competencias legalmente reservadas al Consejo de Ministros y distribución competencial aplicable.",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B09",
+      "revision": 1,
+      "front": "¿Quiénes son los ordenadores generales de pagos?",
+      "back": "Director General del Tesoro y Política Financiera para el Estado; Director General de la Tesorería General de la Seguridad Social para su ámbito.",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "75.1–2",
+      "explanation": "art. 75.1–2 LGP.",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B10",
+      "revision": 1,
+      "front": "¿Cómo se desconcentran las competencias del art. 74?",
+      "back": "Real decreto acordado en Consejo de Ministros.",
+      "priority": "B",
+      "law": "Ley 47/2003",
+      "article": "74.4",
+      "explanation": "distinta de la delegación, que se realiza en los términos reglamentariamente establecidos.",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-B11",
+      "revision": 1,
+      "front": "¿Cuándo necesitan autorización del Consejo de Ministros los convenios y contratos-programa del art. 74.5?",
+      "back": "Cuando el gasto sea superior a 12 millones de euros. La autorización implica aprobación del gasto.",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "74.5",
+      "explanation": "Excepción: convenios que formalizan compromisos financieros de créditos gestionados por comunidades autónomas conforme al art. 86 LGP.",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-21"
     }
   ],
   "questions": [
@@ -16769,6 +16974,366 @@
       "correct": "D",
       "article": "59.1",
       "explanation": "El ministro interesado inicia y el ministro de Hacienda y Administraciones Públicas (denominación literal del precepto) propone. La creación se aprueba por real decreto del Consejo de Ministros."
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T01",
+      "revision": 1,
+      "statement": "Conforme al artículo 73 de la LGP, ¿qué acto inicia el procedimiento de ejecución del gasto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La certificación de existencia de crédito."
+        },
+        {
+          "id": "B",
+          "text": "La aprobación del gasto."
+        },
+        {
+          "id": "C",
+          "text": "El compromiso del gasto."
+        },
+        {
+          "id": "D",
+          "text": "La retención de crédito."
+        }
+      ],
+      "correct": "B",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "73.2",
+      "explanation": "La aprobación inicia el procedimiento; la retención de crédito es una operación previa de gestión del crédito.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T02",
+      "revision": 1,
+      "statement": "Se contabiliza un documento OK correspondiente a una prestación correctamente realizada. ¿Qué efecto produce?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reconoce la obligación y ordena el pago."
+        },
+        {
+          "id": "B",
+          "text": "Compromete el gasto y reconoce la obligación."
+        },
+        {
+          "id": "C",
+          "text": "Reconoce la obligación y efectúa su pago."
+        },
+        {
+          "id": "D",
+          "text": "Reconoce la obligación e incorpora la propuesta de pago."
+        }
+      ],
+      "correct": "D",
+      "priority": "A",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "73.4; regla 23",
+      "explanation": "El OK reconoce la obligación e incorpora la propuesta de pago; no ordena ni materializa el pago. Ámbito contable de la AGE.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T04",
+      "revision": 1,
+      "statement": "Una unidad dispone de 120.000 € de crédito. Se han comprometido 90.000 €, reconocido obligaciones por 60.000 € y pagado 40.000 €. Sin otras operaciones, ¿qué saldos resultan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Disponible 30.000 €; pendiente de reconocer 20.000 €; reconocido pendiente de pago 30.000 €."
+        },
+        {
+          "id": "B",
+          "text": "Disponible 60.000 €; pendiente de reconocer 30.000 €; reconocido pendiente de pago 20.000 €."
+        },
+        {
+          "id": "C",
+          "text": "Disponible 30.000 €; pendiente de reconocer 30.000 €; reconocido pendiente de pago 20.000 €."
+        },
+        {
+          "id": "D",
+          "text": "Disponible 30.000 €; pendiente de reconocer 50.000 €; reconocido pendiente de pago 20.000 €."
+        }
+      ],
+      "correct": "C",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "73",
+      "explanation": "Disponible: 120.000 − 90.000 = 30.000; comprometido sin reconocer: 90.000 − 60.000 = 30.000; reconocido sin pagar: 60.000 − 40.000 = 20.000.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T06",
+      "revision": 1,
+      "statement": "Un departamento ministerial pretende suscribir un convenio ordinario del que deriva un gasto de exactamente 12 millones de euros. Según el artículo 74.5 LGP:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe autorizarlo el Consejo de Ministros por alcanzar el límite legal."
+        },
+        {
+          "id": "B",
+          "text": "No requiere autorización del Consejo de Ministros por razón de esa cuantía conforme a dicho precepto."
+        },
+        {
+          "id": "C",
+          "text": "Debe autorizarlo el ministro de Hacienda por alcanzar el límite legal."
+        },
+        {
+          "id": "D",
+          "text": "Debe autorizarlo el Consejo de Ministros únicamente si el gasto es plurianual."
+        }
+      ],
+      "correct": "B",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "74.5",
+      "explanation": "El umbral del art. 74.5 es estrictamente superior a 12 millones; exactamente 12 millones no lo supera.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T07",
+      "revision": 1,
+      "statement": "¿Cuál es el efecto de contabilizar un ADOK?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ejecutar todas las fases de gestión del gasto."
+        },
+        {
+          "id": "B",
+          "text": "Acumular aprobación y compromiso, dejando pendiente el reconocimiento."
+        },
+        {
+          "id": "C",
+          "text": "Reconocer la obligación y ordenar su pago en un acto."
+        },
+        {
+          "id": "D",
+          "text": "Acumular aprobación, compromiso y reconocimiento, incorporando la propuesta de pago."
+        }
+      ],
+      "correct": "D",
+      "priority": "A",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "73.7; regla 24",
+      "explanation": "El ADOK reúne aprobación, compromiso y reconocimiento con la propuesta de pago; no ejecuta el pago. Ámbito contable de la AGE.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T08",
+      "revision": 1,
+      "statement": "¿Qué instrumento exige el art. 74.4 LGP para desconcentrar las competencias de gestión del gasto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real decreto acordado en Consejo de Ministros."
+        },
+        {
+          "id": "B",
+          "text": "Orden ministerial del departamento competente."
+        },
+        {
+          "id": "C",
+          "text": "Resolución del titular del órgano gestor."
+        },
+        {
+          "id": "D",
+          "text": "Acuerdo de delegación de competencias."
+        }
+      ],
+      "correct": "A",
+      "priority": "B",
+      "law": "Ley 47/2003",
+      "article": "74.4",
+      "explanation": "La desconcentración requiere real decreto acordado en Consejo de Ministros; la delegación es distinta.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T11",
+      "revision": 1,
+      "statement": "¿Qué debe acreditarse documentalmente antes del reconocimiento ordinario de una obligación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La realización de la prestación o el derecho del acreedor, conforme al gasto aprobado y comprometido."
+        },
+        {
+          "id": "B",
+          "text": "La existencia de crédito y la emisión de la orden de pago."
+        },
+        {
+          "id": "C",
+          "text": "La realización del pago material y la recepción de fondos."
+        },
+        {
+          "id": "D",
+          "text": "La existencia de liquidez suficiente y la aprobación."
+        }
+      ],
+      "correct": "A",
+      "priority": "A",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "73.4; regla 23.2",
+      "explanation": "La prestación o el derecho del acreedor debe acreditarse documentalmente antes de reconocer, conforme a lo aprobado y comprometido. Ámbito contable de la AGE.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T12",
+      "revision": 1,
+      "statement": "¿Qué efecto tiene la autorización del Consejo de Ministros de un convenio sujeto al art. 74.5 LGP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Implica el compromiso y reconocimiento de la obligación."
+        },
+        {
+          "id": "B",
+          "text": "Implica la aprobación del gasto derivado del convenio."
+        },
+        {
+          "id": "C",
+          "text": "Implica la ordenación de los pagos previstos."
+        },
+        {
+          "id": "D",
+          "text": "Permite prescindir de tramitar el expediente previamente."
+        }
+      ],
+      "correct": "B",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "74.5",
+      "explanation": "Autorizar el convenio implica aprobar el gasto; el expediente se tramita previamente.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T13",
+      "revision": 1,
+      "statement": "¿Qué diferencia existe entre un RC negativo y una baja por anulación del crédito?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El primero puede recuperar disponibilidad sin alterar la dotación; la segunda reduce la dotación presupuestaria."
+        },
+        {
+          "id": "B",
+          "text": "Ambos reducen la dotación, pero el RC negativo únicamente afecta a créditos retenidos."
+        },
+        {
+          "id": "C",
+          "text": "El primero modifica la dotación; la segunda únicamente reduce el crédito retenido."
+        },
+        {
+          "id": "D",
+          "text": "Ambos recuperan disponibilidad sin modificar la dotación."
+        }
+      ],
+      "correct": "A",
+      "priority": "A",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "51; regla 18",
+      "explanation": "El RC negativo libera la retención de crédito, sin minorar la dotación; la baja por anulación sí minora el crédito. Ámbito contable de la AGE.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-004.1-T16",
+      "revision": 1,
+      "statement": "¿Cuál es la secuencia completa de fases del artículo 73.1 LGP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Retención, aprobación, compromiso, reconocimiento y pago material."
+        },
+        {
+          "id": "B",
+          "text": "Aprobación, compromiso, reconocimiento, propuesta de pago y ordenación."
+        },
+        {
+          "id": "C",
+          "text": "Aprobación, compromiso, reconocimiento, ordenación del pago y pago material."
+        },
+        {
+          "id": "D",
+          "text": "Retención, autorización, compromiso, ordenación del pago y pago material."
+        }
+      ],
+      "correct": "C",
+      "priority": "A",
+      "law": "Ley 47/2003",
+      "article": "73.1",
+      "explanation": "Las cinco fases son aprobación, compromiso, reconocimiento, ordenación y pago material. RC y propuesta no figuran como fases autónomas.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-21"
     }
   ],
   "visuals": [
@@ -21960,6 +22525,296 @@
               "Misiones diplomáticas: ante otros Estados. Representaciones permanentes: ante UE y organizaciones internacionales. Oficinas consulares: funciones consulares.",
               "Embajadores y representantes permanentes: órganos directivos.",
               "Misiones y representaciones permanentes: creación y supresión por RD del Consejo de Ministros."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-004.1-F01",
+      "revision": 1,
+      "title": "Fases del gasto",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "73; reglas 14 y 21–24",
+      "session": "S-004.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-004.1_F01.png",
+      "sourceFilename": "S-004.1_F01.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "sesion": "S-004.1 (prov.)",
+        "titulo": "Fases del gasto",
+        "norma": "Ley 47/2003, art. 73 · Instrucción 1/2/1996, reglas 14 y 21–24",
+        "ficha": "S-004.1-F01 (prov.)",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Antes de ejecutar",
+            "filas": [
+              "RC para gastar: cuando procede, retiene crédito disponible. No es una fase del art. 73."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Las cinco fases",
+            "anchos": [
+              0.43,
+              0.57
+            ],
+            "filas": [
+              [
+                "Fase jurídica",
+                "Finalidad / documento"
+              ],
+              [
+                "1. Aprobación",
+                "Decidir el gasto (A)."
+              ],
+              [
+                "2. Compromiso",
+                "Vincularse con terceros (D)."
+              ],
+              [
+                "3. Reconocimiento",
+                "Declarar obligación exigible (OK)."
+              ],
+              [
+                "4. Ordenación",
+                "Emitir la orden de pago."
+              ],
+              [
+                "5. Pago material",
+                "Hacer efectivo el pago."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "OK = O + K",
+            "filas": [
+              "O: reconocimiento. K: propuesta de pago. La propuesta no es otra fase del art. 73."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Requisito y excepción",
+            "filas": [
+              "Acreditar documentalmente la prestación o el derecho del acreedor antes de reconocer, como regla general.",
+              "O y K separados: operaciones específicas de Deuda Pública."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-004.1-F02",
+      "revision": 1,
+      "title": "Documentos y saldos",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "law": "Ley 47/2003; Orden 1/2/1996",
+      "article": "73.7; reglas 18, 24 y 27",
+      "session": "S-004.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-004.1_F02.png",
+      "sourceFilename": "S-004.1_F02.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "sesion": "S-004.1 (prov.)",
+        "titulo": "Documentos y saldos",
+        "norma": "Ley 47/2003, art. 73.7 · Instrucción 1/2/1996, reglas 18, 24 y 27",
+        "ficha": "S-004.1-F02 (prov.)",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Documentos mixtos",
+            "anchos": [
+              0.23,
+              0.77
+            ],
+            "filas": [
+              [
+                "Documento",
+                "Operaciones"
+              ],
+              [
+                "AD",
+                "Aprobación + compromiso."
+              ],
+              [
+                "ADOK",
+                "Aprobación + compromiso + reconocimiento + propuesta de pago."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Ejemplo de cálculo",
+            "filas": [
+              "Crédito inicial: 150.000 €; comprometido: 90.000 €; reconocido: 60.000 €; pagado: 25.000 €. Sin otras operaciones."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Saldos resultantes",
+            "anchos": [
+              0.68,
+              0.32
+            ],
+            "filas": [
+              [
+                "Saldo",
+                "Importe"
+              ],
+              [
+                "Disponible",
+                "60.000 €"
+              ],
+              [
+                "Comprometido sin reconocer",
+                "30.000 €"
+              ],
+              [
+                "Reconocido sin pagar",
+                "35.000 €"
+              ],
+              [
+                "Pagado",
+                "25.000 €"
+              ]
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "Acumular fases no elimina requisitos ni supone pagar.",
+              "RC negativo libera retención; la baja por anulación reduce la dotación."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-004.1-F03",
+      "revision": 1,
+      "title": "Quién gestiona y paga",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "law": "Ley 47/2003",
+      "article": "74.1–4 y 75.1–2",
+      "session": "S-004.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-004.1_F03.png",
+      "sourceFilename": "S-004.1_F03.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "sesion": "S-004.1 (prov.)",
+        "titulo": "Quién gestiona y paga",
+        "norma": "Ley 47/2003, arts. 74.1–4 y 75.1–2",
+        "ficha": "S-004.1-F03 (prov.)",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Competencias generales",
+            "anchos": [
+              0.29,
+              0.34,
+              0.37
+            ],
+            "filas": [
+              [
+                "Ámbito",
+                "A, D y O",
+                "Pago"
+              ],
+              [
+                "Estado",
+                "Ministros; titulares con dotación diferenciada",
+                "Solicitan al Ordenador General del Estado."
+              ],
+              [
+                "OOAA y entidades con presupuesto limitativo",
+                "Presidentes o directores",
+                "Competencia de pago propia."
+              ],
+              [
+                "Entidades gestoras y servicios comunes SS",
+                "Directores",
+                "Solicitan al Ordenador General de la SS."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Ordenadores generales",
+            "filas": [
+              "Estado: director general del Tesoro y Política Financiera.",
+              "Seguridad Social: director general de la Tesorería General de la Seguridad Social."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Distribución de competencias",
+            "filas": [
+              "Reglas generales, sin perjuicio de competencias reservadas legalmente al Consejo de Ministros.",
+              "El ministro fija límites para secretarios de Estado y subsecretario.",
+              "Desconcentración: real decreto acordado en Consejo de Ministros. Delegación según normativa."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-004.1-F04",
+      "revision": 1,
+      "title": "Convenios y autorización",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "law": "Ley 47/2003",
+      "article": "74.5",
+      "session": "S-004.1",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-004.1_F04.png",
+      "sourceFilename": "S-004.1_F04.png",
+      "sourceInput": {
+        "bloque": "IV",
+        "sesion": "S-004.1 (prov.)",
+        "titulo": "Convenios y autorización",
+        "norma": "Ley 47/2003, art. 74.5",
+        "ficha": "S-004.1-F04 (prov.)",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Umbral",
+            "filas": [
+              "Convenios y contratos-programa: gasto superior a 12 millones de euros: autorización del Consejo de Ministros. Exactamente 12 millones: no por esta regla."
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Orden de tramitación",
+            "filas": [
+              "Expediente previo: obligaciones máximas y anualidades si procede.",
+              "Autorización del Consejo de Ministros si es preceptiva: implica aprobación del gasto.",
+              "Suscripción."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Modificación y resolución",
+            "filas": [
+              "Requieren autorización del Consejo de Ministros las modificaciones de convenios o contratos-programa autorizados que alteren importe global, destino concreto o calendario de amortización/devolución de activos financieros, cuando proceda.",
+              "También la resolución de convenios o contratos-programa cuya suscripción o modificación autorizó."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Excepción",
+            "filas": [
+              "No se exige la autorización por esta regla en convenios que formalizan compromisos financieros de créditos gestionados por comunidades autónomas según art. 86 LGP."
             ]
           }
         ]
