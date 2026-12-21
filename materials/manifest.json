@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 66,
-  "message": "08B: conciliación S-003.6-P y rectificación de competencia en transferencias",
+  "revision": 67,
+  "message": "08B: conciliación de preguntas generales S-003.4 D+3",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -16697,6 +16697,78 @@
       "sourceSession": "S-003.6-T",
       "validity": "verified",
       "verifiedDate": "2026-12-19"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": "B",
+      "sourceSession": "S-003.4 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-21",
+      "id": "provisional:S-003.4-D3-P01",
+      "statement": "¿Qué requisito profesional específico se exige para nombrar a un secretario general de un ministerio, sin perjuicio de los requisitos de idoneidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ser funcionario de carrera del subgrupo A1."
+        },
+        {
+          "id": "B",
+          "text": "Ser funcionario de carrera del subgrupo A1 o A2 con experiencia directiva."
+        },
+        {
+          "id": "C",
+          "text": "Poseer cualificación y experiencia en puestos de responsabilidad en la gestión pública o privada."
+        },
+        {
+          "id": "D",
+          "text": "Poseer experiencia en gestión pública, sin necesidad de pertenecer al subgrupo A1."
+        }
+      ],
+      "correct": "C",
+      "article": "64.3",
+      "explanation": "No se exige pertenecer al subgrupo A1; se requiere cualificación y experiencia de responsabilidad en la gestión pública o privada, además de la idoneidad de la Ley 3/2015."
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": "B",
+      "sourceSession": "S-003.4 D+3",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-21",
+      "id": "provisional:S-003.4-D3-P07",
+      "statement": "Según el artículo 59.1 de la Ley 40/2015, ¿a quién corresponden la iniciativa y la propuesta para crear una Subdirección General?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iniciativa del secretario de Estado y propuesta del ministro interesado."
+        },
+        {
+          "id": "B",
+          "text": "Iniciativa del ministro de Hacienda y Administraciones Públicas y propuesta del ministro interesado."
+        },
+        {
+          "id": "C",
+          "text": "Iniciativa del subsecretario y propuesta del ministro interesado."
+        },
+        {
+          "id": "D",
+          "text": "Iniciativa del ministro interesado y propuesta del ministro de Hacienda y Administraciones Públicas."
+        }
+      ],
+      "correct": "D",
+      "article": "59.1",
+      "explanation": "El ministro interesado inicia y el ministro de Hacienda y Administraciones Públicas (denominación literal del precepto) propone. La creación se aprueba por real decreto del Consejo de Ministros."
     }
   ],
   "visuals": [
