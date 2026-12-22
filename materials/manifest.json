@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 69,
-  "message": "08B: respuestas de tarjetas autosuficientes y coherencia de listas visibles",
+  "revision": 70,
+  "message": "08B: conciliación de repaso de modificaciones presupuestarias; financiación y controles",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -3099,18 +3099,21 @@
     },
     {
       "id": "provisional:S-002.1/SS-contributiva",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Qué requisito específico exige una transferencia que incrementa créditos de acción protectora no contributiva y universal de la Seguridad Social con baja en créditos de modalidad contributiva?",
       "back": "Informe favorable del Ministerio de Hacienda.",
       "law": "Ley 47/2003",
       "article": "63.1 y 63.3.c",
-      "explanation": "Informe, no autorización automática. Es independiente de la restricción de minoración de créditos ampliables de Seguridad Social (art. 52.1.d): como regla general, solo para financiar otros ampliables. Ambos requisitos pueden concurrir. No confundir el informe específico favorable del Ministerio de Hacienda con el informe previo de Intervención Delegada del art. 63.1.",
+      "explanation": "Hacienda emite un informe que debe ser favorable; no sustituye al órgano competente para autorizar. No confundir con los extraordinarios y suplementos de Seguridad Social: informe previo de Hacienda sin exigencia expresa de sentido favorable, salvo mutuas (comunicación posterior). Si se minoran créditos ampliables de Seguridad Social, además rige la restricción general de destinarlos a otros ampliables (art. 52.1.d).",
       "block": "IV",
       "unit": "Transferencias",
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "S-002.1",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-22"
     },
     {
       "block": "III",
@@ -4114,11 +4117,11 @@
     },
     {
       "id": "provisional:S-003.1/B07",
-      "revision": 3,
+      "revision": 4,
       "front": "En el presupuesto del Estado, ¿en qué supuestos exige el artículo 55.2 de la LGP tramitar un proyecto de ley para autorizar créditos extraordinarios o suplementos de crédito?",
       "back": "Obligaciones anteriores sin anulación en origen financiadas con Fondo o baja; obligaciones corrientes financiadas mediante baja en otros créditos; operaciones financieras.",
       "article": "55.2.a–c",
-      "explanation": "Para obligaciones corrientes no financieras financiadas con baja en otros créditos no financieros, procede la vía legislativa: informe DGP y dictamen del Consejo de Estado, propuesta de Hacienda al Consejo de Ministros y remisión del proyecto de ley a Cortes. La baja de financiación no es por sí misma una transferencia del art. 52. No convertir la enumeración del art. 55.2 en una regla residual absoluta.",
+      "explanation": "Ejemplo: suplemento del Estado para un gasto corriente financiado con baja en otros créditos → proyecto de ley, no autorización directa del Consejo de Ministros. Secuencia: informe de la Dirección General de Presupuestos y dictamen del Consejo de Estado; Hacienda propone al Consejo de Ministros remitir el proyecto a las Cortes. Si la obligación corriente se financia con Fondo de Contingencia, lo autoriza el Consejo de Ministros (art. 55.3), en el supuesto no financiero. La baja usada como financiación no equivale por sí misma a una transferencia.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
@@ -4128,7 +4131,7 @@
       "trainingStatus": "taught",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
-      "verifiedDate": "2026-12-20"
+      "verifiedDate": "2026-12-22"
     },
     {
       "id": "provisional:S-003.1/B08",
@@ -4162,18 +4165,21 @@
     },
     {
       "id": "provisional:S-003.1/B10",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cómo se financian los créditos extraordinarios y suplementos de crédito de los organismos autónomos? ¿Qué sucede si debe modificarse el presupuesto de gastos del Estado?",
-      "back": "Remanente de tesorería al cierre anterior no aplicado o mayores ingresos. Si exige modificación estatal, ambas se acuerdan conjuntamente mediante el procedimiento del Estado.",
-      "article": "56.2",
-      "explanation": "",
+      "back": "Solo con remanente de tesorería del ejercicio anterior no aplicado al presupuesto o ingresos superiores a los previstos. Utilizar remanente anterior no exige por sí solo una ley. Si la financiación obliga a modificar el presupuesto de gastos del Estado, ambas modificaciones se acuerdan conjuntamente por el procedimiento estatal.",
+      "article": "56.2 y 56.7",
+      "explanation": "Distinguir la antigüedad del dinero y de la obligación. Si el crédito extraordinario o suplemento atiende obligaciones de ejercicios anteriores cuyo crédito no se anuló en el ejercicio de origen, se tramita un proyecto de ley a Cortes (previo informe de la Dirección General de Presupuestos y dictamen del Consejo de Estado). En los demás casos se aplica la competencia que corresponda, sin perjuicio de la tramitación conjunta con el Estado cuando proceda.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "sourceSession": "S-003.1",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-22"
     },
     {
       "id": "provisional:S-003.1/B11",
@@ -4285,18 +4291,21 @@
     },
     {
       "id": "provisional:S-003.1/B18",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué informe previo se exige para autorizar créditos extraordinarios y suplementos de crédito en la Seguridad Social y qué particularidad tienen las mutuas?",
-      "back": "Como regla general, informe previo preceptivo del Ministerio de Hacienda; el art. 57.2 no exige expresamente que sea favorable. En las mutuas colaboradoras con la Seguridad Social no es preceptivo: una vez autorizada la modificación, se da cuenta a Hacienda.",
+      "back": "Informe previo preceptivo del Ministerio de Hacienda; no se exige expresamente que sea favorable. En las mutuas colaboradoras con la Seguridad Social no es obligatorio el informe previo, pero una vez autorizada la modificación debe darse cuenta a Hacienda.",
       "article": "57.2",
-      "explanation": "Contrastar con informe favorable de Hacienda en transferencias de contributiva a no contributiva y universal, art. 63.",
+      "explanation": "No confundir con el órgano que autoriza (ministro competente o Gobierno según importe acumulado), ni con las transferencias de acción protectora contributiva a no contributiva y universal: estas sí precisan informe favorable de Hacienda (art. 63.1 y 63.3.c).",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "sourceSession": "S-003.1",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-22"
     },
     {
       "id": "provisional:S-003.1/B19",
