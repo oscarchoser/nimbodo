@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 70,
-  "message": "08B: conciliación de repaso de modificaciones presupuestarias; financiación y controles",
+  "revision": 71,
+  "message": "08B: conciliación de recursos administrativos, remisión, cómputo y garantías",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -4354,33 +4354,39 @@
     },
     {
       "id": "provisional:S-003-R-B03",
-      "revision": 2,
+      "revision": 3,
       "front": "Si el órgano que dictó el acto impugnado recibe un recurso de alzada, ¿qué debe hacer y en qué plazo?",
-      "back": "Remitirla en 10 días hábiles con informe y copia completa y ordenada del expediente; el titular es responsable directo.",
-      "article": "121.2 y 30",
-      "explanation": "No añade tiempo al plazo máximo.",
+      "back": "Debe remitir al órgano competente para resolver, en 10 días hábiles: el recurso, su informe y una copia completa y ordenada del expediente. El titular del órgano autor del acto es el responsable directo.",
+      "article": "30.2 y 121.2",
+      "explanation": "El superior necesita tanto el recurso como los antecedentes y el informe del autor. Los diez días de remisión interna no reinician ni amplían automáticamente los tres meses para resolver y notificar la alzada.",
       "law": "Ley 39/2015",
       "block": "III",
       "unit": "Recursos administrativos",
       "priority": "A",
       "sourceSession": "S-003-R",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-22"
     },
     {
       "id": "provisional:S-003-R-B05",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Desde qué momento se computa el plazo máximo para resolver y notificar un recurso de alzada?",
-      "back": "Desde la entrada en el registro electrónico de la Administración u organismo competente para tramitar, no desde la remisión interna al superior.",
-      "article": "21.3.b y 122.2",
-      "explanation": "Diferenciar Administración y órgano.",
+      "back": "Los tres meses para resolver y notificar se cuentan desde la entrada en el registro electrónico de la Administración u organismo competente para tramitar, no desde que el superior recibe internamente el recurso.",
+      "article": "21.3.b, 30.4–5 y 122.2",
+      "explanation": "Ejemplo: entrada en registro el 7 de octubre y recepción interna el 19 de octubre → vencimiento el 7 de enero del año siguiente, si es hábil y no hay suspensión ni ampliación. Alzada: tres meses; reposición: un mes.",
       "law": "Ley 39/2015",
       "block": "III",
       "unit": "Recursos administrativos",
       "priority": "A",
       "sourceSession": "S-003-R",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-22"
     },
     {
       "id": "provisional:S-003-R-B06",
@@ -4459,18 +4465,21 @@
     },
     {
       "id": "provisional:S-003-R-B11",
-      "revision": 2,
+      "revision": 3,
       "front": "Al resolver un recurso administrativo, ¿qué garantías y límites se aplican si se examinan cuestiones no alegadas por los interesados?",
-      "back": "Debe decidir todas las cuestiones de forma y fondo; audiencia previa si no alegadas, congruencia con las peticiones y prohibición de agravar la situación inicial.",
+      "back": "El órgano debe decidir todas las cuestiones de forma y fondo que plantee el procedimiento, incluso las no alegadas. Si no se alegaron: audiencia previa de los interesados. En todo caso: congruencia con las peticiones del recurrente y prohibición de agravar su situación inicial.",
       "article": "119.3",
-      "explanation": "No es facultativo ignorarlas.",
+      "explanation": "La revisión no queda limitada a los argumentos expresados por los interesados, pero no permite sorprenderlos sin audiencia ni empeorar la situación inicial del recurrente.",
       "law": "Ley 39/2015",
       "block": "III",
       "unit": "Recursos administrativos",
       "priority": "A",
       "sourceSession": "S-003-R",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-22"
     },
     {
       "id": "provisional:S-002.5-T-P01",
@@ -14368,29 +14377,29 @@
     },
     {
       "id": "provisional:S-003-R-T03",
-      "revision": 1,
-      "statement": "Si se presenta alzada ante el órgano autor del acto, ¿qué debe hacer?",
+      "revision": 2,
+      "statement": "Cuando el recurso de alzada se interpone ante el órgano autor del acto impugnado, ¿qué debe remitir al órgano competente para resolver y en qué plazo?",
       "options": [
         {
           "id": "A",
-          "text": "Resolver en un mes."
+          "text": "El recurso y una copia de los documentos considerados relevantes, en diez días hábiles."
         },
         {
           "id": "B",
-          "text": "Remitir al superior en cinco días hábiles."
+          "text": "El recurso, una propuesta de resolución y el expediente original, en diez días hábiles."
         },
         {
           "id": "C",
-          "text": "Inadmitir por incompetencia."
+          "text": "El recurso y una copia completa del expediente, con informe facultativo, en diez días hábiles."
         },
         {
           "id": "D",
-          "text": "Remitir en diez días hábiles con informe y copia completa y ordenada del expediente."
+          "text": "El recurso, su informe y una copia completa y ordenada del expediente, en diez días hábiles."
         }
       ],
       "correct": "D",
       "article": "121.2 y 30.2",
-      "explanation": "Remisión en diez días hábiles.",
+      "explanation": "Son obligatorios los tres elementos: recurso, informe del órgano autor y copia completa y ordenada del expediente. El titular del órgano autor responde directamente del cumplimiento del plazo de diez días hábiles.",
       "law": "Ley 39/2015",
       "block": "III",
       "unit": "Recursos administrativos",
@@ -14399,7 +14408,9 @@
       "referenceStatus": "provisional",
       "origin": "generated",
       "conceptId": "provisional:lpac:remision-alzada",
-      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "validity": "verified",
+      "verifiedDate": "2026-12-22"
     },
     {
       "id": "provisional:S-003-R-T04",
@@ -14683,29 +14694,29 @@
     },
     {
       "id": "provisional:S-003-R-T12",
-      "revision": 1,
-      "statement": "El procedimiento de recurso plantea una cuestión jurídica relevante no alegada. ¿Cómo debe actuar el órgano que resuelve?",
+      "revision": 2,
+      "statement": "Al resolver un recurso administrativo, el órgano competente detecta una cuestión de fondo que ninguno de los interesados ha alegado. ¿Cómo debe actuar?",
       "options": [
         {
           "id": "A",
-          "text": "Ignorarla."
+          "text": "Debe abstenerse de pronunciarse sobre ella."
         },
         {
           "id": "B",
-          "text": "Debe decidirla, previa audiencia, respetando la congruencia y sin agravar la situación inicial del recurrente."
+          "text": "Debe resolverla, previa audiencia de los interesados, respetando las peticiones del recurrente y sin agravar su situación inicial."
         },
         {
           "id": "C",
-          "text": "Resolver sin audiencia y agravar su situación."
+          "text": "Puede resolverla directamente si no agrava la situación del recurrente."
         },
         {
           "id": "D",
-          "text": "Inadmitir y ordenar nueva presentación."
+          "text": "Solo puede resolverla si el recurrente amplía expresamente sus pretensiones."
         }
       ],
       "correct": "B",
       "article": "119.3",
-      "explanation": "Obligación de decidir las cuestiones de forma y fondo, previa audiencia cuando no se alegaron.",
+      "explanation": "Debe abordar tanto las cuestiones formales como las de fondo, aunque no se hayan alegado, dando audiencia previa en ese caso. La resolución ha de ser congruente con las pretensiones y no puede empeorar la situación inicial del recurrente.",
       "law": "Ley 39/2015",
       "block": "III",
       "unit": "Recursos administrativos",
@@ -14714,7 +14725,9 @@
       "referenceStatus": "provisional",
       "origin": "generated",
       "conceptId": "provisional:lpac:resolucion-recurso",
-      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "validity": "verified",
+      "verifiedDate": "2026-12-22"
     },
     {
       "id": "provisional:S-003-R-T13",
@@ -17347,6 +17360,43 @@
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
       "verifiedDate": "2026-12-21"
+    },
+    {
+      "id": "provisional:S-003-R-D7-Q02",
+      "revision": 1,
+      "statement": "Un recurso de alzada entra en el registro electrónico de la Administración competente el miércoles 7 de octubre de 2026. El órgano superior lo recibe internamente el 19 de octubre. ¿Cuándo vence el plazo máximo para resolver y notificar, suponiendo que el vencimiento es hábil y no concurre suspensión ni ampliación del plazo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 de noviembre de 2026."
+        },
+        {
+          "id": "B",
+          "text": "7 de enero de 2027."
+        },
+        {
+          "id": "C",
+          "text": "19 de enero de 2027."
+        },
+        {
+          "id": "D",
+          "text": "19 de noviembre de 2026."
+        }
+      ],
+      "correct": "B",
+      "article": "21.3.b, 30.4–5 y 122.2",
+      "explanation": "La entrada en el registro electrónico de la Administración u organismo competente determina el inicio del plazo máximo de tres meses. Se computa de fecha a fecha: del 7 de octubre al 7 de enero. El traslado interno al superior no inicia otro plazo; si el vencimiento fuese inhábil, pasaría al primer día hábil siguiente.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Recursos administrativos",
+      "priority": "A",
+      "sourceSession": "S-003-R D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "conceptId": "provisional:lpac:inicio-plazo-alzada",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-22"
     }
   ],
   "visuals": [
