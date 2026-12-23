@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 73,
-  "message": "08B: conciliación de preguntas de protección de datos, portabilidad y decisiones automatizadas",
+  "revision": 74,
+  "message": "08B: conciliación de documentos contables de transferencias y anulaciones",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -5265,17 +5265,17 @@
       "sourceSession": "S-004.1",
       "referenceStatus": "provisional",
       "id": "provisional:S-004.1-B07",
-      "revision": 1,
-      "front": "Diferencia RC negativo y baja por anulación.",
-      "back": "RC negativo anula o reduce una retención; la baja por anulación minora el crédito presupuestario.",
+      "revision": 2,
+      "front": "¿Qué diferencia hay entre un RC negativo, un A negativo y una baja por anulación?",
+      "back": "RC negativo: anula total o parcialmente una retención previa. A negativo: anula o reduce una autorización de gasto ya contabilizada. Baja por anulación: reduce la dotación presupuestaria. Los documentos negativos revierten operaciones previas; no son por sí mismos una modificación de crédito.",
       "priority": "A",
       "law": "Ley 47/2003; Orden 1/2/1996",
-      "article": "51; regla 18",
-      "explanation": "regla 18; art. 51 LGP. Instrucción de operatoria contable del gasto del Estado (AGE).",
+      "article": "Art. 51 LGP; reglas 18, 21, 26 y 62.3–4",
+      "explanation": "El RC negativo debe referenciar la retención original y justificarse según su causa: por ejemplo, renuncia o desistimiento, o memoria justificativa, junto con el certificado de crédito cuando se renuncia al gasto o transferencia. El A negativo se justifica con la resolución anulatoria de la aprobación o los justificantes correspondientes a un compromiso inferior. Si el crédito estaba previamente retenido, anular A no equivale por sí solo a liberar esa retención.",
       "trainingStatus": "taught",
-      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627",
       "validity": "verified",
-      "verifiedDate": "2026-12-21"
+      "verifiedDate": "2026-12-23"
     },
     {
       "block": "IV",
@@ -5348,6 +5348,42 @@
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
       "validity": "verified",
       "verifiedDate": "2026-12-22"
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "revision": 1,
+      "priority": "A",
+      "law": "Orden de 1/2/1996 (Instrucción de operatoria contable del Estado)",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627",
+      "validity": "verified",
+      "verifiedDate": "2026-12-23",
+      "id": "provisional:S-004.1-B12",
+      "front": "En la AGE, ¿qué diferencia hay entre el RC para transferencias de crédito y el RC para gastar?",
+      "back": "RC para transferencias: retiene el importe en la aplicación que va a ceder crédito. RC para gastar: reserva crédito disponible para un expediente de gasto concreto.",
+      "article": "Reglas 14 y 15",
+      "explanation": "El RC para gastar lo expide el servicio gestor; el RC para transferencias, la Oficina Presupuestaria o, cuando corresponda, la Dirección General de Presupuestos. El registro permite certificar el crédito y reservarlo para la finalidad correspondiente. Retener no equivale a aprobar el gasto ni a aprobar la transferencia."
+    },
+    {
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "revision": 1,
+      "priority": "A",
+      "law": "Orden de 1/2/1996 (Instrucción de operatoria contable del Estado)",
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627",
+      "validity": "verified",
+      "verifiedDate": "2026-12-23",
+      "id": "provisional:S-004.1-B13",
+      "front": "En la AGE, ¿qué documentos contables se expiden al aprobar una transferencia de crédito?",
+      "back": "Dos documentos MC (modificaciones de crédito): uno negativo para las aplicaciones que ceden crédito y otro positivo para las receptoras.",
+      "article": "Reglas 6 y 62.2",
+      "explanation": "Antes de tramitar la transferencia se retiene su importe en las aplicaciones que se minorarán. Después de aprobarla, los MC reflejan la reducción y el incremento presupuestarios y se acompañan de la resolución aprobatoria. Por ejemplo, transferir 10.000 € de una aplicación a otra: MC −10.000 € en origen y MC +10.000 € en destino."
     }
   ],
   "questions": [
