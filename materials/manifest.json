@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 74,
-  "message": "08B: conciliación de documentos contables de transferencias y anulaciones",
+  "revision": 75,
+  "message": "08B: integración de saldos y efectos contables de la ejecución presupuestaria",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -5384,6 +5384,24 @@
       "back": "Dos documentos MC (modificaciones de crédito): uno negativo para las aplicaciones que ceden crédito y otro positivo para las receptoras.",
       "article": "Reglas 6 y 62.2",
       "explanation": "Antes de tramitar la transferencia se retiene su importe en las aplicaciones que se minorarán. Después de aprobarla, los MC reflejan la reducción y el incremento presupuestarios y se acompañan de la resolución aprobatoria. Por ejemplo, transferir 10.000 € de una aplicación a otra: MC −10.000 € en origen y MC +10.000 € en destino."
+    },
+    {
+      "id": "provisional:S-004.1-B14",
+      "revision": 1,
+      "front": "¿En qué se diferencian el crédito definitivo y el crédito disponible?",
+      "back": "Crédito definitivo: dotación inicial ajustada por las modificaciones presupuestarias aprobadas. Crédito disponible: parte de esa dotación libre para iniciar nuevas operaciones de gasto.",
+      "explanation": "Las retenciones, autorizaciones y declaraciones de no disponibilidad reducen el saldo disponible sin modificar por sí mismas la dotación definitiva. Las operaciones sucesivas enlazadas sobre un mismo importe no se descuentan otra vez. Ejemplo: crédito definitivo de 100.000 € y RC vigente por 80.000 €, con A por 60.000 € sobre ese RC y ninguna otra operación: disponible 20.000 €.",
+      "article": "Reglas 14, 21 y 27; PGCP, cuentas 0030 y 004",
+      "law": "Orden 1/2/1996; Orden EHA/1037/2010 (Plan General de Contabilidad Pública)",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6710",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "priority": "A",
+      "sourceSession": "S-004.1",
+      "referenceStatus": "provisional",
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "verifiedDate": "2026-12-23"
     }
   ],
   "questions": [
@@ -17544,6 +17562,114 @@
       "article": "22.2–4",
       "explanation": "La decisión puede ser necesaria para celebrar o ejecutar un contrato; estar autorizada por Derecho de la UE o de un Estado miembro aplicable al responsable y que prevea garantías adecuadas; o basarse en consentimiento explícito. En los supuestos de contrato y consentimiento explícito se garantizan intervención humana, expresión del punto de vista e impugnación. Las categorías especiales tienen condiciones adicionales.",
       "conceptId": "provisional:rgpd:excepciones-decision-automatizada"
+    },
+    {
+      "revision": 1,
+      "law": "Orden de 1/2/1996 (Instrucción de operatoria contable del Estado)",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "priority": "A",
+      "sourceSession": "Integración presupuestaria 23/12/2026",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627",
+      "validity": "verified",
+      "verifiedDate": "2026-12-23",
+      "id": "provisional:S-004.1-INT-P04",
+      "statement": "En la AGE, ¿qué efecto produce la contabilización de un RC para gastar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Autoriza jurídicamente la realización del gasto."
+        },
+        {
+          "id": "B",
+          "text": "Reserva crédito disponible sin autorizar todavía el gasto."
+        },
+        {
+          "id": "C",
+          "text": "Formaliza el compromiso frente a un tercero."
+        },
+        {
+          "id": "D",
+          "text": "Reconoce una obligación presupuestaria."
+        }
+      ],
+      "correct": "B",
+      "article": "Regla 14; art. 73.2 LGP",
+      "explanation": "El RC reserva crédito disponible para un expediente. La autorización del gasto es una operación posterior; tampoco hay todavía compromiso ni reconocimiento de obligación."
+    },
+    {
+      "revision": 1,
+      "law": "Orden de 1/2/1996 (Instrucción de operatoria contable del Estado)",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "priority": "A",
+      "sourceSession": "Integración presupuestaria 23/12/2026",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627",
+      "validity": "verified",
+      "verifiedDate": "2026-12-23",
+      "id": "provisional:S-004.1-INT-P07",
+      "statement": "En la AGE, ¿qué efecto tiene la contabilización de un documento A negativo, considerado aisladamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduce el crédito definitivo."
+        },
+        {
+          "id": "B",
+          "text": "Anula una obligación previamente reconocida."
+        },
+        {
+          "id": "C",
+          "text": "Cancela un pago material."
+        },
+        {
+          "id": "D",
+          "text": "Anula total o parcialmente una autorización de gasto anterior."
+        }
+      ],
+      "correct": "D",
+      "article": "Reglas 21, 26 y 27.6",
+      "explanation": "El A negativo revierte la autorización que referencia, pero no reduce por sí mismo la dotación definitiva ni anula compromisos u obligaciones. Si la autorización se hizo sobre una retención previa, no equivale por sí solo a liberar esa retención."
+    },
+    {
+      "revision": 1,
+      "law": "Orden de 1/2/1996 (Instrucción de operatoria contable del Estado)",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "priority": "A",
+      "sourceSession": "Integración presupuestaria 23/12/2026",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627",
+      "validity": "verified",
+      "verifiedDate": "2026-12-23",
+      "id": "provisional:S-004.1-INT-P08",
+      "statement": "En una aplicación del presupuesto de gastos del Estado, con crédito definitivo de 200.000 €, se registra una retención para gastar de 150.000 €. Sobre esa misma retención se autorizan 120.000 €, de los cuales se comprometen 100.000 € y se reconocen obligaciones por 80.000 €. No se han anulado retenciones ni existen otras operaciones. ¿Cuál es el crédito disponible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80.000 €."
+        },
+        {
+          "id": "B",
+          "text": "50.000 €."
+        },
+        {
+          "id": "C",
+          "text": "100.000 €."
+        },
+        {
+          "id": "D",
+          "text": "120.000 €."
+        }
+      ],
+      "correct": "B",
+      "article": "Reglas 14, 21 y 27; PGCP, cuentas 0030 y 004",
+      "explanation": "200.000 − 150.000 = 50.000 €. Las autorizaciones se aplican al RC previo y el compromiso y reconocimiento se enlazan sucesivamente. No se descuentan dos veces los mismos importes. La retención no utilizada sigue vigente."
     }
   ],
   "visuals": [
