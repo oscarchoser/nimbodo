@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 71,
-  "message": "08B: conciliación de recursos administrativos, remisión, cómputo y garantías",
+  "revision": 72,
+  "message": "08B: conciliación notificaciones, vencimiento mensual inhábil",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -17397,6 +17397,43 @@
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "verifiedDate": "2026-12-22"
+    },
+    {
+      "id": "provisional:S-002.2-D15-T01",
+      "revision": 1,
+      "statement": "Una resolución expresa se notifica el viernes 30 de abril de 2027. El plazo para recurrir es de un mes. El 30 de mayo es domingo y el 31 de mayo, lunes hábil. ¿Cuándo vence el plazo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El viernes 28 de mayo."
+        },
+        {
+          "id": "B",
+          "text": "El domingo 30 de mayo."
+        },
+        {
+          "id": "C",
+          "text": "El lunes 31 de mayo."
+        },
+        {
+          "id": "D",
+          "text": "El martes 1 de junio."
+        }
+      ],
+      "correct": "C",
+      "article": "30.4 y 30.5",
+      "explanation": "El plazo mensual se calcula de fecha a fecha: el vencimiento nominal es el 30 de mayo. Como es domingo, se traslada al primer día hábil siguiente, el lunes 31 de mayo. No se adelanta al viernes ni se añade un día al vencimiento hábil.",
+      "law": "Ley 39/2015",
+      "block": "III",
+      "unit": "Notificaciones",
+      "priority": "A",
+      "sourceSession": "S-002.2 D+15",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lpac:vencimiento-mensual-inhabil",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-23"
     }
   ],
   "visuals": [
