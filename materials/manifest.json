@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 72,
-  "message": "08B: conciliación notificaciones, vencimiento mensual inhábil",
+  "revision": 73,
+  "message": "08B: conciliación de preguntas de protección de datos, portabilidad y decisiones automatizadas",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -17434,6 +17434,80 @@
       "conceptId": "provisional:lpac:vencimiento-mensual-inhabil",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "verifiedDate": "2026-12-23"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "A",
+      "sourceSession": "S-002.5 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "verifiedDate": "2026-12-23",
+      "id": "provisional:S-002.5-D7-Q01",
+      "statement": "Una aplicación trata por medios automatizados los datos personales facilitados por un usuario, basándose exclusivamente en su consentimiento. ¿Puede este ejercer el derecho a la portabilidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, porque requiere una relación contractual."
+        },
+        {
+          "id": "B",
+          "text": "Sí, aunque no exista una relación contractual."
+        },
+        {
+          "id": "C",
+          "text": "Sí, pero únicamente cuando retire su consentimiento."
+        },
+        {
+          "id": "D",
+          "text": "No, salvo autorización de la AEPD."
+        }
+      ],
+      "correct": "B",
+      "article": "20.1",
+      "explanation": "Consentimiento y contrato son bases alternativas. Deben cumplirse además el tratamiento automatizado y los restantes requisitos: datos personales que incumban al interesado y que haya facilitado al responsable; el derecho no debe perjudicar los derechos y libertades de terceros. No exige retirar el consentimiento.",
+      "conceptId": "provisional:rgpd:portabilidad-base"
+    },
+    {
+      "revision": 1,
+      "law": "RGPD",
+      "block": "II",
+      "unit": "Protección de datos",
+      "priority": "A",
+      "sourceSession": "S-002.5 D+7",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "verifiedDate": "2026-12-23",
+      "id": "provisional:S-002.5-D7-Q05",
+      "statement": "¿Cuál de las siguientes combinaciones recoge las tres excepciones generales a la prohibición de determinadas decisiones exclusivamente automatizadas que produzcan efectos jurídicos o afecten de modo similar significativamente al interesado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obligación legal, interés legítimo y consentimiento tácito."
+        },
+        {
+          "id": "B",
+          "text": "Necesidad contractual, autorización normativa con garantías y consentimiento explícito."
+        },
+        {
+          "id": "C",
+          "text": "Necesidad contractual, interés legítimo e interés vital."
+        },
+        {
+          "id": "D",
+          "text": "Consentimiento ordinario, interés público e interés legítimo."
+        }
+      ],
+      "correct": "B",
+      "article": "22.2–4",
+      "explanation": "La decisión puede ser necesaria para celebrar o ejecutar un contrato; estar autorizada por Derecho de la UE o de un Estado miembro aplicable al responsable y que prevea garantías adecuadas; o basarse en consentimiento explícito. En los supuestos de contrato y consentimiento explícito se garantizan intervención humana, expresión del punto de vista e impugnación. Las categorías especiales tienen condiciones adicionales.",
+      "conceptId": "provisional:rgpd:excepciones-decision-automatizada"
     }
   ],
   "visuals": [
