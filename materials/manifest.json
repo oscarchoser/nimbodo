@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 75,
-  "message": "08B: integración de saldos y efectos contables de la ejecución presupuestaria",
+  "revision": 76,
+  "message": "08B: conciliación de servicios territoriales y nombramiento de directores generales",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -5402,6 +5402,24 @@
       "trainingStatus": "taught",
       "validity": "verified",
       "verifiedDate": "2026-12-23"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": "B",
+      "sourceSession": "S-003.4 D+7",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-26",
+      "id": "provisional:S-003.4-T11",
+      "front": "¿De quién dependen los servicios territoriales de la AGE integrados y no integrados en las Delegaciones del Gobierno?",
+      "back": "Integrados: del delegado del Gobierno o, en su caso, del subdelegado, a través de la Secretaría General. No integrados: del órgano central competente sobre el sector de actividad.",
+      "article": "71.3 y 71.4",
+      "explanation": "Los integrados actúan también según las instrucciones técnicas y criterios operativos del ministerio competente por materia. En los no integrados, el órgano central fija los objetivos y controla su ejecución y el funcionamiento del servicio.",
+      "trainingStatus": "taught"
     }
   ],
   "questions": [
@@ -17670,6 +17688,42 @@
       "correct": "B",
       "article": "Reglas 14, 21 y 27; PGCP, cuentas 0030 y 004",
       "explanation": "200.000 − 150.000 = 50.000 €. Las autorizaciones se aplican al RC previo y el compromiso y reconocimiento se enlazan sucesivamente. No se descuentan dos veces los mismos importes. La retención no utilizada sigue vigente."
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "law": "Ley 40/2015",
+      "priority": "B",
+      "sourceSession": "S-003.4 D+7",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "verifiedDate": "2026-12-26",
+      "id": "provisional:S-003.4-D7-P11",
+      "statement": "¿A propuesta de quién puede nombrarse a un director general de un ministerio por real decreto del Consejo de Ministros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exclusivamente del titular del departamento."
+        },
+        {
+          "id": "B",
+          "text": "Del titular del departamento o del presidente del Gobierno."
+        },
+        {
+          "id": "C",
+          "text": "Del secretario de Estado o del subsecretario del que dependa."
+        },
+        {
+          "id": "D",
+          "text": "Del titular del departamento o del ministro competente en materia de función pública."
+        }
+      ],
+      "correct": "B",
+      "article": "66.2",
+      "explanation": "El nombramiento y la separación del director general corresponden al Consejo de Ministros mediante real decreto, a propuesta del titular del departamento o del presidente del Gobierno. Crear la Dirección General es distinto: real decreto del Consejo de Ministros, a iniciativa del ministro interesado y propuesta del ministro previsto en el art. 59.1 (Hacienda y Administraciones Públicas, denominación literal).",
+      "origin": "generated"
     }
   ],
   "visuals": [
