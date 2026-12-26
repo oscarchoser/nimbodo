@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 76,
-  "message": "08B: conciliación de servicios territoriales y nombramiento de directores generales",
+  "revision": 77,
+  "message": "08B: conciliación de generaciones de crédito S-002.3 D+15",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -3384,11 +3384,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B10",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuándo puede realizarse ordinariamente una generación de crédito conforme a la LGP?",
       "back": "Una vez producido el ingreso efectivo que la justifica, dentro del ejercicio.",
-      "article": "53.2–3",
-      "explanation": "Distinguir las excepciones de los apartados 3 y 5.",
+      "article": "53.2–3 y 53.5",
+      "explanation": "Dos excepciones distintas: en OA y Seguridad Social, las aportaciones conjuntas pueden anticiparse al cobro si existe derecho reconocido o compromiso firme y se prevé ingreso ese año; también pueden generar en el ejercicio corriente ingresos efectivos del último trimestre del anterior.",
       "trainingStatus": "taught"
     },
     {
@@ -3414,11 +3414,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B12",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Cuándo pueden los ingresos del ejercicio anterior generar crédito en el ejercicio corriente?",
       "back": "Excepcionalmente, si se realizaron efectivamente durante su último trimestre y cumplen los demás requisitos.",
       "article": "53.5",
-      "explanation": "Octubre a diciembre, no plazo móvil de 90 días. No restringida a OA y SS.",
+      "explanation": "Octubre a diciembre, no plazo móvil de 90 días. No restringida a OA y SS. Aquí el ingreso ya se ha cobrado; no confundir con anticipar el cobro de una aportación conjunta en OA o SS.",
       "trainingStatus": "taught"
     },
     {
@@ -3429,11 +3429,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B13",
-      "revision": 5,
+      "revision": 6,
       "front": "¿Cómo se distribuye entre Estado, organismos autónomos y Seguridad Social la competencia ordinaria para autorizar las generaciones de crédito por venta de bienes o prestación de servicios, enajenación de inmovilizado e ingresos legalmente afectados (BCE)?",
       "back": "Estado: Hacienda autoriza B, C y E. OA: presidente/director autoriza B y E; Hacienda, C. SS: presidente/director autoriza B y E; ministro competente en Seguridad Social (Sanidad para INGESA), C.",
       "article": "53.2.b/c/e, 62.1.b y 63.1–3",
-      "explanation": "B = venta de bienes y prestación de servicios; C = enajenación de inmovilizado; E = ingresos legalmente afectados. En el Estado, los ingresos adicionales efectivos por servicios generan crédito autorizado por Hacienda, no por el ministro del departamento. En OA, la competencia del presidente/director está sujeta al régimen de avocación del art. 63.2.",
+      "explanation": "B = venta de bienes y prestación de servicios; C = enajenación de inmovilizado; E = ingresos legalmente afectados. Para B y E, Hacienda es competente en Estado, pero en OA y SS lo es el presidente/director de la entidad, dentro de su presupuesto y sin avocación ministerial. Para C, Hacienda en Estado y OA; ministro competente en Seguridad Social (Sanidad para INGESA) en SS.",
       "mnemonic": "BCE",
       "trainingStatus": "taught"
     },
@@ -3461,11 +3461,11 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/B15",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Qué generaciones de crédito puede autorizar ordinariamente el presidente o director de un organismo autónomo en su presupuesto?",
       "back": "Puede autorizar aportaciones conjuntas (A), ventas de bienes y servicios (B), reembolsos de préstamos (D), ingresos legalmente afectados (E) y reintegros de pagos indebidos del presupuesto corriente (F). Enajenación de inmovilizado (C): Hacienda.",
-      "article": "62.1.b y 63.2",
-      "explanation": "Todas salvo C, sin perjuicio de avocación ministerial. Para una aportación conjunta con compromiso firme o derecho reconocido e ingreso previsto en el propio ejercicio, puede autorizar la generación anticipada el presidente o director del OA, previo informe favorable de Intervención Delegada. La anticipación no cambia la competencia.",
+      "article": "53.2.a, 53.3, 62.1.b y 63.1–2",
+      "explanation": "Todas salvo C, sin perjuicio de avocación ministerial. En aportaciones conjuntas puede autorizarse antes del cobro si existe derecho reconocido o compromiso firme y el ingreso se prevé en ese mismo ejercicio. Autoriza el presidente o director del OA, previo informe favorable de Intervención Delegada. La anticipación no cambia la competencia.",
       "mnemonic": "BCE",
       "trainingStatus": "taught"
     },
@@ -11596,7 +11596,7 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/EF/P06",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un ministerio recibió efectivamente en noviembre del ejercicio anterior ingresos adicionales por enajenación de inmovilizado. ¿Podría generar crédito con ellos en el ejercicio corriente?",
       "options": [
         {
@@ -11618,12 +11618,12 @@
       ],
       "correct": "A",
       "article": "53.5 y 53.4",
-      "explanation": "arts. 53.5 y 53.4; respetar destino de igual naturaleza económica.",
+      "explanation": "Sí, excepcionalmente pueden generar crédito los ingresos efectivos de octubre a diciembre del ejercicio anterior. Deben cumplirse los demás requisitos: la enajenación de inmovilizado exige destinar el crédito a operaciones de igual naturaleza económica.",
       "origin": "generated",
       "validity": "verified",
       "conceptId": "provisional:lgp:generacion-ultimo-trimestre",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
-      "verifiedDate": "2026-12-09"
+      "verifiedDate": "2026-12-26"
     },
     {
       "block": "IV",
@@ -11744,7 +11744,7 @@
       "sourceSession": "S-002.3",
       "referenceStatus": "provisional",
       "id": "provisional:S-002.3/EF/P10",
-      "revision": 1,
+      "revision": 2,
       "statement": "El INSS recibe ingresos adicionales por venta de un inmueble y pretende generar crédito para nuevas inversiones reales. ¿Quién debe autorizar ordinariamente la generación?",
       "options": [
         {
@@ -11766,12 +11766,12 @@
       ],
       "correct": "D",
       "article": "63.1, 63.3.a y 62.1.b",
-      "explanation": "arts. 63.1, 63.3.a y 62.1.b.",
+      "explanation": "La enajenación de inmovilizado se excluye de las competencias ordinarias de presidentes/directores de SS. En el INSS corresponde al ministro competente en Seguridad Social, que ejerce las competencias de Hacienda respecto de este presupuesto; para INGESA, corresponde al ministro de Sanidad.",
       "origin": "generated",
       "validity": "verified",
       "conceptId": "provisional:lgp:generacion-competencia-ss",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
-      "verifiedDate": "2026-12-09"
+      "verifiedDate": "2026-12-26"
     },
     {
       "block": "IV",
@@ -12936,7 +12936,7 @@
     },
     {
       "id": "provisional:S-002.3/R3/P03",
-      "revision": 1,
+      "revision": 2,
       "statement": "Un organismo autónomo dispone de un compromiso firme de aportación para financiar conjuntamente una actividad propia de sus fines. Está previsto recibir el ingreso en el propio ejercicio. En régimen general, sin avocación, ¿quién puede autorizar la generación anticipada?",
       "options": [
         {
@@ -12957,8 +12957,8 @@
         }
       ],
       "correct": "D",
-      "article": "53.3 y 63.1–2",
-      "explanation": "La excepción temporal no cambia el reparto ordinario de competencias del OA.",
+      "article": "53.2.a, 53.3 y 63.1–2",
+      "explanation": "En una aportación conjunta de OA se puede generar antes del cobro si existe derecho reconocido o compromiso firme y se prevé el ingreso en el propio ejercicio. Autoriza el director con informe previo y favorable de Intervención Delegada, salvo avocación.",
       "block": "IV",
       "unit": "Generaciones de crédito",
       "law": "Ley 47/2003",
@@ -12969,7 +12969,7 @@
       "conceptId": "provisional:lgp:generacion-anticipacion-oa",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
       "validity": "verified",
-      "verifiedDate": "2026-12-13"
+      "verifiedDate": "2026-12-26"
     },
     {
       "id": "provisional:S-002.3/R3/P07",
@@ -17724,6 +17724,43 @@
       "article": "66.2",
       "explanation": "El nombramiento y la separación del director general corresponden al Consejo de Ministros mediante real decreto, a propuesta del titular del departamento o del presidente del Gobierno. Crear la Dirección General es distinto: real decreto del Consejo de Ministros, a iniciativa del ministro interesado y propuesta del ministro previsto en el art. 59.1 (Hacienda y Administraciones Públicas, denominación literal).",
       "origin": "generated"
+    },
+    {
+      "block": "IV",
+      "unit": "Generaciones de crédito",
+      "law": "Ley 47/2003",
+      "priority": "A",
+      "sourceSession": "S-002.3 D+15",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-002.3/D15/P05",
+      "revision": 1,
+      "statement": "Un organismo autónomo tiene reconocidos derechos por 90.000 € derivados de ventas de bienes no previstas inicialmente. Ha cobrado 65.000 €. Los créditos destinatarios cumplen los requisitos legales. En régimen general, sin avocación, ¿qué generación puede autorizarse actualmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90.000 €, por el director del organismo."
+        },
+        {
+          "id": "B",
+          "text": "65.000 €, por el ministro de Hacienda."
+        },
+        {
+          "id": "C",
+          "text": "65.000 €, por el presidente o director del organismo."
+        },
+        {
+          "id": "D",
+          "text": "90.000 €, por el ministro de adscripción."
+        }
+      ],
+      "correct": "C",
+      "article": "53.2.b, 53.3–4 y 63.2",
+      "explanation": "En ventas de bienes solo puede generarse por el ingreso efectivo, 65.000 €, no por los derechos pendientes de cobro. En OA autoriza el presidente o director; la competencia de Hacienda para ventas se refiere al Estado.",
+      "origin": "generated",
+      "validity": "verified",
+      "conceptId": "provisional:lgp:generacion-competencia-oa",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-26"
     }
   ],
   "visuals": [
