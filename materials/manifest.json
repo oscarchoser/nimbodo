@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 78,
-  "message": "08B: conciliación de invalidez y revisión de oficio S-003-I D+7",
+  "revision": 79,
+  "message": "08B: conciliación test acumulativo S-004.6-T",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -1144,18 +1144,21 @@
     },
     {
       "id": "provisional:S-001.5-T29",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Cuál es el plazo para resolver y notificar una solicitud de acceso a información pública?",
-      "back": "Un mes desde su recepción por el órgano competente para resolver, ampliable por otro mes por volumen o complejidad, previa notificación.",
+      "back": "- Plazo ordinario: 1 mes desde la recepción de la solicitud por el órgano competente para resolver.\n- Ampliación: 1 mes adicional si el volumen o la complejidad de la información lo hacen necesario, previa notificación al solicitante.\n- Máximo total ampliado: 2 meses.",
       "law": "Ley 19/2013",
       "article": "Art. 20.1.",
-      "explanation": "Art. 20.1. Régimen específico de acceso: no exige agotar medios personales y materiales como la ampliación excepcional del art. 23 LPAC.",
+      "explanation": "Dos meses es el total ampliado, no la duración de la ampliación. El régimen específico de acceso no exige agotar medios personales y materiales como la ampliación excepcional de un procedimiento administrativo general.",
       "block": "II",
       "unit": "Transparencia",
-      "priority": "B",
+      "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "S-001.5",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "validity": "verified",
+      "verifiedDate": "2026-12-26"
     },
     {
       "id": "provisional:S-001.5-T30",
@@ -4183,18 +4186,21 @@
     },
     {
       "id": "provisional:S-003.1/B11",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué límites porcentuales y absolutos determinan la competencia ordinaria para autorizar créditos extraordinarios y suplementos de crédito en organismos autónomos?",
-      "back": "Director/presidente hasta 10 % del capítulo inicial y 500.000 €, salvo exclusiones. Hacienda si falla un límite del director o concurre exclusión y no se alcanza el 20 % ni se supera el millón. Consejo de Ministros en restantes casos.",
-      "article": "56.3",
-      "explanation": "Ambos límites del escalón deben cumplirse. 10 % incluido, 20 % excluido.",
+      "back": "En un capítulo existente, régimen ordinario:\n- Presidente/director: hasta el 10 % del crédito inicial del capítulo y hasta 500.000 €, salvo gastos de personal y créditos del art. 44.2.\n- Hacienda: si falla algún límite anterior o concurre una exclusión, siempre que sea inferior al 20 % del crédito inicial del capítulo y no exceda de 1.000.000 €.\n- Consejo de Ministros: restantes casos, incluido el 20 % exacto.",
+      "article": "56.3–4",
+      "explanation": "Los dos límites se aplican conjuntamente. 10 % incluido, 20 % excluido. Se computan las modificaciones del ejercicio, separando las de personal y créditos del art. 44.2 de las restantes y excluyendo las financiadas con incremento de la aportación del Estado. Ejemplo: suplemento de 800.000 € sobre capítulo inicial de 4.000.000 €, sin modificaciones computables anteriores: 20 % exacto, Consejo de Ministros, aunque no exceda el millón. Las reglas especiales de capítulo inexistente y obligaciones anteriores se aplican separadamente. Los créditos de vinculación específica excluidos del escalón del director incluyen atenciones protocolarias, arrendamientos de edificios, ampliables, asignaciones con beneficiario determinado (salvo transferencias al exterior), los que determine la ley de presupuestos y los extraordinarios concedidos durante el ejercicio (art. 44.2).",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "sourceSession": "S-003.1",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-26"
     },
     {
       "id": "provisional:S-003.1/B12",
@@ -5193,17 +5199,17 @@
       "sourceSession": "S-004.1",
       "referenceStatus": "provisional",
       "id": "provisional:S-004.1-B03",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué distingue aprobación y compromiso?",
-      "back": "El compromiso vincula jurídicamente con terceros; la aprobación no produce esa vinculación.",
+      "back": "- Aprobación (A): autoriza un gasto por cuantía cierta o aproximada y reserva crédito, sin vincular jurídicamente frente a terceros.\n- Compromiso (D): acuerda realizar un gasto previamente aprobado, tras los trámites legales, por importe determinado o determinable; vincula jurídicamente a la Hacienda Pública o a la Seguridad Social frente a terceros.",
       "priority": "A",
       "law": "Ley 47/2003",
       "article": "73.2–3",
-      "explanation": "art. 73.2–3 LGP.",
+      "explanation": "Ejemplo: aprobar el gasto de una compra autoriza el expediente; el compromiso vincula frente al proveedor en la cuantía y condiciones acordadas.",
       "trainingStatus": "taught",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
       "validity": "verified",
-      "verifiedDate": "2026-12-21"
+      "verifiedDate": "2026-12-26"
     },
     {
       "block": "IV",
@@ -6047,7 +6053,7 @@
     },
     {
       "id": "provisional:S-001.5-FINAL-P14",
-      "revision": 1,
+      "revision": 2,
       "statement": "El plazo máximo ordinario para resolver y notificar una solicitud de acceso es de:",
       "options": [
         {
@@ -6071,12 +6077,15 @@
       "block": "II",
       "unit": "Transparencia",
       "law": "Ley 19/2013",
-      "article": "Art. 20.",
-      "explanation": "Art. 20.",
+      "article": "20.1 y 20.4",
+      "explanation": "El plazo máximo ordinario para resolver y notificar el acceso es un mes desde la recepción por el órgano competente. Puede ampliarse un mes más por volumen o complejidad, previa notificación al solicitante. Dos meses es el total ampliado. Sin resolución y notificación en plazo, el silencio es desestimatorio.",
       "origin": "generated",
       "priority": "B",
       "referenceStatus": "provisional",
-      "sourceSession": "S-001.5"
+      "sourceSession": "S-001.5",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "validity": "verified",
+      "verifiedDate": "2026-12-26"
     },
     {
       "id": "provisional:S-001.5-FINAL-P16",
@@ -14064,8 +14073,8 @@
     },
     {
       "id": "provisional:S-003.1/P07",
-      "revision": 1,
-      "statement": "Un OA dispone inicialmente de 4 millones de euros en el capítulo 6. Necesita un suplemento de 800.000 €. No existen modificaciones anteriores computables. ¿Quién autoriza?",
+      "revision": 2,
+      "statement": "Un organismo autónomo necesita un suplemento de crédito de 800.000 euros en un capítulo cuyo crédito inicial asciende a 4.000.000 de euros, para obligaciones del ejercicio corriente. Se financia con remanente de tesorería no aplicado del ejercicio anterior, no existen modificaciones anteriores computables y no afecta a gastos de personal ni a créditos del artículo 44.2 LGP. ¿Quién debe autorizarlo?",
       "options": [
         {
           "id": "A",
@@ -14085,8 +14094,8 @@
         }
       ],
       "correct": "A",
-      "article": "56.3",
-      "explanation": "Exactamente el 20 % excluye Hacienda. No determina vía legislativa.",
+      "article": "56.2–4",
+      "explanation": "800.000 / 4.000.000 = 20 % exacto. Hacienda exige no alcanzar el 20 % y no superar el millón de euros; por tanto, corresponde al Consejo de Ministros. El remanente no aplicado es fuente de financiación legal y no obliga por sí mismo a la vía legislativa.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
@@ -14095,7 +14104,9 @@
       "referenceStatus": "provisional",
       "origin": "generated",
       "conceptId": "provisional:lgp:extraordinarios-competencia-oa",
-      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-26"
     },
     {
       "id": "provisional:S-003.1/P09",
@@ -17115,7 +17126,7 @@
       "sourceSession": "S-004.1",
       "referenceStatus": "provisional",
       "id": "provisional:S-004.1-T02",
-      "revision": 1,
+      "revision": 2,
       "statement": "Se contabiliza un documento OK correspondiente a una prestación correctamente realizada. ¿Qué efecto produce?",
       "options": [
         {
@@ -17138,12 +17149,12 @@
       "correct": "D",
       "priority": "A",
       "law": "Ley 47/2003; Orden 1/2/1996",
-      "article": "73.4; regla 23",
-      "explanation": "El OK reconoce la obligación e incorpora la propuesta de pago; no ordena ni materializa el pago. Ámbito contable de la AGE.",
+      "article": "73.4 LGP; regla 23.3–4",
+      "explanation": "En la AGE, el documento OK incorpora el reconocimiento de la obligación y la propuesta de pago; no ordena ni materializa el pago. Excepcionalmente, en operaciones específicas de Deuda Pública, el documento O registra el reconocimiento y el K posterior la propuesta de pago.",
       "origin": "generated",
       "validity": "verified",
-      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
-      "verifiedDate": "2026-12-21"
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627",
+      "verifiedDate": "2026-12-26"
     },
     {
       "block": "IV",
@@ -17582,7 +17593,7 @@
       "conceptId": "provisional:rgpd:excepciones-decision-automatizada"
     },
     {
-      "revision": 1,
+      "revision": 2,
       "law": "Orden de 1/2/1996 (Instrucción de operatoria contable del Estado)",
       "block": "IV",
       "unit": "Ejecución del gasto",
@@ -17592,7 +17603,7 @@
       "origin": "generated",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627",
       "validity": "verified",
-      "verifiedDate": "2026-12-23",
+      "verifiedDate": "2026-12-26",
       "id": "provisional:S-004.1-INT-P04",
       "statement": "En la AGE, ¿qué efecto produce la contabilización de un RC para gastar?",
       "options": [
@@ -17615,7 +17626,7 @@
       ],
       "correct": "B",
       "article": "Regla 14; art. 73.2 LGP",
-      "explanation": "El RC reserva crédito disponible para un expediente. La autorización del gasto es una operación posterior; tampoco hay todavía compromiso ni reconocimiento de obligación."
+      "explanation": "RC significa retención de crédito: reserva crédito disponible para un expediente de gasto concreto. Lo expide el servicio gestor. No autoriza el gasto, que requiere aprobación (A), ni formaliza compromiso (D) ni reconoce obligación (OK)."
     },
     {
       "revision": 1,
@@ -17833,6 +17844,78 @@
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "verifiedDate": "2026-12-26"
+    },
+    {
+      "revision": 1,
+      "sourceSession": "S-004.6-T",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "priority": "A",
+      "validity": "verified",
+      "verifiedDate": "2026-12-26",
+      "id": "provisional:S-004.6-T/P12",
+      "block": "II",
+      "unit": "Transparencia",
+      "law": "Ley 19/2013",
+      "article": "20.1",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "statement": "El plazo para resolver una solicitud de acceso a la información pública puede ampliarse debido al volumen o complejidad de la información solicitada. ¿En qué condiciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quince días hábiles adicionales, previa comunicación al solicitante."
+        },
+        {
+          "id": "B",
+          "text": "Dos meses adicionales, mediante resolución motivada."
+        },
+        {
+          "id": "C",
+          "text": "Un mes adicional, previa notificación al solicitante."
+        },
+        {
+          "id": "D",
+          "text": "Un mes adicional, únicamente con el consentimiento del solicitante."
+        }
+      ],
+      "correct": "C",
+      "explanation": "Puede ampliarse un mes adicional al ordinario cuando el volumen o complejidad lo haga necesario, previa notificación al solicitante. Dos meses es el plazo total ampliado, no la ampliación."
+    },
+    {
+      "revision": 1,
+      "sourceSession": "S-004.6-T",
+      "referenceStatus": "provisional",
+      "origin": "generated",
+      "priority": "A",
+      "validity": "verified",
+      "verifiedDate": "2026-12-26",
+      "id": "provisional:S-004.6-T/P28",
+      "block": "IV",
+      "unit": "Ejecución del gasto",
+      "law": "Ley 47/2003",
+      "article": "73.2–3",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "statement": "Un órgano competente adopta un acto por el que acuerda realizar un gasto previamente aprobado, por un importe determinado, vinculando jurídicamente a la Hacienda Pública frente a un tercero. ¿En qué fase se encuentra?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compromiso del gasto."
+        },
+        {
+          "id": "B",
+          "text": "Aprobación del gasto."
+        },
+        {
+          "id": "C",
+          "text": "Reconocimiento de la obligación."
+        },
+        {
+          "id": "D",
+          "text": "Ordenación del pago."
+        }
+      ],
+      "correct": "A",
+      "explanation": "El compromiso acuerda la realización del gasto previamente aprobado y vincula jurídicamente frente a terceros. La aprobación autoriza el gasto sin crear esa vinculación."
     }
   ],
   "visuals": [
