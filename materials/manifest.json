@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 79,
-  "message": "08B: conciliación test acumulativo S-004.6-T",
+  "revision": 80,
+  "message": "Revisión editorial de infografías: títulos temáticos, consolidación de duplicados y actualización de imágenes.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -17920,33 +17920,9 @@
   ],
   "visuals": [
     {
-      "id": "provisional:S-001.4/01",
-      "revision": 1,
-      "title": "Consejo Europeo y Consejo",
-      "block": "I",
-      "unit": "Instituciones de la UE",
-      "law": "TUE y TFUE",
-      "article": "TUE 15–16, 18; TFUE 235, 240",
-      "session": "S-001.4",
-      "referenceStatus": "provisional",
-      "path": "materials/visuals/S-001.4_Ficha_01.png"
-    },
-    {
-      "id": "provisional:S-001.4/02",
-      "revision": 1,
-      "title": "Mayorías del Consejo",
-      "block": "I",
-      "unit": "Instituciones de la UE",
-      "law": "TUE y TFUE",
-      "article": "TUE 16; TFUE 238",
-      "session": "S-001.4",
-      "referenceStatus": "provisional",
-      "path": "materials/visuals/S-001.4_Ficha_02.png"
-    },
-    {
       "id": "provisional:S-001.4/03",
-      "revision": 1,
-      "title": "Comisión Europea",
+      "revision": 2,
+      "title": "Comisión Europea: funciones, nombramiento y cese",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
@@ -17957,8 +17933,8 @@
     },
     {
       "id": "provisional:S-001.4/04",
-      "revision": 1,
-      "title": "Parlamento y legislación",
+      "revision": 2,
+      "title": "Parlamento Europeo: composición, mayorías y legislación",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
@@ -17968,69 +17944,277 @@
       "path": "materials/visuals/S-001.4_Ficha_04.png"
     },
     {
-      "id": "provisional:S-001.4/05",
-      "revision": 1,
-      "title": "TJUE, BCE y Tribunal de Cuentas",
-      "block": "I",
-      "unit": "Instituciones de la UE",
-      "law": "TUE y TFUE",
-      "article": "TUE 19; TFUE 253–255, 282–287",
-      "session": "S-001.4",
-      "referenceStatus": "provisional",
-      "path": "materials/visuals/S-001.4_Ficha_05.png"
-    },
-    {
-      "id": "provisional:S-001.4/06",
-      "revision": 1,
-      "title": "Trampas personales y repaso",
-      "block": "I",
-      "unit": "Instituciones de la UE",
-      "law": "TUE y TFUE",
-      "article": "TUE 15–18; TFUE 231, 234, 238, 247, 283",
-      "session": "S-001.4",
-      "referenceStatus": "provisional",
-      "path": "materials/visuals/S-001.4_Ficha_06.png"
-    },
-    {
       "id": "provisional:S-001.4/07",
-      "revision": 1,
-      "title": "Banco Central Europeo",
+      "revision": 2,
+      "title": "BCE: órganos, composición y nombramiento",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
       "article": "TFUE 127, 282–283; Protocolo 4",
       "session": "S-001.4",
       "referenceStatus": "provisional",
-      "path": "materials/visuals/S-001.4_Ficha_07_BCE.png"
+      "path": "materials/visuals/S-001.4_Ficha_07_BCE.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "BCE: órganos, composición y nombramiento",
+        "norma": "TUE y TFUE · TFUE 127, 282–283; Protocolo 4",
+        "sesion": "S-001.4",
+        "ficha": "07",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Objetivo y ámbito",
+            "filas": [
+              "Estabilidad de precios. Sin perjuicio de este objetivo, apoyo a las políticas económicas generales de la UE.",
+              "SEBC = BCE + bancos centrales de todos los Estados de la UE.",
+              "Eurosistema = BCE + bancos centrales de los Estados del euro."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Órganos",
+            "filas": [
+              [
+                "Órgano",
+                "Composición"
+              ],
+              [
+                "Comité Ejecutivo",
+                "Presidente + vicepresidente + 4 miembros"
+              ],
+              [
+                "Consejo de Gobierno",
+                "Comité Ejecutivo + gobernadores de la zona euro"
+              ],
+              [
+                "Consejo General",
+                "Presidente y vicepresidente + gobernadores de toda la UE"
+              ]
+            ],
+            "anchos": [
+              0.35,
+              0.65
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Nombramiento del Comité Ejecutivo",
+            "filas": [
+              "Recomendación del Consejo de la UE.",
+              "Consulta al Parlamento y al Consejo de Gobierno del BCE.",
+              "Nombra el Consejo Europeo por mayoría cualificada."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "6 miembros · 8 años",
+            "filas": [
+              "1 + 1 + 4 = 6. Mandato de 8 años no renovable."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "El Parlamento es consultado; no nombra. El Consejo recomienda; el Consejo Europeo nombra."
+            ]
+          }
+        ]
+      },
+      "sourceFilename": "S-001.4_Ficha_07_BCE.png"
     },
     {
       "id": "provisional:S-001.4/08",
-      "revision": 1,
-      "title": "Tribunal de Justicia de la UE",
+      "revision": 2,
+      "title": "TJUE: composición, mandatos y nombramiento",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
       "article": "TUE 19; TFUE 252–255; Protocolo 3",
       "session": "S-001.4",
       "referenceStatus": "provisional",
-      "path": "materials/visuals/S-001.4_Ficha_08_TJUE.png"
+      "path": "materials/visuals/S-001.4_Ficha_08_TJUE.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "TJUE: composición, mandatos y nombramiento",
+        "norma": "TUE y TFUE · TUE 19; TFUE 252–255; Protocolo 3",
+        "sesion": "S-001.4",
+        "ficha": "08",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Función",
+            "filas": [
+              "Garantiza el respeto del Derecho en la interpretación y aplicación de los tratados. Incluye Tribunal de Justicia y Tribunal General."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Composición y mandato",
+            "filas": [
+              [
+                "Dato",
+                "Tribunal de Justicia",
+                "Tribunal General"
+              ],
+              [
+                "Jueces",
+                "27 (1 por Estado)",
+                "54 (2 por Estado)"
+              ],
+              [
+                "Abogados generales",
+                "11",
+                "Sin abogados generales permanentes"
+              ],
+              [
+                "Mandato",
+                "6 años renovables",
+                "6 años renovables"
+              ],
+              [
+                "Presidente",
+                "3 años renovables",
+                "3 años renovables"
+              ]
+            ],
+            "anchos": [
+              0.25,
+              0.375,
+              0.375
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Nombramientos",
+            "filas": [
+              "Gobiernos de los Estados miembros de común acuerdo, previo dictamen del comité de idoneidad (7 miembros; uno propuesto por el Parlamento).",
+              "Los presidentes son elegidos por los jueces de entre ellos."
+            ]
+          },
+          {
+            "tipo": "memoriza",
+            "titulo": "Patrón 6–3",
+            "filas": [
+              "Miembros: 6 años. Presidentes: 3 años. Renovables."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "No nombra el Consejo Europeo. El Tribunal General puede atribuir funciones de abogado general a jueces."
+            ]
+          }
+        ]
+      },
+      "sourceFilename": "S-001.4_Ficha_08_TJUE.png"
     },
     {
       "id": "provisional:S-001.4/09",
-      "revision": 1,
-      "title": "Tribunal de Cuentas Europeo",
+      "revision": 2,
+      "title": "Tribunal de Cuentas Europeo: funciones y nombramiento",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
       "article": "TFUE 285–287",
       "session": "S-001.4",
       "referenceStatus": "provisional",
-      "path": "materials/visuals/S-001.4_Ficha_09_Cuentas.png"
+      "path": "materials/visuals/S-001.4_Ficha_09_Cuentas.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Tribunal de Cuentas Europeo: funciones y nombramiento",
+        "norma": "TUE y TFUE · TFUE 285–287",
+        "sesion": "S-001.4",
+        "ficha": "09",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Función",
+            "filas": [
+              "Fiscaliza ingresos y gastos: legalidad, regularidad y buena gestión financiera. Actúa con independencia."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Composición y mandato",
+            "filas": [
+              [
+                "Dato",
+                "Regla"
+              ],
+              [
+                "Miembros",
+                "Un nacional por Estado miembro (27)"
+              ],
+              [
+                "Mandato",
+                "6 años renovables"
+              ],
+              [
+                "Presidente",
+                "Elegido por sus miembros; 3 años renovables"
+              ],
+              [
+                "Sede",
+                "Luxemburgo"
+              ]
+            ],
+            "anchos": [
+              0.34,
+              0.66
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Nombramiento",
+            "filas": [
+              "Cada Estado miembro propone a su candidato.",
+              "Consulta al Parlamento Europeo.",
+              "El Consejo de la UE adopta la lista de miembros."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Contraste de nombramientos",
+            "filas": [
+              [
+                "Institución",
+                "Quién nombra"
+              ],
+              [
+                "TJUE (jueces)",
+                "Gobiernos de común acuerdo"
+              ],
+              [
+                "BCE (Comité Ejecutivo)",
+                "Consejo Europeo (mayoría cualificada)"
+              ],
+              [
+                "Tribunal de Cuentas",
+                "Consejo, previa consulta al Parlamento"
+              ]
+            ],
+            "anchos": [
+              0.38,
+              0.62
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Competencias",
+            "filas": [
+              "Fiscaliza, no juzga. El Parlamento es consultado; no nombra."
+            ]
+          }
+        ]
+      },
+      "sourceFilename": "S-001.4_Ficha_09_Cuentas.png"
     },
     {
       "id": "provisional:S-001.5/01",
-      "revision": 1,
-      "title": "Sujetos y publicidad activa",
+      "revision": 2,
+      "title": "Transparencia: sujetos obligados y umbrales",
       "block": "II",
       "unit": "Transparencia",
       "law": "Ley 19/2013",
@@ -18041,8 +18225,8 @@
     },
     {
       "id": "provisional:S-001.5/02",
-      "revision": 1,
-      "title": "Acceso y límites",
+      "revision": 2,
+      "title": "Acceso a información pública: límites, inadmisión y datos",
       "block": "II",
       "unit": "Transparencia",
       "law": "Ley 19/2013",
@@ -18053,8 +18237,8 @@
     },
     {
       "id": "provisional:S-001.5/03",
-      "revision": 1,
-      "title": "Procedimiento y reclamación",
+      "revision": 2,
+      "title": "Acceso a información pública: plazos y reclamación",
       "block": "II",
       "unit": "Transparencia",
       "law": "Ley 19/2013",
@@ -18065,8 +18249,8 @@
     },
     {
       "id": "provisional:S-001.5/04",
-      "revision": 1,
-      "title": "Buen gobierno y Consejo",
+      "revision": 2,
+      "title": "Buen gobierno y Consejo de Transparencia (CTBG)",
       "block": "II",
       "unit": "Transparencia",
       "law": "Ley 19/2013",
@@ -18077,8 +18261,8 @@
     },
     {
       "id": "provisional:S-001.5/05",
-      "revision": 1,
-      "title": "Publicidad activa: detalles",
+      "revision": 2,
+      "title": "Publicidad activa: categorías y reglas de publicación",
       "block": "II",
       "unit": "Transparencia",
       "law": "Ley 19/2013",
@@ -18190,8 +18374,8 @@
     },
     {
       "id": "s0012-v03",
-      "revision": 3,
-      "title": "Inicio del cómputo y comunicación",
+      "revision": 4,
+      "title": "Plazo máximo: inicio del cómputo y aviso al interesado",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
@@ -18293,8 +18477,8 @@
     },
     {
       "id": "s0012-v05",
-      "revision": 2,
-      "title": "Registros electrónicos",
+      "revision": 3,
+      "title": "Registro electrónico: presentación y cómputo de plazos",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
@@ -18385,8 +18569,8 @@
     },
     {
       "id": "s0012-v07",
-      "revision": 2,
-      "title": "Ampliación y urgencia",
+      "revision": 3,
+      "title": "Plazos administrativos: ampliación y urgencia",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
@@ -18442,8 +18626,8 @@
     },
     {
       "id": "s0012-v08",
-      "revision": 2,
-      "title": "Silencio administrativo (I)",
+      "revision": 3,
+      "title": "Silencio a solicitud: regla, excepciones y doble silencio",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
@@ -18453,7 +18637,7 @@
       "sourceFilename": "S-001.2_ficha_8.png",
       "sourceInput": {
         "bloque": "III",
-        "titulo": "Silencio administrativo (I)",
+        "titulo": "Silencio a solicitud: regla, excepciones y doble silencio",
         "norma": "Ley 39/2015 · Arts. 24.1",
         "sesion": "S-001.2",
         "ficha": "8/9",
@@ -18493,8 +18677,8 @@
     },
     {
       "id": "s0012-v09",
-      "revision": 3,
-      "title": "Silencio administrativo (II)",
+      "revision": 4,
+      "title": "Silencio: efectos, certificado y procedimientos de oficio",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
@@ -18504,7 +18688,7 @@
       "sourceFilename": "S-001.2_ficha_9.png",
       "sourceInput": {
         "bloque": "III",
-        "titulo": "Silencio administrativo (II)",
+        "titulo": "Silencio: efectos, certificado y procedimientos de oficio",
         "norma": "Ley 39/2015 · Arts. 24.2–4, 25, 95.3",
         "sesion": "S-001.2",
         "ficha": "9/9",
@@ -18550,8 +18734,8 @@
     },
     {
       "id": "provisional:R-001.2-D1-v01",
-      "revision": 1,
-      "title": "D+1 · Errores que debes recuperar",
+      "revision": 2,
+      "title": "Repaso · Plazos, silencio y reglas de memoria",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
@@ -18626,8 +18810,8 @@
     },
     {
       "id": "provisional:S-001.1/01",
-      "revision": 1,
-      "title": "Fundamentos de los PGE",
+      "revision": 2,
+      "title": "PGE: concepto, créditos e ingresos",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "law": "Ley 47/2003",
@@ -18637,7 +18821,7 @@
       "sourceFilename": "S0011_01.png",
       "sourceInput": {
         "bloque": "IV",
-        "titulo": "Fundamentos y estructura presupuestaria",
+        "titulo": "PGE: concepto, créditos e ingresos",
         "norma": "LGP: arts. 27.3, 32, 33 y 46.",
         "sesion": "S-001.1",
         "ficha": "01",
@@ -18702,8 +18886,8 @@
     },
     {
       "id": "provisional:S-001.1/02",
-      "revision": 1,
-      "title": "Clasificaciones de gastos e ingresos",
+      "revision": 2,
+      "title": "PGE: clasificaciones de gastos e ingresos",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "law": "Ley 47/2003",
@@ -18713,7 +18897,7 @@
       "sourceFilename": "S0011_02.png",
       "sourceInput": {
         "bloque": "IV",
-        "titulo": "Fundamentos y estructura presupuestaria",
+        "titulo": "PGE: clasificaciones de gastos e ingresos",
         "norma": "LGP: arts. 39, 40 y 41.",
         "sesion": "S-001.1",
         "ficha": "02",
@@ -18795,8 +18979,8 @@
     },
     {
       "id": "provisional:S-001.1/03",
-      "revision": 1,
-      "title": "Capítulos de gastos",
+      "revision": 2,
+      "title": "PGE: capítulos de gastos",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "law": "Ley 47/2003",
@@ -18806,7 +18990,7 @@
       "sourceFilename": "S0011_03.png",
       "sourceInput": {
         "bloque": "IV",
-        "titulo": "Fundamentos y estructura presupuestaria",
+        "titulo": "PGE: capítulos de gastos",
         "norma": "LGP art. 40 y Orden HAC/557/2026.",
         "sesion": "S-001.1",
         "ficha": "03",
@@ -18905,8 +19089,8 @@
     },
     {
       "id": "provisional:S-001.1/04",
-      "revision": 1,
-      "title": "Capítulos de ingresos",
+      "revision": 2,
+      "title": "PGE: capítulos de ingresos",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "law": "Ley 47/2003",
@@ -18916,7 +19100,7 @@
       "sourceFilename": "S0011_04.png",
       "sourceInput": {
         "bloque": "IV",
-        "titulo": "Fundamentos y estructura presupuestaria",
+        "titulo": "PGE: capítulos de ingresos",
         "norma": "LGP art. 41 y Orden HAC/557/2026.",
         "sesion": "S-001.1",
         "ficha": "04",
@@ -19012,8 +19196,8 @@
     },
     {
       "id": "provisional:S-001.1/05",
-      "revision": 1,
-      "title": "Clasificación de operaciones",
+      "revision": 2,
+      "title": "PGE: clasificación económica de operaciones",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "law": "Ley 47/2003",
@@ -19023,7 +19207,7 @@
       "sourceFilename": "S0011_05.png",
       "sourceInput": {
         "bloque": "IV",
-        "titulo": "Fundamentos y estructura presupuestaria",
+        "titulo": "PGE: clasificación económica de operaciones",
         "norma": "LGP arts. 40 y 41; Orden HAC/557/2026.",
         "sesion": "S-001.1",
         "ficha": "05",
@@ -19082,14 +19266,6 @@
               "Principal de préstamo concedido recuperado: ingreso 8.",
               "Venta de acciones: ingreso 8; venta de edificio: ingreso 6."
             ]
-          },
-          {
-            "tipo": "trampas",
-            "titulo": "Advertencias de estudio",
-            "filas": [
-              "NOÉ, HUMO y FEO: suspendidas. OLA: pendiente, ambigua.",
-              "No utilizar LEY como código fonético."
-            ]
           }
         ]
       },
@@ -19097,8 +19273,8 @@
     },
     {
       "id": "provisional:S-001.1/06",
-      "revision": 1,
-      "title": "Aplicación presupuestaria",
+      "revision": 2,
+      "title": "PGE: aplicación presupuestaria y código económico",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "law": "Ley 47/2003",
@@ -19108,7 +19284,7 @@
       "sourceFilename": "S0011_06.png",
       "sourceInput": {
         "bloque": "IV",
-        "titulo": "Fundamentos y estructura presupuestaria",
+        "titulo": "PGE: aplicación presupuestaria y código económico",
         "norma": "LGP arts. 40, 43 y 44. Ejemplos de S-001.1.",
         "sesion": "S-001.1",
         "ficha": "06",
@@ -19187,8 +19363,8 @@
     },
     {
       "id": "provisional:S-001.3/01",
-      "revision": 1,
-      "title": "Los tres límites del crédito",
+      "revision": 2,
+      "title": "Créditos: especialidad cualitativa, cuantitativa y temporal",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "law": "Ley 47/2003",
@@ -19333,8 +19509,8 @@
     },
     {
       "id": "provisional:S-001.3/03",
-      "revision": 1,
-      "title": "PALACE: las excepciones",
+      "revision": 2,
+      "title": "Vinculación: excepciones a la regla general (PALACE)",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "law": "Ley 47/2003",
@@ -19477,8 +19653,8 @@
     },
     {
       "id": "provisional:S-001.3/05",
-      "revision": 1,
-      "title": "Liquidez y Seguridad Social",
+      "revision": 2,
+      "title": "Liquidez del Tesoro y vinculación en Seguridad Social",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "law": "Ley 47/2003",
@@ -19544,8 +19720,8 @@
     },
     {
       "id": "provisional:S-001.3/06",
-      "revision": 1,
-      "title": "Resolver un supuesto",
+      "revision": 2,
+      "title": "Caso práctico · Vinculación de créditos",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "law": "Ley 47/2003",
@@ -19618,8 +19794,8 @@
     },
     {
       "id": "provisional:S-001.6-P/01",
-      "revision": 1,
-      "title": "Plazos y efectos del vencimiento",
+      "revision": 2,
+      "title": "Caso práctico · Suspensión y vencimiento de plazos",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
@@ -19666,8 +19842,8 @@
     },
     {
       "id": "provisional:S-001.6-P/02",
-      "revision": 1,
-      "title": "Créditos: vinculación y límites",
+      "revision": 2,
+      "title": "Repaso · Vinculación y especialidad presupuestaria",
       "block": "IV",
       "unit": "Especialidad y vinculación",
       "law": "Ley 47/2003",
@@ -19730,81 +19906,9 @@
       "referenceStatus": "provisional"
     },
     {
-      "id": "provisional:S-001.6-T/01",
-      "revision": 1,
-      "title": "Instituciones europeas: mandatos y mayorías",
-      "block": "I",
-      "unit": "Instituciones de la UE",
-      "law": "TUE",
-      "article": "TUE, arts. 15, 17 y 18 · TFUE, arts. 231, 253, 283 y 286",
-      "session": "S-001.6-T",
-      "path": "materials/visuals/S-001.6-T_Ficha_01R.png",
-      "sourceInput": {
-        "bloque": "I",
-        "titulo": "Instituciones europeas: mandatos y mayorías",
-        "norma": "TUE, arts. 15, 17 y 18 · TFUE, arts. 231, 253, 283 y 286",
-        "sesion": "S-001.6-T",
-        "ficha": "01R",
-        "secciones": [
-          {
-            "tipo": "tabla",
-            "titulo": "Mandatos y renovación",
-            "filas": [
-              [
-                "Cargo",
-                "Años",
-                "Renovación"
-              ],
-              [
-                "Miembros del Tribunal de Cuentas de la UE",
-                "6",
-                "Sí"
-              ],
-              [
-                "Jueces y abogados generales del Tribunal de Justicia",
-                "6",
-                "Sí"
-              ],
-              [
-                "Comité Ejecutivo del BCE",
-                "8",
-                "No"
-              ],
-              [
-                "Presidente del Consejo Europeo",
-                "2,5",
-                "Una vez"
-              ]
-            ],
-            "anchos": [
-              0.54,
-              0.18,
-              0.28
-            ]
-          },
-          {
-            "tipo": "texto",
-            "titulo": "Mayorías y nombramientos",
-            "filas": [
-              "Parlamento Europeo: regla general, mayoría de votos emitidos. Elección del presidente de la Comisión: mayoría de sus miembros.",
-              "Alto representante: Consejo Europeo por mayoría cualificada, con aprobación del presidente de la Comisión."
-            ]
-          },
-          {
-            "tipo": "trampas",
-            "titulo": "Contraste de mandatos",
-            "filas": [
-              "Tribunal de Cuentas y Tribunal de Justicia: seis años renovables. Comité Ejecutivo del BCE: ocho años no renovables."
-            ]
-          }
-        ]
-      },
-      "referenceStatus": "provisional"
-    },
-    {
       "id": "provisional:S-001.6-T/02",
-      "revision": 1,
-      "title": "Transparencia: plazos y reclamación",
+      "revision": 2,
+      "title": "Repaso · Plazos de acceso a información y reclamación",
       "block": "II",
       "unit": "Transparencia",
       "law": "Ley 19/2013",
@@ -19875,8 +19979,8 @@
     },
     {
       "id": "provisional:S-001.6-T/03",
-      "revision": 1,
-      "title": "Clasificación económica del gasto",
+      "revision": 2,
+      "title": "Repaso · Capítulos de gasto con ejemplos",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "law": "Ley 47/2003",
@@ -19950,8 +20054,8 @@
     },
     {
       "id": "provisional:S-001.6-T/04",
-      "revision": 1,
-      "title": "Procedimiento: plazos y obligación de resolver",
+      "revision": 2,
+      "title": "Repaso · Plazos, suspensión, silencio y notificación",
       "block": "III",
       "unit": "Procedimiento administrativo",
       "law": "Ley 39/2015",
@@ -20116,8 +20220,8 @@
     },
     {
       "id": "provisional:S-002.1/D+1/F03",
-      "revision": 1,
-      "title": "Seguridad Social: quién autoriza",
+      "revision": 2,
+      "title": "Transferencias en Seguridad Social: competencias y controles",
       "block": "IV",
       "unit": "Transferencias",
       "law": "Ley 47/2003",
@@ -20195,8 +20299,8 @@
     },
     {
       "id": "provisional:S-002.2/01",
-      "revision": 1,
-      "title": "Eficacia y contenido",
+      "revision": 2,
+      "title": "Notificaciones: eficacia, contenido y obligaciones",
       "block": "III",
       "unit": "Notificaciones",
       "law": "Ley 39/2015",
@@ -20243,8 +20347,8 @@
     },
     {
       "id": "provisional:S-002.2/02",
-      "revision": 1,
-      "title": "Los dos relojes",
+      "revision": 2,
+      "title": "Notificaciones: plazo para resolver y plazo para recurrir",
       "block": "III",
       "unit": "Notificaciones",
       "law": "Ley 39/2015",
@@ -20256,7 +20360,7 @@
       "sourceFilename": "S-002.2_ficha_02.png",
       "sourceInput": {
         "bloque": "III",
-        "titulo": "Los dos relojes",
+        "titulo": "Notificaciones: plazo para resolver y plazo para recurrir",
         "norma": "Ley 39/2015 · Arts. 21, 30, 40 y 43",
         "sesion": "S-002.2",
         "ficha": "02",
@@ -20430,8 +20534,8 @@
     },
     {
       "id": "provisional:S-002.2/06",
-      "revision": 1,
-      "title": "Defectos e incidencias",
+      "revision": 2,
+      "title": "Notificaciones defectuosas, rechazo y ausencia",
       "block": "III",
       "unit": "Notificaciones",
       "law": "Ley 39/2015",
@@ -20476,8 +20580,8 @@
     },
     {
       "id": "provisional:S-002.2/07",
-      "revision": 1,
-      "title": "Anuncio y publicación",
+      "revision": 2,
+      "title": "Notificaciones: anuncio en BOE y publicación",
       "block": "III",
       "unit": "Notificaciones",
       "law": "Ley 39/2015",
@@ -20523,8 +20627,8 @@
     },
     {
       "id": "provisional:S-002.3/F01",
-      "revision": 1,
-      "title": "Ingresos y destino",
+      "revision": 2,
+      "title": "Generaciones de crédito: ingresos habilitantes y destino",
       "block": "IV",
       "unit": "Generaciones de crédito",
       "law": "Ley 47/2003",
@@ -20598,8 +20702,8 @@
     },
     {
       "id": "provisional:S-002.3/F02",
-      "revision": 1,
-      "title": "Cuándo generar crédito",
+      "revision": 2,
+      "title": "Generaciones de crédito: ingreso efectivo y excepciones",
       "block": "IV",
       "unit": "Generaciones de crédito",
       "law": "Ley 47/2003",
@@ -20775,8 +20879,8 @@
     },
     {
       "id": "provisional:S-002.4/01",
-      "revision": 1,
-      "title": "Los dos Consejos",
+      "revision": 2,
+      "title": "Consejo Europeo y Consejo de la UE",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
@@ -20787,7 +20891,7 @@
       "sourceFilename": "S-002.4_Ficha_01.png",
       "sourceInput": {
         "bloque": "I",
-        "titulo": "Los dos Consejos",
+        "titulo": "Consejo Europeo y Consejo de la UE",
         "norma": "TUE 15, 16, 18; TFUE 235, 236",
         "sesion": "S-002.4",
         "ficha": "01",
@@ -20829,7 +20933,8 @@
             "filas": [
               "Alto Representante: participa en Consejo Europeo, no es miembro. Los presidentes del Consejo Europeo y Comisión no votan.",
               "Consejo Europeo: dos reuniones por semestre; presidente elegido por mayoría cualificada.",
-              "Consejo de la UE: diez formaciones; Asuntos Exteriores presidida por Alto Representante."
+              "Consejo de la UE: diez formaciones; Asuntos Exteriores presidida por Alto Representante.",
+              "Presidencias del Consejo de la UE: tríos de 18 meses; COREPER prepara los trabajos."
             ]
           }
         ]
@@ -20837,8 +20942,8 @@
     },
     {
       "id": "provisional:S-002.4/02",
-      "revision": 1,
-      "title": "Mayorías del Consejo",
+      "revision": 2,
+      "title": "Consejo de la UE: mayorías y minoría de bloqueo",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
@@ -20904,8 +21009,8 @@
     },
     {
       "id": "provisional:S-002.4/03",
-      "revision": 1,
-      "title": "Nombrar: Comisión y BCE",
+      "revision": 2,
+      "title": "Nombramientos UE: Comisión y Comité Ejecutivo del BCE",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
@@ -20955,8 +21060,8 @@
     },
     {
       "id": "provisional:S-002.4/04",
-      "revision": 1,
-      "title": "Nombramientos y ceses",
+      "revision": 2,
+      "title": "Nombramientos UE y cese de comisarios",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
@@ -21016,8 +21121,8 @@
     },
     {
       "id": "provisional:S-002.4/05",
-      "revision": 1,
-      "title": "Mandatos y renovación",
+      "revision": 2,
+      "title": "Instituciones UE: duración y renovación de mandatos",
       "block": "I",
       "unit": "Instituciones de la UE",
       "law": "TUE y TFUE",
@@ -21094,8 +21199,8 @@
     },
     {
       "id": "provisional:S-003-R-F01",
-      "revision": 1,
-      "title": "Elegir el recurso",
+      "revision": 2,
+      "title": "Recursos administrativos: elección del recurso",
       "block": "III",
       "unit": "Recursos administrativos",
       "law": "Ley 39/2015",
@@ -21259,8 +21364,8 @@
     },
     {
       "id": "provisional:S-003-R-F04",
-      "revision": 1,
-      "title": "Suspensión de la ejecución",
+      "revision": 2,
+      "title": "Recursos administrativos: suspensión del acto impugnado",
       "block": "III",
       "unit": "Recursos administrativos",
       "law": "Ley 39/2015",
@@ -21312,8 +21417,8 @@
     },
     {
       "id": "provisional:S-003-R-F05",
-      "revision": 1,
-      "title": "Inadmisión y tramitación",
+      "revision": 2,
+      "title": "Recursos administrativos: inadmisión, audiencia y resolución",
       "block": "III",
       "unit": "Recursos administrativos",
       "law": "Ley 39/2015",
@@ -21361,8 +21466,8 @@
     },
     {
       "id": "provisional:S-003-R-F06",
-      "revision": 1,
-      "title": "Extraordinario de revisión",
+      "revision": 2,
+      "title": "Recurso extraordinario de revisión: causas, plazos y resolución",
       "block": "III",
       "unit": "Recursos administrativos",
       "law": "Ley 39/2015",
@@ -21501,8 +21606,8 @@
     },
     {
       "id": "provisional:S-003.1/F02",
-      "revision": 1,
-      "title": "Organismos autónomos: dos límites",
+      "revision": 2,
+      "title": "Créditos extraordinarios y suplementos en OOAA",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
       "law": "Ley 47/2003",
@@ -21583,8 +21688,8 @@
     },
     {
       "id": "provisional:S-003.1/F03",
-      "revision": 1,
-      "title": "Seguridad Social: el límite del 2 %",
+      "revision": 2,
+      "title": "Créditos extraordinarios y suplementos en Seguridad Social",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
       "law": "Ley 47/2003",
@@ -21966,8 +22071,8 @@
     },
     {
       "id": "provisional:S-002.5_F05",
-      "revision": 1,
-      "title": "Derechos y plazos",
+      "revision": 2,
+      "title": "RGPD: derechos de los interesados y plazos",
       "block": "II",
       "unit": "Protección de datos",
       "law": "RGPD; LO 3/2018",
@@ -22315,8 +22420,8 @@
     },
     {
       "id": "provisional:S-003-I_F03",
-      "revision": 1,
-      "title": "El taller de los actos",
+      "revision": 2,
+      "title": "Invalidez: separabilidad, conversión, conservación y convalidación",
       "block": "III",
       "unit": "Invalidez y revisión",
       "law": "Ley 39/2015",
@@ -22327,7 +22432,7 @@
       "sourceFilename": "S-003-I_F03.png",
       "sourceInput": {
         "bloque": "III",
-        "titulo": "El taller de los actos",
+        "titulo": "Invalidez: separabilidad, conversión, conservación y convalidación",
         "norma": "Ley 39/2015 · arts. 49–52",
         "sesion": "S-003-I",
         "ficha": "F03",
@@ -22430,8 +22535,8 @@
     },
     {
       "id": "provisional:S-003-I_F05",
-      "revision": 1,
-      "title": "Lesividad: los tres relojes",
+      "revision": 2,
+      "title": "Declaración de lesividad: requisitos y plazos (4–6–2)",
       "block": "III",
       "unit": "Invalidez y revisión",
       "law": "Ley 39/2015; Ley 29/1998",
@@ -22495,8 +22600,8 @@
     },
     {
       "id": "provisional:S-003-I_F06",
-      "revision": 1,
-      "title": "Retirar, corregir y suspender",
+      "revision": 2,
+      "title": "Revocación, rectificación y suspensión en la revisión de oficio",
       "block": "III",
       "unit": "Invalidez y revisión",
       "law": "Ley 39/2015",
@@ -22507,7 +22612,7 @@
       "sourceFilename": "S-003-I_F06.png",
       "sourceInput": {
         "bloque": "III",
-        "titulo": "Retirar, corregir y suspender",
+        "titulo": "Revocación, rectificación y suspensión en la revisión de oficio",
         "norma": "Ley 39/2015 · arts. 108–110",
         "sesion": "S-003-I",
         "ficha": "F06",
@@ -22553,8 +22658,8 @@
     },
     {
       "id": "provisional:S-003-I_F07",
-      "revision": 1,
-      "title": "Quién revisa en la AGE",
+      "revision": 2,
+      "title": "Revisión de oficio y lesividad: órganos competentes",
       "block": "III",
       "unit": "Invalidez y revisión",
       "law": "Ley 39/2015",
@@ -22623,8 +22728,8 @@
     },
     {
       "id": "provisional:S-003-I_F08",
-      "revision": 1,
-      "title": "Mapa de decisiones",
+      "revision": 2,
+      "title": "Repaso · Comparativa de revisión, lesividad, revocación y rectificación",
       "block": "III",
       "unit": "Invalidez y revisión",
       "law": "Ley 39/2015; Ley 29/1998",
@@ -22635,7 +22740,7 @@
       "sourceFilename": "S-003-I_F08.png",
       "sourceInput": {
         "bloque": "III",
-        "titulo": "Mapa de decisiones",
+        "titulo": "Repaso · Comparativa de revisión, lesividad, revocación y rectificación",
         "norma": "Ley 39/2015 · arts. 106–111; Ley 29/1998 · art. 46.5",
         "sesion": "S-003-I",
         "ficha": "F08",
@@ -22765,8 +22870,8 @@
     },
     {
       "id": "provisional:S-003.4-F02",
-      "revision": 1,
-      "title": "Crear órganos y nombrar titulares",
+      "revision": 2,
+      "title": "AGE: creación, modificación y supresión de órganos",
       "block": "I",
       "unit": "Organización de la AGE",
       "law": "Ley 40/2015; Ley 50/1997; CE",
@@ -22832,8 +22937,8 @@
     },
     {
       "id": "provisional:S-003.4-F03",
-      "revision": 1,
-      "title": "Nombramientos y requisitos",
+      "revision": 2,
+      "title": "AGE: nombramiento y requisitos de los titulares",
       "block": "I",
       "unit": "Organización de la AGE",
       "law": "CE; Ley 50/1997; Ley 40/2015",
@@ -22898,8 +23003,8 @@
     },
     {
       "id": "provisional:S-003.4-F04",
-      "revision": 1,
-      "title": "Competencias: quién hace qué",
+      "revision": 2,
+      "title": "AGE: funciones de órganos superiores y directivos",
       "block": "I",
       "unit": "Organización de la AGE",
       "law": "Ley 40/2015",
@@ -22973,8 +23078,8 @@
     },
     {
       "id": "provisional:S-003.4-F05",
-      "revision": 1,
-      "title": "Delegado y Subdelegado",
+      "revision": 2,
+      "title": "Delegados y subdelegados del Gobierno: nombramiento y dependencia",
       "block": "I",
       "unit": "Organización de la AGE",
       "law": "Ley 40/2015",
@@ -23053,8 +23158,8 @@
     },
     {
       "id": "provisional:S-003.4-F06",
-      "revision": 1,
-      "title": "Servicios territoriales y exterior",
+      "revision": 2,
+      "title": "AGE: servicios territoriales integrados y Servicio Exterior",
       "block": "I",
       "unit": "Organización de la AGE",
       "law": "Ley 40/2015; Ley 2/2014",
@@ -23114,8 +23219,8 @@
     },
     {
       "id": "provisional:S-004.1-F01",
-      "revision": 1,
-      "title": "Fases del gasto",
+      "revision": 2,
+      "title": "Ejecución del gasto: fases y documentos A, D y OK",
       "block": "IV",
       "unit": "Ejecución del gasto",
       "law": "Ley 47/2003; Orden 1/2/1996",
@@ -23192,8 +23297,8 @@
     },
     {
       "id": "provisional:S-004.1-F02",
-      "revision": 1,
-      "title": "Documentos y saldos",
+      "revision": 2,
+      "title": "Ejecución del gasto: documentos mixtos y cálculo de saldos",
       "block": "IV",
       "unit": "Ejecución del gasto",
       "law": "Ley 47/2003; Orden 1/2/1996",
@@ -23281,8 +23386,8 @@
     },
     {
       "id": "provisional:S-004.1-F03",
-      "revision": 1,
-      "title": "Quién gestiona y paga",
+      "revision": 2,
+      "title": "Ejecución del gasto: competencias y ordenadores de pago",
       "block": "IV",
       "unit": "Ejecución del gasto",
       "law": "Ley 47/2003",
@@ -23351,8 +23456,8 @@
     },
     {
       "id": "provisional:S-004.1-F04",
-      "revision": 1,
-      "title": "Convenios y autorización",
+      "revision": 2,
+      "title": "Convenios y contratos-programa: autorización del gasto",
       "block": "IV",
       "unit": "Ejecución del gasto",
       "law": "Ley 47/2003",
