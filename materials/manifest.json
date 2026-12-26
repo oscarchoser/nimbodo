@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 77,
-  "message": "08B: conciliación de generaciones de crédito S-002.3 D+15",
+  "revision": 78,
+  "message": "08B: conciliación de invalidez y revisión de oficio S-003-I D+7",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2616,14 +2616,14 @@
     },
     {
       "id": "provisional:05-refuerzo-10",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Cuáles son los tres plazos para declarar la lesividad de un acto administrativo favorable anulable y después impugnarlo judicialmente, y desde cuándo se computan?",
-      "back": "4 años desde acto para declarar; 6 meses desde inicio para declaración o caducidad; 2 meses desde día siguiente a declaración para recurso judicial.",
+      "back": "- 4 años desde la fecha en que se dictó el acto (no desde su notificación): límite para adoptar la declaración de lesividad.\n- 6 meses desde la iniciación del procedimiento: si no se declara, caduca.\n- 2 meses desde el día siguiente a la declaración: plazo para interponer el recurso contencioso-administrativo.",
       "block": "III",
       "unit": "Invalidez y revisión",
       "law": "Ley 39/2015; Ley 29/1998",
       "article": "107.2–3; LJCA 46.5",
-      "explanation": "LPAC 107.2–3 y LJCA 46.5; declaración no anula el acto.",
+      "explanation": "Son tres límites diferentes. Debe adoptarse la declaración dentro de los cuatro años, no basta con iniciar el procedimiento dentro de ese plazo. Requiere audiencia previa; la declaración no anula el acto, sino que permite a la Administración impugnarlo judicialmente.",
       "priority": "A",
       "referenceStatus": "provisional",
       "sourceSession": "D-001",
@@ -4890,16 +4890,16 @@
       "sourceSession": "S-003-I",
       "referenceStatus": "provisional",
       "id": "provisional:S-003-I-TAR05",
-      "revision": 3,
+      "revision": 4,
       "front": "¿Qué requisitos y límites temporales tiene la revisión de oficio de un acto administrativo nulo de pleno derecho?",
-      "back": "Causa de nulidad de pleno derecho, acto que agota vía administrativa o no recurrido en plazo y dictamen previo favorable del Consejo de Estado u órgano autonómico equivalente. Inicio de oficio o a solicitud, sin plazo fijo, salvo si el tiempo, prescripción u otras circunstancias hacen la revisión contraria a la equidad, buena fe, derechos de particulares o leyes.",
-      "article": "106.1 y 110",
-      "explanation": "Art. 47.1: lesión de derechos amparables constitucionalmente; incompetencia manifiesta por materia o territorio; contenido imposible; infracción penal o acto consecuencia de ella; omisión total del procedimiento o de reglas esenciales de órganos colegiados; adquisición antijurídica de facultades o derechos sin requisitos esenciales; otros casos expresamente previstos por ley. El dictamen desfavorable impide declarar la nulidad por esta vía. El inicio no tiene plazo fijo; el procedimiento, en cambio, tiene 6 meses desde su inicio (art. 106.5).",
+      "back": "- Concurrir una causa de nulidad de pleno derecho.\n- Haber puesto fin a la vía administrativa O no haber sido recurrido en plazo (alternativas, no acumulativas).\n- Dictamen previo favorable del Consejo de Estado u órgano consultivo autonómico equivalente, si lo hubiere.\nPuede iniciarse de oficio o a solicitud del interesado, sin plazo fijo de inicio, sujeto a los límites del art. 110.",
+      "article": "47.1, 106.1 y 106.5, 110",
+      "explanation": "Las dos situaciones de la vía administrativa son alternativas. El dictamen favorable es un requisito adicional: si es desfavorable no puede declararse la nulidad por esta vía. Las causas de nulidad son tasadas: lesión de derechos amparables constitucionalmente; incompetencia manifiesta por materia o territorio; contenido imposible; infracción penal o acto consecuencia de ella; omisión total del procedimiento o de reglas esenciales de órganos colegiados; adquisición antijurídica de facultades o derechos sin requisitos esenciales; otros casos expresamente previstos por ley. El inicio no tiene plazo fijo, pero no cabe revisión si por prescripción, tiempo transcurrido u otras circunstancias resulta contraria a la equidad, buena fe, derechos de particulares o leyes. El procedimiento tiene un plazo de 6 meses: caducidad de oficio o silencio desestimatorio a solicitud.",
       "trainingStatus": "taught",
       "mnemonic": "Consejo · juez · retirar · corregir / Infinito–6",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
-      "verifiedDate": "2026-12-22"
+      "verifiedDate": "2026-12-26"
     },
     {
       "block": "III",
@@ -4987,11 +4987,11 @@
       "sourceSession": "S-003-I",
       "referenceStatus": "provisional",
       "id": "provisional:S-003-I-TAR12",
-      "revision": 1,
+      "revision": 2,
       "front": "¿Qué órganos son competentes para la revisión de oficio de actos y disposiciones administrativas en el ámbito estatal conforme al artículo 111 de la Ley 39/2015?",
-      "back": "Consejo de Ministros: actos y disposiciones propios y de ministros; ministros: secretarios de Estado y órganos directivos no dependientes de una Secretaría de Estado; secretarios de Estado: órganos directivos dependientes; órgano de adscripción: actos y disposiciones del máximo órgano rector del organismo o entidad estatal; máximo órgano rector: órganos dependientes.",
-      "article": "111",
-      "explanation": "LPAC 111.",
+      "back": "- Consejo de Ministros: actos y disposiciones propios y de ministros.\n- Ministros: los de secretarios de Estado y órganos directivos no dependientes de una Secretaría de Estado.\n- Secretarios de Estado: los de órganos directivos dependientes.\n- Órgano de adscripción: los del máximo órgano rector del organismo o entidad estatal.\n- Máximo órgano rector: los de sus órganos dependientes.\n\nEn contraste, el recurso extraordinario de revisión contra un acto firme lo resuelve el órgano que dictó el acto.",
+      "article": "111 y 125.1",
+      "explanation": "No confundir revisión de oficio y recurso extraordinario de revisión contra un acto firme: si lo dictó el máximo órgano rector de un organismo autónomo, la revisión de oficio corresponde al órgano de adscripción; el recurso extraordinario se interpone ante el propio órgano rector y él lo resuelve cuando concurra una causa legal. El máximo órgano rector también revisa de oficio los actos y disposiciones de sus órganos dependientes.",
       "trainingStatus": "taught"
     },
     {
@@ -15567,7 +15567,7 @@
       "sourceSession": "S-003-I",
       "referenceStatus": "provisional",
       "id": "provisional:S-003-I-Q08",
-      "revision": 1,
+      "revision": 2,
       "statement": "¿Cuál de los siguientes requisitos es necesario para la declaración de nulidad de un acto mediante el artículo 106.1?",
       "options": [
         {
@@ -15589,11 +15589,11 @@
       ],
       "correct": "C",
       "article": "106.1",
-      "explanation": "Art. 106.1.",
+      "explanation": "El acto debe incurrir en una causa de nulidad, haber agotado la vía administrativa O no haber sido recurrido en plazo, y contar con dictamen previo favorable del órgano consultivo. Las dos condiciones sobre la vía administrativa son alternativas, no acumulativas.",
       "origin": "generated",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
-      "verifiedDate": "2026-12-17"
+      "verifiedDate": "2026-12-26"
     },
     {
       "block": "III",
@@ -15711,7 +15711,7 @@
       "sourceSession": "S-003-I",
       "referenceStatus": "provisional",
       "id": "provisional:S-003-I-Q12",
-      "revision": 1,
+      "revision": 2,
       "statement": "En un acto favorable anulable, ¿qué plazos corresponden a la declaración de lesividad y a su posterior impugnación judicial?",
       "options": [
         {
@@ -15733,11 +15733,11 @@
       ],
       "correct": "C",
       "article": "107.2–3; LJCA 46.5",
-      "explanation": "Art. 107.2–3 y LJCA 46.5.",
+      "explanation": "Los cuatro años se cuentan desde la fecha en que se dictó el acto, no su notificación, y dentro de ellos debe adoptarse la declaración. Si pasan seis meses desde que se inició el procedimiento sin declararla, caduca. El plazo judicial es de dos meses desde el día siguiente a la declaración.",
       "origin": "generated",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
-      "verifiedDate": "2026-12-17"
+      "verifiedDate": "2026-12-26"
     },
     {
       "block": "III",
@@ -15921,7 +15921,7 @@
     },
     {
       "id": "provisional:S-003-I-D1-Q08",
-      "revision": 1,
+      "revision": 2,
       "statement": "En un organismo público estatal, ¿quién es competente para revisar de oficio los actos dictados por su máximo órgano rector?",
       "options": [
         {
@@ -15943,7 +15943,7 @@
       ],
       "correct": "C",
       "article": "111.c.1.º",
-      "explanation": "El órgano de adscripción revisa los actos del máximo órgano rector; este último revisa los de sus órganos dependientes (art. 111.c.2.º).",
+      "explanation": "El órgano de adscripción revisa de oficio los actos y disposiciones del máximo órgano rector (art. 111.c.1.º); este último revisa los de sus órganos dependientes (art. 111.c.2.º). En cambio, el recurso extraordinario de revisión contra un acto firme se resuelve por el órgano que dictó el acto (art. 125.1).",
       "law": "Ley 39/2015",
       "block": "III",
       "unit": "Invalidez y revisión",
@@ -15953,7 +15953,7 @@
       "origin": "generated",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
-      "verifiedDate": "2026-12-18"
+      "verifiedDate": "2026-12-26"
     },
     {
       "id": "provisional:S-003-I-D1-Q10",
@@ -17760,6 +17760,78 @@
       "validity": "verified",
       "conceptId": "provisional:lgp:generacion-competencia-oa",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-26"
+    },
+    {
+      "block": "III",
+      "unit": "Invalidez y revisión",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-003-I D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003-I-D7-Q04",
+      "revision": 1,
+      "statement": "El máximo órgano rector de un organismo autónomo dicta una resolución firme. ¿Quién sería competente, respectivamente, para declarar su nulidad mediante revisión de oficio y para resolver un recurso extraordinario de revisión válidamente interpuesto contra ella?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El máximo órgano rector en ambos casos."
+        },
+        {
+          "id": "B",
+          "text": "El órgano al que está adscrito el organismo y el propio máximo órgano rector, respectivamente."
+        },
+        {
+          "id": "C",
+          "text": "El ministro competente y el Consejo de Ministros, respectivamente."
+        },
+        {
+          "id": "D",
+          "text": "El órgano al que está adscrito el organismo en ambos casos."
+        }
+      ],
+      "correct": "B",
+      "article": "111.c.1.º y 125.1",
+      "explanation": "En la revisión de oficio de un acto del máximo órgano rector es competente el órgano de adscripción; en el recurso extraordinario de revisión, lo es el mismo órgano que dictó el acto firme.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "verifiedDate": "2026-12-26"
+    },
+    {
+      "block": "III",
+      "unit": "Invalidez y revisión",
+      "law": "Ley 39/2015",
+      "priority": "A",
+      "sourceSession": "S-003-I D+7",
+      "referenceStatus": "provisional",
+      "id": "provisional:S-003-I-D7-Q06",
+      "revision": 1,
+      "statement": "Un acto favorable y anulable fue dictado el 5 de febrero de 2023 y notificado el 10 de febrero. ¿Cuál es la fecha límite para adoptar su declaración de lesividad por razón del tiempo transcurrido desde el acto, suponiendo hábiles todas las fechas propuestas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 de febrero de 2027."
+        },
+        {
+          "id": "B",
+          "text": "10 de febrero de 2027."
+        },
+        {
+          "id": "C",
+          "text": "5 de febrero de 2028."
+        },
+        {
+          "id": "D",
+          "text": "10 de febrero de 2028."
+        }
+      ],
+      "correct": "A",
+      "article": "107.2",
+      "explanation": "Cuatro años desde que se dictó el acto, no desde su notificación. Debe adoptarse la declaración a más tardar el 5 de febrero de 2027; además, el procedimiento no puede superar seis meses desde su inicio sin que se declare la lesividad.",
+      "origin": "generated",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "verifiedDate": "2026-12-26"
     }
   ],
