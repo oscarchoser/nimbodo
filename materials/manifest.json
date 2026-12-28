@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 81,
-  "message": "Precisión sobre informes de modificaciones presupuestarias y pregunta específica de suplementos de Seguridad Social.",
+  "revision": 82,
+  "message": "Unidad Contratación administrativa I: tarjetas, preguntas, asociaciones y fichas visuales.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -5425,6 +5425,231 @@
       "back": "Integrados: del delegado del Gobierno o, en su caso, del subdelegado, a través de la Secretaría General. No integrados: del órgano central competente sobre el sector de actividad.",
       "article": "71.3 y 71.4",
       "explanation": "Los integrados actúan también según las instrucciones técnicas y criterios operativos del ministerio competente por materia. En los no integrados, el órgano central fija los objetivos y controla su ejecución y el funcionamiento del servicio.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T01",
+      "front": "¿Qué distingue una concesión de un contrato ordinario de obras o servicios?",
+      "back": "La transferencia real al concesionario del riesgo operacional.",
+      "article": "14 y 15",
+      "explanation": "El derecho de explotación puede ir acompañado de un precio sin excluir la concesión.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T02",
+      "front": "¿Cómo se califican la adquisición de software estándar y el desarrollo de software a medida?",
+      "back": "Suministro y servicios, respectivamente.",
+      "article": "16.3.b y 17",
+      "explanation": "La adquisición de programas desarrollados a medida se califica como servicio.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T03",
+      "front": "¿Qué diferencia existe entre el presupuesto base de licitación (PBL), el valor estimado (VE) y el precio?",
+      "back": "PBL: límite máximo de gasto inicial, IVA incluido salvo disposición en contrario.\nVE: importe potencial sin IVA, incluidas prórrogas, opciones, primas y modificaciones al alza previstas.\nPrecio: contraprestación pactada, con IVA indicado separadamente.",
+      "article": "100–102",
+      "explanation": "PBL y precio no representan necesariamente toda la duración potencial.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "PBL: límite máximo de gasto inicial, IVA incluido salvo disposición en contrario.",
+        "VE: importe potencial sin IVA, incluidas prórrogas, opciones, primas y modificaciones al alza previstas.",
+        "Precio: contraprestación pactada, IVA indicado separadamente."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T04",
+      "front": "¿El PBL comprende solamente el primer año de contrato?",
+      "back": "No. Comprende la duración inicial prevista, sin prórrogas futuras.",
+      "article": "100 y 101",
+      "explanation": "No confundir PBL con valor estimado, que sí incluye las prórrogas previstas.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T05",
+      "front": "¿Cuáles son los umbrales generales SARA aplicables durante 2026–2027?",
+      "back": "Obras y ambas concesiones: 5.404.000 €.\nSuministros y servicios AGE, OA estatales y EG/SC de SS: 140.000 €.\nRestantes poderes adjudicadores: 216.000 €.\nServicios del anexo IV: 750.000 €.",
+      "article": "20–22 y Orden HAC/1517/2025",
+      "explanation": "VE sin IVA; umbral inclusivo. En suministros de defensa, el umbral de 140.000 € se limita a productos del anexo II; para otros, 216.000 €. Revisar exclusiones y especialidades.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Obras y ambas concesiones: 5.404.000 €.",
+        "Suministros y servicios AGE, OA estatales y EG/SC de SS: 140.000 €.",
+        "Restantes poderes adjudicadores: 216.000 €.",
+        "Servicios del anexo IV: 750.000 €."
+      ],
+      "mnemonic": "LA CARCA · TOCAR · NATASA · FOLLAR"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T06",
+      "front": "¿Cuándo pueden exceptuarse determinados lotes de regulación armonizada?",
+      "back": "Lotes de obras: VE inferior a 1 millón de euros.\nLotes de suministros y servicios: VE inferior a 80.000 €.\nLímite acumulado de lotes exceptuados: 20 % del valor total.",
+      "article": "20–22",
+      "explanation": "Es potestativo y exige simultáneamente los requisitos de valor individual y límite acumulado.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Obras: VE inferior a 1 millón de euros.",
+        "Suministros y servicios: VE inferior a 80.000 €.",
+        "Límite acumulado: 20 % del valor total."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T07",
+      "front": "¿Qué determina el preaviso de dos meses en una prórroga ordinaria?",
+      "back": "Su obligatoriedad para el contratista, no la existencia de la prórroga.",
+      "article": "29.2 y 198.6",
+      "explanation": "Debe acordarla expresamente el órgano de contratación. Puede exigirse preaviso mayor en pliegos. No se exige preaviso en contratos de duración inferior a dos meses. No obliga ante causa de resolución por demora de pago superior a seis meses.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T08",
+      "front": "¿Puede prorrogarse un contrato menor si no se supera un año?",
+      "back": "No. Como regla general su duración máxima es un año y no puede prorrogarse.",
+      "article": "29.7–8",
+      "explanation": "La excepción de duración de ciertos servicios complementarios de un contrato menor de obras permite hasta 30 meses en los términos del art. 29.7, pero no convierte en admisible una prórroga.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T09",
+      "front": "¿Cuáles son los límites generales de duración de las concesiones?",
+      "back": "40 años: concesión de obras y de servicios con ejecución de obras y explotación.\n25 años: restantes servicios no sanitarios.\n10 años: servicios sanitarios sin obras.",
+      "article": "29.6",
+      "explanation": "Prórrogas incluidas. Si superan cinco años, se limitan al tiempo razonable para recuperar inversiones y obtener rendimiento. Posible ampliación del 15 % de duración inicial para restablecer equilibrio en los casos legales.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "40 años: obras y servicios con ejecución de obras y explotación.",
+        "25 años: restantes servicios no sanitarios.",
+        "10 años: servicios sanitarios sin obras."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T10",
+      "front": "¿Cuánto puede durar la prórroga excepcional de continuidad del art. 29.4?",
+      "back": "Hasta que comience la ejecución del nuevo contrato, con máximo de nueve meses.\nAnuncio del nuevo contrato al menos tres meses antes del vencimiento.\nEn contratos basados en acuerdo marco o específicos en SDA, invitaciones al menos quince días naturales antes.",
+      "article": "29.4 y DA 12.ª",
+      "explanation": "Acontecimientos imprevisibles para el órgano durante adjudicación que impiden formalizar el contrato nuevo a tiempo; interés público en continuidad y sin modificar las restantes condiciones.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Máximo nueve meses, hasta la ejecución del nuevo contrato.",
+        "Anuncio: al menos tres meses antes del vencimiento.",
+        "Acuerdo marco/SDA: invitaciones al menos quince días naturales antes."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-T11",
+      "front": "¿Qué naturaleza tiene el contrato de suscripción a una base de datos celebrado por una Administración pública?",
+      "back": "Privada.",
+      "article": "25.1.a.2.º",
+      "explanation": "Excepción expresa al régimen general de contratos administrativos. No equivale a exclusión de la LCSP.",
       "trainingStatus": "taught"
     }
   ],
@@ -17953,6 +18178,186 @@
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
       "validity": "verified",
       "verifiedDate": "2026-12-28"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-QT01",
+      "statement": "Una Administración pública suscribe un contrato de acceso a una base de datos. ¿Qué naturaleza tiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administrativa especial."
+        },
+        {
+          "id": "B",
+          "text": "Administrativa en todo caso."
+        },
+        {
+          "id": "C",
+          "text": "Privada."
+        },
+        {
+          "id": "D",
+          "text": "Excluida de la LCSP en todo caso."
+        }
+      ],
+      "correct": "C",
+      "article": "25.1.a.2.º",
+      "explanation": "Las suscripciones a bases de datos son contratos privados; no quedan excluidas de la LCSP por ello.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-QT02",
+      "statement": "Un organismo autónomo estatal licita un servicio ordinario con VE de 150.000 €. ¿Qué regla general se aplica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No es SARA hasta 216.000 €."
+        },
+        {
+          "id": "B",
+          "text": "Es SARA."
+        },
+        {
+          "id": "C",
+          "text": "Solo es SARA si incluye prórrogas."
+        },
+        {
+          "id": "D",
+          "text": "El umbral debe calcularse sobre el presupuesto con IVA."
+        }
+      ],
+      "correct": "B",
+      "article": "22.1.a y Orden HAC/1517/2025",
+      "explanation": "El umbral general para OA estatales es 140.000 € de valor estimado sin IVA, salvo especialidades o exclusiones.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-QT03",
+      "statement": "¿Cuál es el umbral general de regulación armonizada de los contratos de obras durante 2026–2027?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.000.000 €."
+        },
+        {
+          "id": "B",
+          "text": "5.382.000 €."
+        },
+        {
+          "id": "C",
+          "text": "5.404.000 €."
+        },
+        {
+          "id": "D",
+          "text": "5.538.000 €."
+        }
+      ],
+      "correct": "C",
+      "article": "20.1 y Orden HAC/1517/2025",
+      "explanation": "El umbral vigente desde 01/01/2026 es 5.404.000 €.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-QT04",
+      "statement": "En un contrato ordinario de servicios de tres años se prevé una prórroga. El órgano de contratación no respeta el plazo de preaviso exigible. ¿Qué sucede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El contratista queda obligado igualmente."
+        },
+        {
+          "id": "B",
+          "text": "El contrato se prorroga tácitamente."
+        },
+        {
+          "id": "C",
+          "text": "La prórroga se convierte en contrato menor."
+        },
+        {
+          "id": "D",
+          "text": "El contratista no queda obligado, aunque puede aceptar la prórroga expresamente acordada."
+        }
+      ],
+      "correct": "D",
+      "article": "29.2",
+      "explanation": "El preaviso condiciona la obligatoriedad, no el acuerdo expreso. Nunca cabe prórroga tácita.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28",
+      "id": "provisional:S-005-CON-I-QT05",
+      "statement": "Un contrato menor de seis meses pretende prorrogarse otros seis. ¿Es admisible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No."
+        },
+        {
+          "id": "B",
+          "text": "Sí, porque no supera un año."
+        },
+        {
+          "id": "C",
+          "text": "Sí, si existe acuerdo expreso."
+        },
+        {
+          "id": "D",
+          "text": "Sí, cuando no aumenta el importe."
+        }
+      ],
+      "correct": "A",
+      "article": "29.8",
+      "explanation": "La prórroga de un contrato menor está prohibida aunque su duración total no llegue a un año.",
+      "origin": "generated"
     }
   ],
   "visuals": [
@@ -23543,6 +23948,440 @@
           }
         ]
       }
+    },
+    {
+      "id": "provisional:S-005-CON-I_F01",
+      "revision": 1,
+      "title": "Tipos de contratos",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "article": "arts. 13–18 y 34.2",
+      "session": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-005-CON-I_F01.png",
+      "sourceFilename": "S-005-CON-I_F01.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Tipos de contratos",
+        "norma": "LCSP · arts. 13–18 y 34.2",
+        "sesion": "S-005-CON-I (provisional)",
+        "ficha": "F01",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Objeto y criterio",
+            "filas": [
+              [
+                "Tipo",
+                "Objeto"
+              ],
+              [
+                "Obras",
+                "Ejecución de una obra"
+              ],
+              [
+                "Suministro",
+                "Adquisición o arrendamiento de bienes muebles"
+              ],
+              [
+                "Servicios",
+                "Actividad o resultado distinto de obra o suministro"
+              ],
+              [
+                "Concesiones",
+                "Explotación con transferencia real del riesgo operacional"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Casos rentables",
+            "filas": [
+              "Energía, bienes fabricados a medida y software estándar: suministro.",
+              "Software desarrollado a medida: servicios.",
+              "Mixto: prestaciones vinculadas y complementarias. Si combina suministros y servicios, mayor valor estimado determina las reglas de adjudicación."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Riesgo operacional",
+            "filas": [
+              "El concesionario puede recibir un precio además del derecho de explotación."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-005-CON-I_F02",
+      "revision": 1,
+      "title": "Naturaleza y sujeto contratante",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "article": "arts. 3, 24–26 y 19",
+      "session": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-005-CON-I_F02.png",
+      "sourceFilename": "S-005-CON-I_F02.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Naturaleza y sujeto contratante",
+        "norma": "LCSP · arts. 3, 24–26 y 19",
+        "sesion": "S-005-CON-I (provisional)",
+        "ficha": "F02",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Tres niveles",
+            "filas": [
+              "Sector público: incluye entidades que no son poderes adjudicadores.",
+              "Poderes adjudicadores: Administraciones públicas y otros, como fundaciones públicas.",
+              "Administraciones públicas: AGE, OA, CCAA, entidades locales, universidades públicas, entre otras."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Naturaleza contractual",
+            "filas": [
+              [
+                "Tipo",
+                "Regla general"
+              ],
+              [
+                "Administrativo",
+                "Obras, concesiones, suministros y servicios celebrados por Administración pública"
+              ],
+              [
+                "Privado",
+                "Excepciones legales y contratos de entidades que no son Administración pública"
+              ]
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Excepciones",
+            "filas": [
+              "Determinados servicios financieros, artísticos y de espectáculos; suscripciones a publicaciones y bases de datos.",
+              "Contrato privado no equivale a contrato ajeno a la LCSP."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-005-CON-I_F03",
+      "revision": 1,
+      "title": "PBL, valor estimado y precio",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "article": "arts. 100–102",
+      "session": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-005-CON-I_F03.png",
+      "sourceFilename": "S-005-CON-I_F03.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "PBL, valor estimado y precio",
+        "norma": "LCSP · arts. 100–102",
+        "sesion": "S-005-CON-I (provisional)",
+        "ficha": "F03",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Tres magnitudes",
+            "filas": [
+              [
+                "Concepto",
+                "Base de cálculo"
+              ],
+              [
+                "PBL",
+                "Límite máximo inicial, con IVA"
+              ],
+              [
+                "VE",
+                "Importe potencial, sin IVA, con opciones, prórrogas, primas y modificaciones al alza previstas"
+              ],
+              [
+                "Precio",
+                "Contraprestación pactada, IVA indicado separadamente"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Ejemplo: 30.000 €/año, 3 + 2 años",
+            "filas": [
+              "PBL: 90.000 × 1,21 = 108.900 €",
+              "VE: 30.000 × 5 = 150.000 €",
+              "Oferta de 80.000 € + IVA: 96.800 €"
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "El PBL comprende todo el plazo inicial, no solo el primer año.",
+              "En concesiones se parte de la cifra de negocios neta estimada de explotación."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-005-CON-I_F04",
+      "revision": 1,
+      "title": "Regulación armonizada",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "article": "arts. 19–22 · Orden HAC/1517/2025",
+      "session": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-005-CON-I_F04.png",
+      "sourceFilename": "S-005-CON-I_F04.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Regulación armonizada",
+        "norma": "LCSP · arts. 19–22 · Orden HAC/1517/2025",
+        "sesion": "S-005-CON-I (provisional)",
+        "ficha": "F04",
+        "secciones": [
+          {
+            "tipo": "pasos",
+            "titulo": "Comprobación",
+            "filas": [
+              "Poder adjudicador, tipo de contrato, valor estimado y umbral.",
+              "Revisar exclusiones legales. El umbral es inclusivo.",
+              "En suministros de defensa, 140.000 € solo para productos del anexo II; otros productos: 216.000 €."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Umbrales 2026–2027",
+            "filas": [
+              [
+                "Tipo",
+                "VE sin IVA"
+              ],
+              [
+                "Obras y ambas concesiones",
+                "5.404.000 €"
+              ],
+              [
+                "Suministro y servicio: AGE, OA estatales y EG/SC de SS",
+                "140.000 €"
+              ],
+              [
+                "Otros poderes adjudicadores: suministro y servicio",
+                "216.000 €"
+              ],
+              [
+                "Servicios del anexo IV",
+                "750.000 €"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Asociaciones (miles de euros)",
+            "filas": [
+              "LA CARCA = 5404; TOCAR = 140.",
+              "NATASA = 216; FOLLAR = 750 (LL=5 en asociación personal)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-005-CON-I_F05",
+      "revision": 1,
+      "title": "SARA: lotes y especialidades",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "article": "arts. 19–23 y 101",
+      "session": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-005-CON-I_F05.png",
+      "sourceFilename": "S-005-CON-I_F05.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "SARA: lotes y especialidades",
+        "norma": "LCSP · arts. 19–23 y 101",
+        "sesion": "S-005-CON-I (provisional)",
+        "ficha": "F05",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Lotes",
+            "filas": [
+              "Regla: valor estimado acumulado; si alcanza el umbral, regulación armonizada para cada lote.",
+              "Excepción potestativa con requisitos simultáneos:"
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Lotes exceptuables",
+            "filas": [
+              [
+                "Tipo",
+                "VE individual",
+                "Total exceptuado"
+              ],
+              [
+                "Obras",
+                "< 1.000.000 €",
+                "≤ 20 % del total"
+              ],
+              [
+                "Suministro y servicios",
+                "< 80.000 €",
+                "≤ 20 % del total"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Otras especialidades",
+            "filas": [
+              "Art. 19.2: determinadas exclusiones por objeto, cualquiera que sea su valor.",
+              "Art. 23: ciertas obras y servicios vinculados, subvencionados directamente en más del 50 % por poderes adjudicadores, con umbrales específicos."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Anexo IV",
+            "filas": [
+              "Servicios sociales, sanitarios, educativos, vigilancia o restauración incluidos en sus códigos CPV: 750.000 €."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-005-CON-I_F06",
+      "revision": 1,
+      "title": "Duración y prórrogas",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "article": "art. 29.1–5 y 8; art. 198.6",
+      "session": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-005-CON-I_F06.png",
+      "sourceFilename": "S-005-CON-I_F06.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Duración y prórrogas",
+        "norma": "LCSP · art. 29.1–5 y 8; art. 198.6",
+        "sesion": "S-005-CON-I (provisional)",
+        "ficha": "F06",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Límites generales",
+            "filas": [
+              [
+                "Tipo",
+                "Máximo"
+              ],
+              [
+                "Servicios/suministros sucesivos",
+                "5 años, prórrogas incluidas"
+              ],
+              [
+                "Arrendamiento de bienes muebles",
+                "5 años, prórrogas incluidas"
+              ],
+              [
+                "Contrato menor",
+                "1 año, nunca prorrogable"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Prórroga ordinaria",
+            "filas": [
+              "La acuerda expresamente el órgano de contratación. Nunca tácita.",
+              "Obligatoria para el contratista con preaviso mínimo de 2 meses antes del fin, salvo plazo mayor en pliego.",
+              "Sin preaviso exigible si duración inferior a 2 meses.",
+              "No obligatoria ante causa de resolución por demora de pago superior a 6 meses."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Distinguir",
+            "filas": [
+              "Acuerdo expreso: existencia de prórroga. Preaviso: obligatoriedad para el contratista."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:S-005-CON-I_F07",
+      "revision": 1,
+      "title": "Duración: especialidades",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "article": "art. 29.4, 6–7; DA 12.ª",
+      "session": "S-005-CON-I",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/S-005-CON-I_F07.png",
+      "sourceFilename": "S-005-CON-I_F07.png",
+      "sourceInput": {
+        "bloque": "III",
+        "titulo": "Duración: especialidades",
+        "norma": "LCSP · art. 29.4, 6–7; DA 12.ª",
+        "sesion": "S-005-CON-I (provisional)",
+        "ficha": "F07",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Concesiones, prórrogas incluidas",
+            "filas": [
+              [
+                "Objeto",
+                "Máximo"
+              ],
+              [
+                "Obras; servicios con ejecución de obras y explotación",
+                "40 años"
+              ],
+              [
+                "Servicios no sanitarios",
+                "25 años"
+              ],
+              [
+                "Servicios sanitarios sin obras",
+                "10 años"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Excepciones y continuidad",
+            "filas": [
+              "Recuperación de inversiones justificadas; mantenimiento exclusivo adquirido conjuntamente; continuidad de tratamientos; servicios complementarios vinculados a un contrato principal, según art. 29.7.",
+              "Prórroga de continuidad: imprevisibilidad durante adjudicación, interés público, sin alterar condiciones; máximo 9 meses.",
+              "Anuncio nuevo: ≥ 3 meses antes del vencimiento. Acuerdo marco/SDA: invitaciones ≥ 15 días naturales."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Concesiones",
+            "filas": [
+              "Si > 5 años, limitar al tiempo razonable de recuperar inversiones y rendimiento. Ampliación hasta el 15 % de duración inicial para equilibrio económico en casos legales."
+            ]
+          }
+        ]
+      }
     }
   ],
   "mnemonics": [
@@ -24330,6 +25169,66 @@
       "description": "Revocación de actos desfavorables: prescripción no consumada, igualdad, interés público, legalidad, sin dispensas o exenciones prohibidas.",
       "article": "109.1",
       "type": "conceptual",
+      "status": "pending"
+    },
+    {
+      "id": "provisional:S-005-CON-I-M01",
+      "revision": 1,
+      "word": "LA CARCA",
+      "number": "5404",
+      "code": "L-C-R-C",
+      "description": "Umbral SARA de obras y ambas concesiones: 5.404 miles de euros.",
+      "article": "20.1",
+      "law": "Ley 9/2017",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "type": "phonetic-number",
+      "referenceStatus": "provisional",
+      "status": "pending"
+    },
+    {
+      "id": "provisional:S-005-CON-I-M02",
+      "revision": 1,
+      "word": "TOCAR",
+      "number": "140",
+      "code": "T-C-R",
+      "description": "Umbral general SARA AGE, OA estatales y entidades gestoras y servicios comunes de SS: 140 miles de euros.",
+      "article": "21.1.a y 22.1.a",
+      "law": "Ley 9/2017",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "type": "phonetic-number",
+      "referenceStatus": "provisional",
+      "status": "pending"
+    },
+    {
+      "id": "provisional:S-005-CON-I-M03",
+      "revision": 1,
+      "word": "NATASA",
+      "number": "216",
+      "code": "N-T-S",
+      "description": "Umbral general SARA restantes poderes adjudicadores: 216 miles de euros.",
+      "article": "21.1.b y 22.1.b",
+      "law": "Ley 9/2017",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "type": "phonetic-number",
+      "referenceStatus": "provisional",
+      "status": "pending"
+    },
+    {
+      "id": "provisional:S-005-CON-I-M04",
+      "revision": 1,
+      "word": "FOLLAR",
+      "number": "750",
+      "code": "F-LL-R",
+      "description": "Umbral de servicios del anexo IV: 750 miles de euros. LL=5 es una excepción de esta asociación, no una modificación del código fonético general.",
+      "article": "22.1.c",
+      "law": "Ley 9/2017",
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "type": "phonetic-number",
+      "referenceStatus": "provisional",
       "status": "pending"
     }
   ],
