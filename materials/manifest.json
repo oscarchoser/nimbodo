@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 80,
-  "message": "Revisión editorial de infografías: títulos temáticos, consolidación de duplicados y actualización de imágenes.",
+  "revision": 81,
+  "message": "Precisión sobre informes de modificaciones presupuestarias y pregunta específica de suplementos de Seguridad Social.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -4297,11 +4297,11 @@
     },
     {
       "id": "provisional:S-003.1/B18",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Qué informe previo se exige para autorizar créditos extraordinarios y suplementos de crédito en la Seguridad Social y qué particularidad tienen las mutuas?",
       "back": "Informe previo preceptivo del Ministerio de Hacienda; no se exige expresamente que sea favorable. En las mutuas colaboradoras con la Seguridad Social no es obligatorio el informe previo, pero una vez autorizada la modificación debe darse cuenta a Hacienda.",
       "article": "57.2",
-      "explanation": "No confundir con el órgano que autoriza (ministro competente o Gobierno según importe acumulado), ni con las transferencias de acción protectora contributiva a no contributiva y universal: estas sí precisan informe favorable de Hacienda (art. 63.1 y 63.3.c).",
+      "explanation": "No confundir con el órgano que autoriza (ministro competente o Gobierno según importe acumulado), ni con las transferencias de acción protectora contributiva a no contributiva y universal: estas sí precisan informe favorable de Hacienda (art. 63.1 y 63.3.c). En las modificaciones de competencia ministerial del art. 63.1, el informe previo favorable corresponde a la Intervención Delegada; el informe favorable específico de Hacienda para dichas transferencias de Seguridad Social es un control distinto, no una autorización.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
@@ -4311,7 +4311,7 @@
       "trainingStatus": "taught",
       "validity": "verified",
       "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
-      "verifiedDate": "2026-12-22"
+      "verifiedDate": "2026-12-28"
     },
     {
       "id": "provisional:S-003.1/B19",
@@ -17916,6 +17916,43 @@
       ],
       "correct": "A",
       "explanation": "El compromiso acuerda la realización del gasto previamente aprobado y vincula jurídicamente frente a terceros. La aprobación autoriza el gasto sin crear esa vinculación."
+    },
+    {
+      "id": "provisional:S-004.1-D7-P01",
+      "revision": 1,
+      "statement": "Para autorizar un suplemento de crédito en una entidad gestora de la Seguridad Social por el procedimiento del artículo 57.2 LGP, ¿qué informe de Hacienda se exige?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Preceptivo, previo y favorable."
+        },
+        {
+          "id": "B",
+          "text": "Favorable, aunque puede emitirse después."
+        },
+        {
+          "id": "C",
+          "text": "Previo, sin exigencia expresa de carácter favorable."
+        },
+        {
+          "id": "D",
+          "text": "Únicamente una comunicación posterior."
+        }
+      ],
+      "correct": "C",
+      "block": "IV",
+      "unit": "Créditos extraordinarios y suplementos",
+      "origin": "generated",
+      "law": "Ley 47/2003",
+      "article": "57.2",
+      "explanation": "Se requiere un informe previo de Hacienda, sin exigir expresamente sentido favorable. La excepción de las mutuas consiste en dar cuenta después de autorizar la modificación. No confundir con el informe favorable de Hacienda de las transferencias del art. 63.1 y 63.3.c.",
+      "referenceStatus": "provisional",
+      "priority": "A",
+      "sourceSession": "S-004.1 D+7",
+      "conceptId": "provisional:lgp:extraordinarios-informe-ss",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "validity": "verified",
+      "verifiedDate": "2026-12-28"
     }
   ],
   "visuals": [
