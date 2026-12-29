@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 82,
-  "message": "Unidad Contratación administrativa I: tarjetas, preguntas, asociaciones y fichas visuales.",
+  "revision": 83,
+  "message": "Pregunta sobre el umbral SARA de suministros en entidades públicas empresariales estatales.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -18357,6 +18357,42 @@
       "correct": "A",
       "article": "29.8",
       "explanation": "La prórroga de un contrato menor está prohibida aunque su duración total no llegue a un año.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I D+1",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:S-005-CON-I-QT06",
+      "statement": "Una entidad pública empresarial estatal que tiene la condición de poder adjudicador licita un suministro ordinario. ¿Qué umbral SARA le corresponde?",
+      "options": [
+        {
+          "id": "A",
+          "text": "140.000 €."
+        },
+        {
+          "id": "B",
+          "text": "750.000 €."
+        },
+        {
+          "id": "C",
+          "text": "5.404.000 €."
+        },
+        {
+          "id": "D",
+          "text": "216.000 €."
+        }
+      ],
+      "correct": "D",
+      "article": "21.1.b y Orden HAC/1517/2025",
+      "explanation": "La entidad pública empresarial estatal no es la AGE, un organismo autónomo ni una entidad gestora o servicio común de la Seguridad Social. Al tratarse de un poder adjudicador distinto de los enumerados en el art. 21.1.a, se aplica el umbral general de 216.000 € de valor estimado sin IVA, salvo las especialidades legales.",
       "origin": "generated"
     }
   ],
