@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 84,
-  "message": "Control económico-financiero: tarjetas, preguntas y cuatro infografías.",
+  "revision": 85,
+  "message": "El Gobierno: formación inicial, tarjetas, preguntas y cuatro infografías.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -5858,6 +5858,138 @@
       "back": "Fiscalización externa, permanente y consuntiva; enjuiciamiento contable. Pleno: doce consejeros, uno de ellos presidente, y el fiscal.",
       "explanation": "No contar al presidente dos veces. No confundir con el Tribunal de Cuentas de la Unión Europea.",
       "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-01",
+      "law": "Constitución Española",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "article": "97",
+      "front": "¿Qué funciones constitucionales tiene el Gobierno?",
+      "back": "Dirigir la política interior y exterior, la Administración civil y militar y la defensa del Estado; ejercer la función ejecutiva y la potestad reglamentaria.",
+      "explanation": "Dirigir, ejecutar y reglamentar. No confundir potestad reglamentaria con legislación delegada. Art. 1 Ley 50/1997.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Dirección: política interior y exterior, Administración civil y militar y defensa del Estado.",
+        "Función ejecutiva.",
+        "Potestad reglamentaria."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-02",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "article": "2.2.j y 5.1.i",
+      "front": "¿Quién crea, modifica y suprime los ministerios, Secretarías de Estado y órganos directivos ministeriales?",
+      "back": "Presidente del Gobierno: departamentos ministeriales y Secretarías de Estado. Consejo de Ministros: órganos directivos ministeriales.",
+      "explanation": "Distinguir creación del órgano de nombramiento de su titular.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Presidente: ministerios y Secretarías de Estado.",
+        "Consejo de Ministros: órganos directivos ministeriales."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-03",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "article": "2.2.c–e",
+      "front": "¿Qué requisitos previos distinguen la propuesta de disolución de Cámaras, la cuestión de confianza y la propuesta de referéndum consultivo?",
+      "back": "Disolución y cuestión de confianza: deliberación previa del Consejo de Ministros. Referéndum consultivo: autorización previa del Congreso.",
+      "explanation": "La deliberación no equivale a autorización. El presidente propone al Rey la disolución o el referéndum y plantea la cuestión de confianza ante el Congreso.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-04",
+      "law": "Constitución Española",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "article": "64 y 99",
+      "front": "¿Qué mayorías, plazos y consecuencias se aplican a la investidura?",
+      "back": "Primera votación: mayoría absoluta. Segunda: 48 horas después, mayoría simple. Si transcurren dos meses desde la primera votación sin que ningún candidato obtenga la confianza, el Rey disuelve ambas Cámaras y convoca elecciones con refrendo del presidente del Congreso.",
+      "explanation": "Los dos meses se cuentan desde la primera votación de investidura, no desde las elecciones o la segunda votación.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Primera votación: mayoría absoluta.",
+        "Segunda votación: 48 horas después, mayoría simple.",
+        "Dos meses desde la primera votación sin investidura: disolución de ambas Cámaras y elecciones. Refrendo del presidente del Congreso."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-05",
+      "law": "Constitución Española",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "article": "101",
+      "front": "¿Cuándo cesa el Gobierno y hasta cuándo continúa en funciones?",
+      "back": "Tras las elecciones generales, pérdida de confianza parlamentaria en los casos constitucionales, dimisión o fallecimiento del presidente. Continúa hasta la toma de posesión del nuevo Gobierno.",
+      "explanation": "No es necesario perder las elecciones. Distinguir nombramiento de toma de posesión. Art. 21.1–2 Ley 50/1997.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Celebración de elecciones generales.",
+        "Pérdida de confianza parlamentaria.",
+        "Dimisión o fallecimiento del presidente."
+      ],
+      "answerNote": "Continúa en funciones hasta la toma de posesión del nuevo Gobierno."
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-06",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "article": "21.4–5",
+      "front": "¿Qué prohibiciones expresas afectan al presidente y al Gobierno en funciones?",
+      "back": "Presidente: proponer la disolución de Cámaras, plantear cuestión de confianza y proponer referéndum consultivo. Gobierno: aprobar proyecto de PGE y presentar proyectos de ley a las Cámaras.",
+      "explanation": "Distinguir prohibiciones atribuidas al presidente y al Gobierno en funciones.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Presidente: disolución, cuestión de confianza, referéndum consultivo.",
+        "Gobierno: aprobar el proyecto de PGE y presentar proyectos de ley."
+      ]
     }
   ],
   "questions": [
@@ -18781,6 +18913,114 @@
       "correct": "D",
       "explanation": "El presidente forma parte de los doce consejeros; el fiscal integra también el Pleno.",
       "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-QT04",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "article": "2 y 5.1.c",
+      "statement": "¿Cuál de las siguientes competencias corresponde al Consejo de Ministros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interponer recursos de inconstitucionalidad."
+        },
+        {
+          "id": "B",
+          "text": "Resolver conflictos de atribuciones entre ministerios."
+        },
+        {
+          "id": "C",
+          "text": "Aprobar los reales decretos legislativos."
+        },
+        {
+          "id": "D",
+          "text": "Fijar el orden del día de sus reuniones."
+        }
+      ],
+      "correct": "C",
+      "explanation": "El Consejo de Ministros aprueba los reales decretos legislativos y los decretos-leyes. Las demás opciones corresponden al presidente.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-QT05",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "article": "2.2.e",
+      "statement": "Para proponer al Rey la convocatoria de un referéndum consultivo, el presidente del Gobierno necesita:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Autorización previa del Senado."
+        },
+        {
+          "id": "B",
+          "text": "Acuerdo favorable del Consejo de Ministros."
+        },
+        {
+          "id": "C",
+          "text": "Deliberación previa del Consejo de Ministros como único requisito previo."
+        },
+        {
+          "id": "D",
+          "text": "Autorización previa del Congreso de los Diputados."
+        }
+      ],
+      "correct": "D",
+      "explanation": "El referéndum consultivo precisa autorización previa del Congreso. La deliberación del Consejo se exige para disolución de Cámaras y cuestión de confianza.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:GOB-QT09",
+      "law": "Constitución Española",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "article": "101",
+      "statement": "¿Cuál de estas circunstancias determina el cese de todo el Gobierno?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dimisión de un vicepresidente."
+        },
+        {
+          "id": "B",
+          "text": "Disolución de un departamento ministerial."
+        },
+        {
+          "id": "C",
+          "text": "Separación de un ministro."
+        },
+        {
+          "id": "D",
+          "text": "Celebración de elecciones generales."
+        }
+      ],
+      "correct": "D",
+      "explanation": "La mera celebración de elecciones generales determina el cese, con independencia del resultado; continúa en funciones hasta la toma de posesión del nuevo Gobierno.",
+      "origin": "generated"
     }
   ],
   "visuals": [
@@ -25088,6 +25328,240 @@
         "bloque": "IV",
         "sesion": "Control 29-12-2026",
         "ficha": "F04 provisional"
+      }
+    },
+    {
+      "id": "provisional:GOB-20261229-F01",
+      "revision": 1,
+      "title": "Gobierno: composición y funciones",
+      "block": "I",
+      "unit": "El Gobierno",
+      "law": "Constitución Española; Ley 50/1997",
+      "article": "CE, arts. 97–98 · Ley 50/1997, arts. 1 y 5",
+      "session": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Gobierno_20261229_F01.png",
+      "sourceFilename": "Gobierno_20261229_F01.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Gobierno: composición y funciones",
+        "norma": "CE, arts. 97–98 · Ley 50/1997, arts. 1 y 5",
+        "sesion": "Gobierno 29/12/2026 (provisional)",
+        "ficha": "F01",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Miembros",
+            "filas": [
+              "Presidente, ministros y, si existen, vicepresidentes.",
+              "Secretarios de Estado y otros altos cargos no son miembros por asistir al Consejo."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Funciones constitucionales",
+            "filas": [
+              [
+                "Función",
+                "Contenido"
+              ],
+              [
+                "Dirección",
+                "Política interior y exterior, Administración civil y militar, y defensa."
+              ],
+              [
+                "Ejecutiva",
+                "Aplicación de leyes y acción gubernamental."
+              ],
+              [
+                "Reglamentaria",
+                "Normas subordinadas a la Constitución y las leyes."
+              ]
+            ],
+            "anchos": [
+              0.3,
+              0.7
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Distingue",
+            "filas": [
+              "Gobierno: conjunto institucional. Consejo de Ministros: órgano colegiado.",
+              "Potestad reglamentaria no equivale a legislación delegada."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:GOB-20261229-F02",
+      "revision": 1,
+      "title": "Presidente y Consejo de Ministros",
+      "block": "I",
+      "unit": "El Gobierno",
+      "law": "Ley 50/1997",
+      "article": "Ley 50/1997, arts. 2, 5 y 18",
+      "session": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Gobierno_20261229_F02.png",
+      "sourceFilename": "Gobierno_20261229_F02.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Presidente y Consejo de Ministros",
+        "norma": "Ley 50/1997, arts. 2, 5 y 18",
+        "sesion": "Gobierno 29/12/2026 (provisional)",
+        "ficha": "F02",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Competencias que se confunden",
+            "filas": [
+              [
+                "Presidente",
+                "Consejo de Ministros"
+              ],
+              [
+                "Ministerios y Secretarías de Estado: crear, modificar y suprimir.",
+                "Órganos directivos ministeriales: crear, modificar y suprimir."
+              ],
+              [
+                "Recurso de inconstitucionalidad; conflictos entre ministerios.",
+                "Proyectos de ley y PGE; decretos-leyes y legislativos."
+              ],
+              [
+                "Convoca, preside y fija orden del día.",
+                "Reglamentos ejecutivos; deliberaciones secretas."
+              ]
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Requisitos previos",
+            "filas": [
+              [
+                "Actuación del presidente",
+                "Requisito"
+              ],
+              [
+                "Propuesta de disolución de Cámaras o cuestión de confianza",
+                "Deliberación del Consejo de Ministros"
+              ],
+              [
+                "Propuesta de referéndum consultivo",
+                "Autorización del Congreso"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Funcionamiento",
+            "filas": [
+              "Secretario del Consejo: ministro de la Presidencia."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:GOB-20261229-F03",
+      "revision": 1,
+      "title": "Investidura y nombramiento",
+      "block": "I",
+      "unit": "El Gobierno",
+      "law": "Constitución Española; Ley 50/1997",
+      "article": "CE, arts. 64, 99 y 100 · Ley 50/1997, art. 12",
+      "session": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Gobierno_20261229_F03.png",
+      "sourceFilename": "Gobierno_20261229_F03.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Investidura y nombramiento",
+        "norma": "CE, arts. 64, 99 y 100 · Ley 50/1997, art. 12",
+        "sesion": "Gobierno 29/12/2026 (provisional)",
+        "ficha": "F03",
+        "secciones": [
+          {
+            "tipo": "pasos",
+            "titulo": "Presidente del Gobierno",
+            "filas": [
+              "El Rey consulta a representantes de grupos políticos con representación parlamentaria y propone candidato a través del presidente del Congreso.",
+              "Primera votación: mayoría absoluta. Segunda: 48 horas después, mayoría simple.",
+              "Si obtiene confianza, el Rey lo nombra."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Si fracasa la investidura",
+            "filas": [
+              "Dos meses desde la primera votación: si nadie obtiene confianza, el Rey disuelve ambas Cámaras y convoca elecciones; refrenda el presidente del Congreso."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Vicepresidentes y ministros",
+            "filas": [
+              "El presidente propone; el Rey nombra y separa. No hay investidura individual."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:GOB-20261229-F04",
+      "revision": 1,
+      "title": "Cese y Gobierno en funciones",
+      "block": "I",
+      "unit": "El Gobierno",
+      "law": "Constitución Española; Ley 50/1997",
+      "article": "CE, art. 101 · Ley 50/1997, art. 21",
+      "session": "Gobierno 29/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Gobierno_20261229_F04.png",
+      "sourceFilename": "Gobierno_20261229_F04.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Cese y Gobierno en funciones",
+        "norma": "CE, art. 101 · Ley 50/1997, art. 21",
+        "sesion": "Gobierno 29/12/2026 (provisional)",
+        "ficha": "F04",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Causas de cese",
+            "filas": [
+              "Celebración de elecciones generales, pérdida de confianza parlamentaria, dimisión o fallecimiento del presidente.",
+              "Continúa en funciones hasta la toma de posesión del nuevo Gobierno."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Prohibiciones expresas",
+            "filas": [
+              [
+                "Presidente en funciones",
+                "Gobierno en funciones"
+              ],
+              [
+                "Proponer disolución de Cámaras; cuestión de confianza; proponer referéndum consultivo.",
+                "Aprobar proyecto de PGE; presentar proyectos de ley a las Cámaras."
+              ]
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Gestión limitada",
+            "filas": [
+              "Despacho ordinario; excepciones por urgencia o interés general justificados.",
+              "Elecciones generales: suspensión de delegaciones legislativas mientras esté en funciones."
+            ]
+          }
+        ]
       }
     }
   ],
