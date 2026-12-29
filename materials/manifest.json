@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 83,
-  "message": "Pregunta sobre el umbral SARA de suministros en entidades públicas empresariales estatales.",
+  "revision": 84,
+  "message": "Control económico-financiero: tarjetas, preguntas y cuatro infografías.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -5650,6 +5650,213 @@
       "back": "Privada.",
       "article": "25.1.a.2.º",
       "explanation": "Excepción expresa al régimen general de contratos administrativos. No equivale a exclusión de la LCSP.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B01",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "148, 157 y 162",
+      "front": "¿Cuáles son las tres modalidades de control interno y en qué se distinguen?",
+      "back": "Función interventora: control previo de actos sujetos a intervención.\nControl financiero permanente: supervisión continua.\nAuditoría pública: revisión posterior, sistemática y selectiva.",
+      "explanation": "Distinguir finalidad y momento. La auditoría pública de la IGAE sigue siendo control interno.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Función interventora: control previo de actos sujetos a intervención.",
+        "Control financiero permanente: supervisión continua.",
+        "Auditoría pública: posterior, sistemática y selectiva."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B02",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "149.2",
+      "front": "¿Quién puede sustituir la función interventora por control financiero permanente?",
+      "back": "El Consejo de Ministros mediante acuerdo motivado, a propuesta de la IGAE, en los supuestos legales.",
+      "explanation": "Distinguir propuesta (IGAE) y decisión (Consejo de Ministros).",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B03",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "150.1",
+      "front": "¿En qué se diferencian las modalidades formal y material de la función interventora?",
+      "back": "Formal: verifica requisitos legales mediante documentos. Material: verifica la aplicación real y efectiva de los fondos.",
+      "explanation": "Distinguir examen documental y comprobación efectiva.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B04",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "151.a–f",
+      "front": "¿Qué supuestos de no sujeción a fiscalización previa del art. 151 LGP se incluyen en esta selección de repaso?",
+      "back": "Contratos menores y asimilados.\nGastos periódicos y de tracto sucesivo, fiscalizado el período inicial o sus modificaciones.\nGastos inferiores a 5.000 € pagados mediante anticipo de caja fija.\nGastos electorales previstos legalmente.\nSubvenciones nominativas.\nAcceso a bases de datos y suscripciones a publicaciones no SARA.",
+      "explanation": "Selección no exhaustiva: consultar el art. 151 completo para los supuestos restantes. La no sujeción a fiscalización previa no equivale a ausencia de control. El límite de 5.000 € es estricto.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Contratos menores y asimilados.",
+        "Gastos periódicos y de tracto sucesivo, fiscalizado el período inicial o sus modificaciones.",
+        "Gastos inferiores a 5.000 € por anticipo de caja fija.",
+        "Gastos electorales previstos legalmente.",
+        "Subvenciones con asignación nominativa.",
+        "Acceso a bases de datos y suscripciones no SARA."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B05",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "154",
+      "front": "¿Qué forma y efecto tiene el reparo?",
+      "back": "Por escrito, citando los preceptos legales en los que se funda. Suspende la tramitación en los supuestos legalmente previstos hasta subsanación o resolución de discrepancia.",
+      "explanation": "No confundir reparos con observaciones complementarias sin efecto suspensivo.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B06",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "155",
+      "front": "¿Quién resuelve discrepancias ante reparos de Intervenciones Delegadas en régimen ordinario y en Defensa/Seguridad Social?",
+      "back": "Ordinario: Intervención Delegada formula → IGAE resuelve → Consejo de Ministros si confirma y subsiste discrepancia.\nDefensa/SS: Delegada formula → Intervención General de Defensa/SS conoce → IGAE resuelve si subsiste tras confirmación → Consejo de Ministros si confirma y persiste.",
+      "explanation": "Si el reparo lo formula directamente la IG de Defensa o la IGSS, conoce IGAE. El gestor plantea discrepancia por escrito, motivada y citando fundamentos legales, por Subsecretaría en ministerios o presidente/director en organismos y entidades.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Ordinario: Delegada → IGAE → Consejo de Ministros, si subsiste.",
+        "Defensa/SS: Delegada → IG Defensa/IGSS → IGAE → Consejo de Ministros, si subsiste."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B07",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "156",
+      "front": "¿Qué consecuencias y trámite tiene la omisión de fiscalización preceptiva?",
+      "back": "No reconocer obligación, tramitar pago ni intervenir favorablemente esas actuaciones hasta subsanar. Intervención emite informe que no es fiscalización y lo remite a la autoridad que inició actuaciones. El ministro competente decide, en su caso, elevar al Consejo de Ministros; competencia indelegable.",
+      "explanation": "En OA, la elevación corresponde al ministro de adscripción, no al director. Un acuerdo favorable del Consejo no elimina posibles responsabilidades.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Bloqueo de reconocimiento de obligación, trámite de pago e intervención favorable.",
+        "Informe de Intervención a la autoridad que inició actuaciones.",
+        "Ministro competente o de adscripción decide elevar al Consejo; indelegable."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B08",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "164",
+      "front": "¿Cuáles son las tres modalidades de auditoría pública?",
+      "back": "Regularidad contable: adecuación contable.\nCumplimiento: legalidad de actos y operaciones.\nOperativa: racionalidad económico-financiera, buena gestión y propuestas de mejora.",
+      "explanation": "Modalidades combinables. Operativa = manera de operar de la organización.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Regularidad contable: adecuación contable.",
+        "Cumplimiento: legalidad de actos y operaciones.",
+        "Operativa: racionalidad económica, buena gestión y propuestas de mejora."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B09",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "131–132",
+      "front": "¿Quién forma, remite y examina la Cuenta General del Estado?",
+      "back": "IGAE forma y eleva al Gobierno; Gobierno remite al Tribunal de Cuentas antes del 31 de octubre del año siguiente. Tribunal examina dentro de seis meses desde recepción; Pleno eleva declaración definitiva y propuesta a las Cámaras.",
+      "explanation": "Distinguir formación, remisión y examen; se da traslado al Gobierno.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-B10",
+      "law": "LO 2/1982",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584",
+      "article": "2 y 21",
+      "front": "¿Cuáles son las funciones del Tribunal de Cuentas español y cómo se integra su Pleno?",
+      "back": "Fiscalización externa, permanente y consuntiva; enjuiciamiento contable. Pleno: doce consejeros, uno de ellos presidente, y el fiscal.",
+      "explanation": "No contar al presidente dos veces. No confundir con el Tribunal de Cuentas de la Unión Europea.",
       "trainingStatus": "taught"
     }
   ],
@@ -18394,6 +18601,186 @@
       "article": "21.1.b y Orden HAC/1517/2025",
       "explanation": "La entidad pública empresarial estatal no es la AGE, un organismo autónomo ni una entidad gestora o servicio común de la Seguridad Social. Al tratarse de un poder adjudicador distinto de los enumerados en el art. 21.1.a, se aplica el umbral general de 216.000 € de valor estimado sin IVA, salvo las especialidades legales.",
       "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-P04",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "151",
+      "statement": "¿Cuál de estos gastos no está sometido a fiscalización previa conforme al art. 151 LGP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gasto de 5.000 € mediante ACF."
+        },
+        {
+          "id": "B",
+          "text": "Cualquier subvención de concesión directa."
+        },
+        {
+          "id": "C",
+          "text": "Subvención con asignación nominativa."
+        },
+        {
+          "id": "D",
+          "text": "Cualquier contrato de servicios inferior al umbral SARA."
+        }
+      ],
+      "correct": "C",
+      "explanation": "Subvenciones con asignación nominativa. El límite de ACF es estrictamente inferior a 5.000 €. No toda concesión directa ni todo servicio no SARA está exento.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-P05",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "149.2",
+      "statement": "¿Quién puede acordar motivadamente sustituir la función interventora por control financiero permanente en determinados supuestos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministro de Hacienda, propuesta de IGAE."
+        },
+        {
+          "id": "B",
+          "text": "Consejo de Ministros, propuesta de IGAE."
+        },
+        {
+          "id": "C",
+          "text": "IGAE, propuesta del ministro competente."
+        },
+        {
+          "id": "D",
+          "text": "Tribunal de Cuentas, propuesta del Gobierno."
+        }
+      ],
+      "correct": "B",
+      "explanation": "Propuesta de la IGAE; acuerdo motivado del Consejo de Ministros.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-P07",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "155",
+      "statement": "Una Intervención Delegada de Seguridad Social formula un reparo que el gestor no acepta. ¿Quién resuelve inicialmente la discrepancia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Intervención General de la Seguridad Social."
+        },
+        {
+          "id": "B",
+          "text": "IGAE."
+        },
+        {
+          "id": "C",
+          "text": "Ministro competente en Seguridad Social."
+        },
+        {
+          "id": "D",
+          "text": "Consejo de Ministros."
+        }
+      ],
+      "correct": "A",
+      "explanation": "El escalón inicial es IGSS. Si el reparo lo formula directamente IGSS o esta confirma el de la Delegada y subsiste la discrepancia, resuelve IGAE; si IGAE confirma y persiste, Consejo de Ministros.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-P08",
+      "law": "Ley 47/2003",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "article": "156.3",
+      "statement": "En un OA se omite la fiscalización previa preceptiva. ¿Quién puede acordar elevar el asunto al Consejo de Ministros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Director del OA, competencia indelegable."
+        },
+        {
+          "id": "B",
+          "text": "Interventor General."
+        },
+        {
+          "id": "C",
+          "text": "Ministro de Hacienda en todos los casos."
+        },
+        {
+          "id": "D",
+          "text": "Ministro del departamento de adscripción, competencia indelegable."
+        }
+      ],
+      "correct": "D",
+      "explanation": "El ministro de adscripción del organismo decide, en su caso, elevar el asunto; no puede delegar esa competencia.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-29",
+      "id": "provisional:Control-20261229-P12",
+      "law": "LO 2/1982",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584",
+      "article": "21",
+      "statement": "¿Cómo está integrado el Pleno del Tribunal de Cuentas español?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 consejeros y un presidente adicional."
+        },
+        {
+          "id": "B",
+          "text": "12 consejeros, un presidente adicional y el fiscal."
+        },
+        {
+          "id": "C",
+          "text": "12 miembros, incluido el fiscal."
+        },
+        {
+          "id": "D",
+          "text": "12 consejeros, uno de ellos presidente, y el fiscal."
+        }
+      ],
+      "correct": "D",
+      "explanation": "El presidente forma parte de los doce consejeros; el fiscal integra también el Pleno.",
+      "origin": "generated"
     }
   ],
   "visuals": [
@@ -24417,6 +24804,290 @@
             ]
           }
         ]
+      }
+    },
+    {
+      "id": "provisional:Control-20261229-F01",
+      "revision": 1,
+      "title": "Modalidades de control",
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "law": "Ley 47/2003; LO 2/1982",
+      "article": "LGP, arts. 140, 148, 157–159, 162–165 · LO 2/1982, art. 2",
+      "session": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/Control_20261229_F01.png",
+      "sourceFilename": "Control_20261229_F01.png",
+      "sourceInput": {
+        "titulo": "Modalidades de control",
+        "norma": "LGP, arts. 140, 148, 157–159, 162–165 · LO 2/1982, art. 2",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Control interno: IGAE",
+            "anchos": [
+              0.39,
+              0.61
+            ],
+            "filas": [
+              [
+                "Modalidad",
+                "Qué hace"
+              ],
+              [
+                "Función interventora",
+                "Control previo de actos sujetos a intervención."
+              ],
+              [
+                "Control financiero permanente",
+                "Supervisión continua de la situación y gestión económico-financiera."
+              ],
+              [
+                "Auditoría pública",
+                "Revisión posterior, sistemática y selectiva."
+              ]
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Tres modalidades de auditoría",
+            "anchos": [
+              0.39,
+              0.61
+            ],
+            "filas": [
+              [
+                "Tipo",
+                "Objeto"
+              ],
+              [
+                "Regularidad contable",
+                "Adecuación de la información contable a la normativa."
+              ],
+              [
+                "Cumplimiento",
+                "Legalidad de actos y operaciones."
+              ],
+              [
+                "Operativa",
+                "Racionalidad económica, buena gestión y mejoras."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Planes anuales",
+            "filas": [
+              "La IGAE elabora el plan anual de control financiero permanente y el de auditorías."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Control externo",
+            "filas": [
+              "Tribunal de Cuentas: fiscalización externa, permanente y consuntiva. Una auditoría de la IGAE sigue siendo control interno."
+            ]
+          }
+        ],
+        "bloque": "IV",
+        "sesion": "Control 29-12-2026",
+        "ficha": "F01 provisional"
+      }
+    },
+    {
+      "id": "provisional:Control-20261229-F02",
+      "revision": 1,
+      "title": "Función interventora: selección de exenciones",
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "law": "Ley 47/2003",
+      "article": "Ley 47/2003 · arts. 148–151",
+      "session": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/Control_20261229_F02.png",
+      "sourceFilename": "Control_20261229_F02.png",
+      "sourceInput": {
+        "titulo": "Función interventora",
+        "norma": "Ley 47/2003 · arts. 148–151",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Control según la fase",
+            "anchos": [
+              0.4,
+              0.6
+            ],
+            "filas": [
+              [
+                "Fase del gasto",
+                "Control"
+              ],
+              [
+                "A y D",
+                "Fiscalización previa."
+              ],
+              [
+                "O",
+                "Intervención del reconocimiento de la obligación."
+              ],
+              [
+                "Ordenación del pago",
+                "Intervención formal."
+              ],
+              [
+                "Pago material",
+                "Intervención material."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Formal frente a material",
+            "filas": [
+              "Formal: requisitos legales del expediente. Material: aplicación real y efectiva de fondos."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Exenciones de fiscalización previa (art. 151)",
+            "filas": [
+              "Contratos menores y asimilados; gastos periódicos tras fiscalización inicial o de sus modificaciones; gastos electorales previstos en la LGP.",
+              "Anticipo de caja fija: gastos inferiores a 5.000 €; subvenciones nominativas; bases de datos y suscripciones no SARA."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Sustitución",
+            "filas": [
+              "Consejo de Ministros, a propuesta de la IGAE: acuerdo motivado para sustituir la función interventora por control financiero permanente en los supuestos legales."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "Exención de fiscalización previa no equivale a exención de todo control."
+            ]
+          }
+        ],
+        "bloque": "IV",
+        "sesion": "Control 29-12-2026",
+        "ficha": "F02 provisional"
+      }
+    },
+    {
+      "id": "provisional:Control-20261229-F03",
+      "revision": 1,
+      "title": "Reparos y omisión",
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "law": "Ley 47/2003",
+      "article": "Ley 47/2003 · arts. 154–156",
+      "session": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/Control_20261229_F03.png",
+      "sourceFilename": "Control_20261229_F03.png",
+      "sourceInput": {
+        "titulo": "Reparos y omisión",
+        "norma": "Ley 47/2003 · arts. 154–156",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Reparo",
+            "filas": [
+              "Por escrito, motivado jurídicamente. Suspende el expediente hasta subsanación o resolución de discrepancia.",
+              "El gestor discrepa por escrito y motivadamente: por Subsecretaría (ministerio) o presidente/director (organismos)."
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Escalones de discrepancia",
+            "filas": [
+              "Intervención Delegada: resuelve IGAE; si confirma y persiste la discrepancia, Consejo de Ministros.",
+              "Defensa/SS: Delegada, Intervención General de Defensa/SS, IGAE y Consejo de Ministros, si subsiste."
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Omisión de fiscalización preceptiva",
+            "filas": [
+              "No se reconoce la obligación ni se tramita el pago hasta subsanar.",
+              "El órgano de Intervención emite informe (no es fiscalización) y lo remite a la autoridad que inició actuaciones.",
+              "El ministro competente o de adscripción del OA decide, en su caso, elevar al Consejo de Ministros. Competencia indelegable."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Omisión no es reparo",
+            "filas": [
+              "Reparo: hubo control. Omisión: faltó el control preceptivo. Acuerdo favorable del Consejo no elimina posibles responsabilidades."
+            ]
+          }
+        ],
+        "bloque": "IV",
+        "sesion": "Control 29-12-2026",
+        "ficha": "F03 provisional"
+      }
+    },
+    {
+      "id": "provisional:Control-20261229-F04",
+      "revision": 1,
+      "title": "IGAE y Tribunal de Cuentas",
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "law": "Ley 47/2003; LO 2/1982",
+      "article": "LGP, arts. 125, 131–132 y 140 · LO 2/1982, arts. 1–2, 21, 30",
+      "session": "Control 29-12-2026",
+      "referenceStatus": "provisional",
+      "path": "materials/visuals/Control_20261229_F04.png",
+      "sourceFilename": "Control_20261229_F04.png",
+      "sourceInput": {
+        "titulo": "IGAE y Tribunal de Cuentas",
+        "norma": "LGP, arts. 125, 131–132 y 140 · LO 2/1982, arts. 1–2, 21, 30",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Competencias clave",
+            "anchos": [
+              0.39,
+              0.61
+            ],
+            "filas": [
+              [
+                "Órgano",
+                "Funciones"
+              ],
+              [
+                "IGAE",
+                "Control interno. Centro directivo y gestor de contabilidad pública."
+              ],
+              [
+                "Tribunal de Cuentas",
+                "Fiscalización externa y enjuiciamiento de responsabilidad contable. Depende de Cortes Generales."
+              ]
+            ]
+          },
+          {
+            "tipo": "pasos",
+            "titulo": "Cuenta General del Estado",
+            "filas": [
+              "IGAE forma la Cuenta General; la eleva al Gobierno.",
+              "Gobierno remite al Tribunal de Cuentas antes del 31 de octubre del año siguiente.",
+              "Tribunal de Cuentas examina en seis meses desde recepción; Pleno eleva declaración y propuesta a las Cámaras, dando traslado al Gobierno."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Pleno y consejeros",
+            "filas": [
+              "12 consejeros: 6 Congreso + 6 Senado, mayoría de 3/5 de cada Cámara; mandato de 9 años.",
+              "Pleno: 12 consejeros (incluido el presidente) + fiscal."
+            ]
+          }
+        ],
+        "bloque": "IV",
+        "sesion": "Control 29-12-2026",
+        "ficha": "F04 provisional"
       }
     }
   ],
