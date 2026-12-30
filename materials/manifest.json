@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 87,
-  "message": "Pregunta sobre ámbito del umbral SARA de obras y concesiones.",
+  "revision": 88,
+  "message": "El Gobierno II: cinco tarjetas, tres preguntas y dos infografías.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -5996,6 +5996,96 @@
         "Presidente: disolución, cuestión de confianza, referéndum consultivo.",
         "Gobierno: aprobar el proyecto de PGE y presentar proyectos de ley."
       ]
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "id": "provisional:GOB-07",
+      "article": "6.1–2",
+      "front": "¿Cómo se crean las Comisiones Delegadas del Gobierno y quiénes pueden integrarlas?",
+      "back": "A propuesta del presidente, mediante real decreto acordado por el Consejo de Ministros. Miembros del Gobierno y, en su caso, secretarios de Estado.",
+      "explanation": "Distinguir la propuesta presidencial del acuerdo del Consejo de Ministros.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "id": "provisional:GOB-08",
+      "article": "6.4–5 y 8.4–5",
+      "front": "¿Qué diferencia existe entre las Comisiones Delegadas y la Comisión General respecto a sus competencias y deliberaciones?",
+      "back": "Delegadas: coordinan y pueden resolver asuntos dentro de sus competencias que no requieran elevarse al Consejo de Ministros; pueden ejercer atribuciones delegadas por este. Deliberaciones secretas. General: prepara y examina asuntos; no puede decidir por delegación del Gobierno. Deliberaciones reservadas.",
+      "explanation": "Contrastar capacidad de decisión y carácter de las deliberaciones.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "id": "provisional:GOB-09",
+      "article": "8.2–3",
+      "front": "¿Quién preside la Comisión General de Secretarios de Estado y Subsecretarios y quién ejerce su secretaría?",
+      "back": "Regla general: preside un vicepresidente del Gobierno o, en su defecto, el ministro de la Presidencia. Secretaría: subsecretario de la Presidencia.",
+      "explanation": "Diferenciar presidencia y secretaría.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "id": "provisional:GOB-10",
+      "article": "8.5.a",
+      "front": "¿De qué asuntos está exceptuado el examen previo de la Comisión General?",
+      "back": "Nombramientos, ceses, ascensos de oficiales generales y asuntos que excepcionalmente deban elevarse directamente al Consejo de Ministros por urgencia.",
+      "explanation": "Distinguir las excepciones al examen previo.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "id": "provisional:GOB-11",
+      "article": "9 y 10",
+      "front": "¿Qué diferencia existe entre el Secretariado del Gobierno y los gabinetes?",
+      "back": "Secretariado: apoyo organizativo, documental y normativo a órganos colegiados, incluida la garantía de publicación correcta en el BOE. Gabinetes: apoyo político y técnico de confianza a miembros del Gobierno y secretarios de Estado. Sus directores pueden dictar actos propios de la jefatura de su unidad.",
+      "explanation": "Distinguir apoyo colegiado y asesoramiento político-técnico.",
+      "trainingStatus": "taught"
     }
   ],
   "questions": [
@@ -19099,6 +19189,114 @@
       "article": "20.1 y Orden HAC/1517/2025",
       "explanation": "El umbral general de 5.404.000 € de valor estimado sin IVA corresponde a obras, concesiones de obras y concesiones de servicios, salvo exclusiones legales. No confundir la concesión de servicios con un contrato ordinario de servicios.",
       "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "id": "provisional:GOB-II-QT02",
+      "article": "8.2",
+      "statement": "¿A quién corresponde la presidencia de la Comisión General de Secretarios de Estado y Subsecretarios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al presidente del Gobierno o, en su defecto, al vicepresidente primero."
+        },
+        {
+          "id": "B",
+          "text": "Al subsecretario de la Presidencia."
+        },
+        {
+          "id": "C",
+          "text": "Al ministro de la Presidencia en todo caso."
+        },
+        {
+          "id": "D",
+          "text": "A un vicepresidente o, en su defecto, al ministro de la Presidencia."
+        }
+      ],
+      "correct": "D",
+      "explanation": "La presidencia corresponde a un vicepresidente; solo en su defecto al ministro de la Presidencia.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "id": "provisional:GOB-II-QT03",
+      "article": "6.5 y 8.4",
+      "statement": "¿Qué carácter tienen las deliberaciones de las Comisiones Delegadas y de la Comisión General, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secretas y reservadas."
+        },
+        {
+          "id": "B",
+          "text": "Reservadas y secretas."
+        },
+        {
+          "id": "C",
+          "text": "Secretas en ambos casos."
+        },
+        {
+          "id": "D",
+          "text": "Reservadas en ambos casos."
+        }
+      ],
+      "correct": "A",
+      "explanation": "Las Delegadas deliberan en secreto; la Comisión General tiene deliberaciones reservadas.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "I",
+      "unit": "El Gobierno",
+      "priority": "B",
+      "sourceSession": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 50/1997",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "id": "provisional:GOB-II-QT06",
+      "article": "10.1",
+      "statement": "Respecto a las funciones de los gabinetes, señale la afirmación correcta:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pueden asumir las competencias administrativas de los directores generales por delegación del ministro."
+        },
+        {
+          "id": "B",
+          "text": "Sus miembros tienen potestad resolutoria general en las materias sobre las que asesoran."
+        },
+        {
+          "id": "C",
+          "text": "Prestan asesoramiento exclusivamente a miembros del Gobierno, nunca a secretarios de Estado."
+        },
+        {
+          "id": "D",
+          "text": "Sus directores pueden dictar los actos administrativos propios de la jefatura de la unidad que dirigen."
+        }
+      ],
+      "correct": "D",
+      "explanation": "El director puede dictar actos propios de la jefatura, sin asumir las competencias administrativas de otros órganos.",
+      "origin": "generated"
     }
   ],
   "visuals": [
@@ -25637,6 +25835,128 @@
             "filas": [
               "Despacho ordinario; excepciones por urgencia o interés general justificados.",
               "Elecciones generales: suspensión de delegaciones legislativas mientras esté en funciones."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:GOB-20261230-F05",
+      "revision": 1,
+      "title": "Comisiones del Gobierno",
+      "block": "I",
+      "unit": "El Gobierno",
+      "law": "Ley 50/1997",
+      "article": "Ley 50/1997, arts. 6 y 8",
+      "session": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Gobierno_20261230_F05.png",
+      "sourceFilename": "Gobierno_20261230_F05.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Comisiones del Gobierno",
+        "norma": "Ley 50/1997, arts. 6 y 8",
+        "sesion": "Gobierno 30/12/2026 (provisional)",
+        "ficha": "F05",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Diferencias esenciales",
+            "filas": [
+              [
+                "Comisiones Delegadas",
+                "Comisión General"
+              ],
+              [
+                "Órganos colegiados del Gobierno. Coordinan y resuelven asuntos interministeriales.",
+                "Prepara y examina asuntos del Consejo de Ministros."
+              ],
+              [
+                "Pueden decidir por delegación del Consejo de Ministros.",
+                "No puede decidir por delegación del Gobierno."
+              ],
+              [
+                "Deliberaciones secretas.",
+                "Deliberaciones reservadas."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Creación de Comisiones Delegadas",
+            "filas": [
+              "Presidente propone; Consejo de Ministros acuerda por real decreto.",
+              "Miembros del Gobierno y, en su caso, secretarios de Estado."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Comisión General",
+            "filas": [
+              "Preside un vicepresidente o, en su defecto, el ministro de la Presidencia. Secretario: subsecretario de la Presidencia.",
+              "Examen previo: excepciones por nombramientos, ceses, ascensos de oficiales generales y urgencia excepcional."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:GOB-20261230-F06",
+      "revision": 1,
+      "title": "Órganos de colaboración y apoyo",
+      "block": "I",
+      "unit": "El Gobierno",
+      "law": "Ley 50/1997",
+      "article": "Ley 50/1997, arts. 7–10",
+      "session": "Gobierno 30/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Gobierno_20261230_F06.png",
+      "sourceFilename": "Gobierno_20261230_F06.png",
+      "sourceInput": {
+        "bloque": "I",
+        "titulo": "Órganos de colaboración y apoyo",
+        "norma": "Ley 50/1997, arts. 7–10",
+        "sesion": "Gobierno 30/12/2026 (provisional)",
+        "ficha": "F06",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Distingue quién hace qué",
+            "filas": [
+              [
+                "Órgano",
+                "Finalidad"
+              ],
+              [
+                "Secretarios de Estado",
+                "Órganos superiores de la AGE: ejecutan la política del Gobierno en un sector."
+              ],
+              [
+                "Comisión General",
+                "Examen y preparación de asuntos; sin decisiones por delegación del Gobierno."
+              ],
+              [
+                "Secretariado del Gobierno",
+                "Convocatorias, actas, apoyo documental y normativo, publicación correcta en BOE."
+              ],
+              [
+                "Gabinetes",
+                "Apoyo político y técnico de confianza. No sustituyen a los órganos administrativos."
+              ]
+            ],
+            "anchos": [
+              0.37,
+              0.63
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Gabinetes",
+            "filas": [
+              "Sus directores pueden dictar actos administrativos propios de la jefatura de la unidad.",
+              "Prestan asesoramiento también a los secretarios de Estado."
             ]
           }
         ]
