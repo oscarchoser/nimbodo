@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 88,
-  "message": "El Gobierno II: cinco tarjetas, tres preguntas y dos infografías.",
+  "revision": 89,
+  "message": "Políticas de empleo: 16 tarjetas, 10 preguntas y 4 infografías.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -6085,6 +6085,311 @@
       "front": "¿Qué diferencia existe entre el Secretariado del Gobierno y los gabinetes?",
       "back": "Secretariado: apoyo organizativo, documental y normativo a órganos colegiados, incluida la garantía de publicación correcta en el BOE. Gabinetes: apoyo político y técnico de confianza a miembros del Gobierno y secretarios de Estado. Sus directores pueden dictar actos propios de la jefatura de su unidad.",
       "explanation": "Distinguir apoyo colegiado y asesoramiento político-técnico.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-01",
+      "front": "¿Qué diferencia las políticas activas de empleo de la protección por desempleo?",
+      "back": "Las primeras mejoran la empleabilidad y favorecen el empleo digno y de calidad. La segunda protege económicamente mediante prestaciones y subsidios.",
+      "article": "2",
+      "explanation": "Distinta finalidad, aunque ambas políticas deben coordinarse.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-02",
+      "front": "¿Quién gestiona y controla las prestaciones por desempleo y quién desarrolla las políticas de empleo autonómicas?",
+      "back": "El Estado, a través del Ministerio de Trabajo y Economía Social, gestiona y controla las prestaciones. Las CCAA desarrollan la política de empleo y ejecutan las competencias transferidas en su territorio.",
+      "article": "6 y 7",
+      "explanation": "El Estado también conserva competencias en políticas activas.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-03",
+      "front": "¿Qué entidades conforman el SNE?",
+      "back": "Agencia Española de Empleo y servicios públicos de empleo autonómicos.",
+      "article": "8.1",
+      "explanation": "Entidades locales y otras entidades públicas o privadas colaboran, sin confundirse con los integrantes.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-04",
+      "front": "¿Cuáles son los órganos de gobernanza del Sistema Nacional de Empleo?",
+      "back": "Conferencia Sectorial de Empleo y Asuntos Laborales y Consejo General del Sistema Nacional de Empleo.",
+      "article": "8.3",
+      "explanation": "Órganos de gobernanza, no servicios públicos de empleo.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-05",
+      "front": "¿Qué diferencia la Conferencia Sectorial del Consejo General del SNE?",
+      "back": "Conferencia: coordinación administrativa, consulta y adopción de acuerdos. Consejo General: órgano consultivo y de participación institucional tripartita.",
+      "article": "9 y 10",
+      "explanation": "Coordinación entre administraciones frente a participación de administraciones e interlocutores sociales.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-06",
+      "front": "¿Quién acuerda los criterios de distribución de créditos presupuestarios destinados a las comunidades autónomas en empleo?",
+      "back": "Conferencia Sectorial de Empleo y Asuntos Laborales.",
+      "article": "9.2.d",
+      "explanation": "Competencia de coordinación financiera territorial.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-07",
+      "front": "¿Quién preside el Consejo General del SNE y cuál es su carácter?",
+      "back": "El titular de la Dirección de la Agencia Española de Empleo. Carácter tripartito: Administraciones, organizaciones empresariales y sindicales.",
+      "article": "10.1",
+      "explanation": "Distinguir la presidencia y composición tripartita del Consejo General.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-08",
+      "front": "¿Qué entidad prevé la Ley de Empleo mediante la transformación del SEPE?",
+      "back": "Agencia Española de Empleo. Hasta su funcionamiento efectivo, el SEPE mantiene las funciones correspondientes conforme al régimen transitorio.",
+      "article": "18–19, DA 1.ª y DT 2.ª",
+      "explanation": "Distinguir la transformación prevista legalmente y la condición del régimen transitorio.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-09",
+      "front": "¿Cuáles son los tres instrumentos de planificación y coordinación del empleo?",
+      "back": "Estrategia Española de Apoyo Activo al Empleo.\nPlan Anual para el Fomento del Empleo Digno.\nSistema Público Integrado de Información de los Servicios de Empleo.",
+      "article": "11.4",
+      "explanation": "Distinguir estrategia, plan anual e instrumento técnico de información.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Estrategia Española de Apoyo Activo al Empleo.",
+        "Plan Anual para el Fomento del Empleo Digno.",
+        "Sistema Público Integrado de Información de los Servicios de Empleo."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-10",
+      "front": "¿Qué duración tiene la Estrategia Española de Apoyo Activo al Empleo y quién la aprueba?",
+      "back": "Cuatro años. Gobierno mediante real decreto, a propuesta del Ministerio de Trabajo y Economía Social. Evaluación intermedia a los dos años y evaluación final.",
+      "article": "12",
+      "explanation": "Establece objetivos y marco plurianual de planificación.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-11",
+      "front": "¿Quién informa y aprueba el Plan Anual para el Fomento del Empleo Digno?",
+      "back": "Informan el Consejo General del SNE y la Conferencia Sectorial. Aprueba el Consejo de Ministros.",
+      "article": "13.2",
+      "explanation": "Concreta anualmente los objetivos de la Estrategia.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-12",
+      "front": "¿Qué entidades se integran necesariamente en el SISPE?",
+      "back": "Agencia Española de Empleo.\nServicios públicos autonómicos.\nAgencias privadas de colocación.\nEntidades colaboradoras.",
+      "article": "14",
+      "explanation": "Red común de información que integra también a colaboradores.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Agencia Española de Empleo.",
+        "Servicios públicos autonómicos.",
+        "Agencias privadas de colocación.",
+        "Entidades colaboradoras."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-13",
+      "front": "¿Cuáles son los cuatro grupos de servicios de la cartera común de empleo?",
+      "back": "Orientación.\nIntermediación, colocación y asesoramiento a empresas.\nFormación en el trabajo.\nAsesoramiento para autoempleo, emprendimiento viable y desarrollo económico local.",
+      "article": "61.1",
+      "explanation": "Reconocer los cuatro grupos de servicios.",
+      "trainingStatus": "taught",
+      "answerList": [
+        "Orientación.",
+        "Intermediación, colocación y asesoramiento a empresas.",
+        "Formación en el trabajo.",
+        "Asesoramiento para autoempleo, emprendimiento viable y desarrollo económico local."
+      ]
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-14",
+      "front": "¿Puede una cartera propia autonómica sustituir servicios de la cartera común?",
+      "back": "No. Debe incluir la cartera común. Puede añadir servicios complementarios. Los servicios pueden prestarse directamente o mediante entidades colaboradoras públicas o privadas.",
+      "article": "61",
+      "explanation": "La cartera propia complementa la común, no la sustituye.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-15",
+      "front": "¿Qué se considera persona joven a efectos de la Ley de Empleo?",
+      "back": "Demandante de servicios de empleo menor de treinta años o persona beneficiaria del Sistema Nacional de Garantía Juvenil.",
+      "article": "3.e y 53",
+      "explanation": "Requisitos alternativos, no acumulativos.",
+      "trainingStatus": "taught"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-16",
+      "front": "¿Qué es el acuerdo de actividad?",
+      "back": "Acuerdo documentado de derechos y obligaciones entre el demandante y el servicio público de empleo para incrementar la empleabilidad.",
+      "article": "3.f",
+      "explanation": "Distinguir el acuerdo documentado orientado a incrementar la empleabilidad.",
       "trainingStatus": "taught"
     }
   ],
@@ -19297,6 +19602,366 @@
       "correct": "D",
       "explanation": "El director puede dictar actos propios de la jefatura, sin asumir las competencias administrativas de otros órganos.",
       "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T01",
+      "statement": "Según la Ley 3/2023, ¿qué entidades conforman el Sistema Nacional de Empleo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Agencia Española de Empleo y los servicios públicos de empleo autonómicos."
+        },
+        {
+          "id": "B",
+          "text": "La Agencia Española de Empleo y todas las agencias privadas de colocación."
+        },
+        {
+          "id": "C",
+          "text": "El Ministerio de Trabajo y los servicios públicos de empleo autonómicos y locales."
+        },
+        {
+          "id": "D",
+          "text": "La Conferencia Sectorial y el Consejo General del Sistema Nacional de Empleo."
+        }
+      ],
+      "correct": "A",
+      "article": "8.1",
+      "explanation": "B y C confunden colaboradores e integrantes. D son órganos de gobernanza.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T02",
+      "statement": "¿Cuáles son los órganos de gobernanza del Sistema Nacional de Empleo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministerio de Trabajo y Agencia Española de Empleo."
+        },
+        {
+          "id": "B",
+          "text": "Conferencia Sectorial de Empleo y Asuntos Laborales y Consejo General del Sistema Nacional de Empleo."
+        },
+        {
+          "id": "C",
+          "text": "Agencia Española de Empleo y servicios públicos de empleo autonómicos."
+        },
+        {
+          "id": "D",
+          "text": "Consejo General del Sistema Nacional de Empleo y Consejo de Ministros."
+        }
+      ],
+      "correct": "B",
+      "article": "8.3",
+      "explanation": "C identifica integrantes, no órganos de gobernanza.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T03",
+      "statement": "¿A quién corresponde presidir el Consejo General del Sistema Nacional de Empleo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Titular del Ministerio de Trabajo."
+        },
+        {
+          "id": "B",
+          "text": "Titular de la Secretaría de Estado de Empleo."
+        },
+        {
+          "id": "C",
+          "text": "Titular de la Dirección de la Agencia Española de Empleo."
+        },
+        {
+          "id": "D",
+          "text": "Representante autonómico elegido por la Conferencia Sectorial."
+        }
+      ],
+      "correct": "C",
+      "article": "10.1",
+      "explanation": "La presidencia corresponde a quien dirige la Agencia Española de Empleo.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T04",
+      "statement": "¿Quién acuerda los criterios de distribución de los créditos presupuestarios destinados a las CCAA en materia de empleo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conferencia Sectorial de Empleo y Asuntos Laborales."
+        },
+        {
+          "id": "B",
+          "text": "Consejo General del Sistema Nacional de Empleo."
+        },
+        {
+          "id": "C",
+          "text": "Agencia Española de Empleo."
+        },
+        {
+          "id": "D",
+          "text": "Ministerio de Trabajo y Economía Social, sin intervención de órganos de gobernanza."
+        }
+      ],
+      "correct": "A",
+      "article": "9.2.d",
+      "explanation": "Es una competencia de la Conferencia Sectorial.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T05",
+      "statement": "Respecto de la Estrategia Española de Apoyo Activo al Empleo, señale la correcta.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trienal, aprobada por orden ministerial."
+        },
+        {
+          "id": "B",
+          "text": "Cuatrienal, aprobada por la Conferencia Sectorial."
+        },
+        {
+          "id": "C",
+          "text": "Bienal, aprobada mediante real decreto."
+        },
+        {
+          "id": "D",
+          "text": "Cuatrienal, aprobada por el Gobierno mediante real decreto."
+        }
+      ],
+      "correct": "D",
+      "article": "12.1 y 12.3",
+      "explanation": "Dura cuatro años y el Gobierno la aprueba por real decreto.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T06",
+      "statement": "¿Qué procedimiento de aprobación corresponde al Plan Anual para el Fomento del Empleo Digno?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lo elabora y aprueba el Ministerio de Trabajo y Economía Social."
+        },
+        {
+          "id": "B",
+          "text": "Lo informan el Consejo General y la Conferencia Sectorial y lo aprueba el Consejo de Ministros."
+        },
+        {
+          "id": "C",
+          "text": "Lo aprueba la Conferencia Sectorial previo informe de la Agencia."
+        },
+        {
+          "id": "D",
+          "text": "Lo elabora y aprueba el Consejo General."
+        }
+      ],
+      "correct": "B",
+      "article": "13.2",
+      "explanation": "Ambos órganos de gobernanza informan; aprueba el Consejo de Ministros.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T07",
+      "statement": "¿Qué entidad debe integrarse necesariamente en el SISPE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las agencias privadas de colocación."
+        },
+        {
+          "id": "B",
+          "text": "Todas las organizaciones empresariales."
+        },
+        {
+          "id": "C",
+          "text": "Todas las corporaciones locales, aunque no colaboren con los servicios de empleo."
+        },
+        {
+          "id": "D",
+          "text": "Todas las empresas inscritas como demandantes de servicios de empleo."
+        }
+      ],
+      "correct": "A",
+      "article": "14",
+      "explanation": "Las agencias privadas de colocación se integran necesariamente en el SISPE.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T08",
+      "statement": "En relación con las carteras propias de empleo, señale la correcta.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pueden sustituir servicios comunes cuando exista justificación territorial."
+        },
+        {
+          "id": "B",
+          "text": "Solo pueden ser aprobadas por la Agencia Española de Empleo."
+        },
+        {
+          "id": "C",
+          "text": "Deben incluir la cartera común y pueden añadir servicios complementarios."
+        },
+        {
+          "id": "D",
+          "text": "Deben coincidir exactamente con la cartera común."
+        }
+      ],
+      "correct": "C",
+      "article": "61.2",
+      "explanation": "La cartera común es obligatoria; los servicios propios pueden complementarla.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T09",
+      "statement": "¿Qué se entiende por persona joven a efectos de la Ley 3/2023?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Demandante de hasta 30 años cumplidos."
+        },
+        {
+          "id": "B",
+          "text": "Demandante menor de 30 años y beneficiaria de Garantía Juvenil."
+        },
+        {
+          "id": "C",
+          "text": "Demandante menor de 35 años o beneficiaria de Garantía Juvenil."
+        },
+        {
+          "id": "D",
+          "text": "Demandante menor de 30 años o beneficiaria de Garantía Juvenil."
+        }
+      ],
+      "correct": "D",
+      "article": "3.e y 53",
+      "explanation": "Las condiciones son alternativas, no acumulativas.",
+      "origin": "generated"
+    },
+    {
+      "revision": 1,
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "priority": "B",
+      "sourceSession": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "law": "Ley 3/2023",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+      "id": "provisional:EMP-T10",
+      "statement": "¿Qué entidad prevé la Ley 3/2023 mediante la transformación del SEPE, O.A.?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agencia Estatal de Formación y Empleo."
+        },
+        {
+          "id": "B",
+          "text": "Agencia Española de Empleo."
+        },
+        {
+          "id": "C",
+          "text": "Instituto Nacional de Políticas Activas de Empleo."
+        },
+        {
+          "id": "D",
+          "text": "Agencia Española de Intermediación Laboral."
+        }
+      ],
+      "correct": "B",
+      "article": "18 y DA 1.ª",
+      "explanation": "La ley prevé la transformación del SEPE en la Agencia Española de Empleo.",
+      "origin": "generated"
     }
   ],
   "visuals": [
@@ -25957,6 +26622,240 @@
             "filas": [
               "Sus directores pueden dictar actos administrativos propios de la jefatura de la unidad.",
               "Prestan asesoramiento también a los secretarios de Estado."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:EMP-FICHA01",
+      "revision": 1,
+      "title": "Política de empleo y competencias",
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "law": "Ley 3/2023",
+      "article": "Ley 3/2023 · arts. 1, 2, 6 y 7",
+      "session": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Empleo_20261230_F01.png",
+      "sourceFilename": "Empleo_20261230_F01.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Política de empleo y competencias",
+        "norma": "Ley 3/2023 · arts. 1, 2, 6 y 7",
+        "sesion": "Empleo 30/12/2026",
+        "ficha": "F01",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Dos finalidades",
+            "filas": [
+              [
+                "Políticas activas",
+                "Protección por desempleo"
+              ],
+              [
+                "Mejorar empleabilidad y favorecer empleo digno y de calidad.",
+                "Protección económica mediante prestaciones y subsidios."
+              ],
+              [
+                "Orientación, formación, intermediación e incentivos.",
+                "Prestación contributiva y subsidios."
+              ]
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Distribución de competencias",
+            "filas": [
+              [
+                "Estado",
+                "Comunidades autónomas"
+              ],
+              [
+                "Ordenación general y legislación laboral.",
+                "Desarrollo y ejecución en su territorio."
+              ],
+              [
+                "Gestión y control de prestaciones por desempleo.",
+                "Políticas activas transferidas y programas propios."
+              ]
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "No confundir",
+            "filas": [
+              "Las políticas activas también alcanzan a las personas ocupadas.",
+              "El Estado también tiene competencias en políticas activas."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:EMP-FICHA02",
+      "revision": 1,
+      "title": "Sistema Nacional de Empleo",
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "law": "Ley 3/2023",
+      "article": "Ley 3/2023 · arts. 8–10, 14 y DT 2.ª",
+      "session": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Empleo_20261230_F02.png",
+      "sourceFilename": "Empleo_20261230_F02.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Sistema Nacional de Empleo",
+        "norma": "Ley 3/2023 · arts. 8–10, 14 y DT 2.ª",
+        "sesion": "Empleo 30/12/2026",
+        "ficha": "F02",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Integrantes y colaboradores",
+            "filas": [
+              "SNE: Agencia Española de Empleo y servicios públicos autonómicos.",
+              "Entidades locales y otras entidades públicas o privadas colaboran.",
+              "SISPE: integra necesariamente también agencias privadas de colocación y entidades colaboradoras."
+            ]
+          },
+          {
+            "tipo": "tabla",
+            "titulo": "Órganos de gobernanza",
+            "filas": [
+              [
+                "Conferencia Sectorial",
+                "Consejo General"
+              ],
+              [
+                "Estado y CCAA. Coordinación y acuerdos.",
+                "Tripartito: Administraciones, empresarios y sindicatos. Consulta y participación."
+              ],
+              [
+                "Acuerda criterios de distribución de créditos a CCAA.",
+                "Preside el titular de la Dirección de la Agencia Española de Empleo."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Régimen transitorio",
+            "filas": [
+              "Hasta el funcionamiento efectivo de la Agencia, el SEPE ejerce las funciones correspondientes."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:EMP-FICHA03",
+      "revision": 1,
+      "title": "Instrumentos de planificación",
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "law": "Ley 3/2023",
+      "article": "Ley 3/2023 · arts. 11–15; RD 633/2025",
+      "session": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Empleo_20261230_F03.png",
+      "sourceFilename": "Empleo_20261230_F03.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Instrumentos de planificación",
+        "norma": "Ley 3/2023 · arts. 11–15; RD 633/2025",
+        "sesion": "Empleo 30/12/2026",
+        "ficha": "F03",
+        "secciones": [
+          {
+            "tipo": "tabla",
+            "titulo": "Estrategia frente a plan anual",
+            "filas": [
+              [
+                "Estrategia (EEAAE)",
+                "Plan Anual (PAFED)"
+              ],
+              [
+                "4 años. Fija objetivos y dirección general.",
+                "1 año. Concreta programas, objetivos e indicadores."
+              ],
+              [
+                "Gobierno mediante real decreto.",
+                "Consejo de Ministros."
+              ],
+              [
+                "Evaluación intermedia a los 2 años y final.",
+                "Evaluación anual del cumplimiento."
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Intervención común",
+            "filas": [
+              "Ministerio de Trabajo y Economía Social impulsa la elaboración.",
+              "Consejo General y Conferencia Sectorial informan antes de la aprobación.",
+              "Estrategia 2025–2028: RD 633/2025."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Tercer instrumento",
+            "filas": [
+              "SISPE: red de información común e instrumento técnico de coordinación."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "provisional:EMP-FICHA04",
+      "revision": 1,
+      "title": "Cartera común y conceptos clave",
+      "block": "II",
+      "unit": "Políticas de empleo",
+      "law": "Ley 3/2023",
+      "article": "Ley 3/2023 · arts. 3, 8 y 61",
+      "session": "Empleo 30/12/2026",
+      "referenceStatus": "provisional",
+      "priority": "B",
+      "path": "materials/visuals/Empleo_20261230_F04.png",
+      "sourceFilename": "Empleo_20261230_F04.png",
+      "sourceInput": {
+        "bloque": "II",
+        "titulo": "Cartera común y conceptos clave",
+        "norma": "Ley 3/2023 · arts. 3, 8 y 61",
+        "sesion": "Empleo 30/12/2026",
+        "ficha": "F04",
+        "secciones": [
+          {
+            "tipo": "texto",
+            "titulo": "Cuatro grupos de servicios",
+            "filas": [
+              "Orientación personalizada, integral e inclusiva.",
+              "Intermediación, colocación y asesoramiento a empresas.",
+              "Formación en el trabajo.",
+              "Autoempleo, emprendimiento viable y desarrollo económico local."
+            ]
+          },
+          {
+            "tipo": "trampas",
+            "titulo": "Carteras propias",
+            "filas": [
+              "Deben incluir la cartera común; pueden añadir servicios complementarios, no sustituir los comunes.",
+              "Prestación directa o mediante entidades colaboradoras públicas o privadas."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Definiciones rentables",
+            "filas": [
+              "Persona joven: demandante menor de 30 años o beneficiaria del Sistema Nacional de Garantía Juvenil.",
+              "Acuerdo de actividad: derechos y obligaciones documentados para mejorar la empleabilidad."
             ]
           }
         ]
