@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 86,
-  "message": "Contraste de cómputo de aportación estatal, clasificación económica y discrepancias en Seguridad Social.",
+  "revision": 87,
+  "message": "Pregunta sobre ámbito del umbral SARA de obras y concesiones.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -19062,6 +19062,42 @@
       "correct": "B",
       "article": "155.a",
       "explanation": "Si la IGSS confirma el reparo de una Intervención Delegada y subsiste discrepancia, corresponde resolver a la IGAE. Si esta confirma y persiste la discrepancia, corresponde la decisión definitiva al Consejo de Ministros. No confundir primer escalón (IGSS) con el posterior (IGAE).",
+      "origin": "generated"
+    },
+    {
+      "id": "provisional:S-005-CON-I-QT07",
+      "revision": 1,
+      "block": "III",
+      "unit": "Contratación administrativa I",
+      "law": "Ley 9/2017",
+      "priority": "A",
+      "sourceSession": "S-005-CON-I D+3",
+      "referenceStatus": "provisional",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "statement": "¿A cuáles de estos contratos se aplica el mismo umbral SARA que a los contratos de obras?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A las concesiones de obras y a las concesiones de servicios."
+        },
+        {
+          "id": "B",
+          "text": "Únicamente a las concesiones de obras."
+        },
+        {
+          "id": "C",
+          "text": "A todos los servicios del anexo IV."
+        },
+        {
+          "id": "D",
+          "text": "A los contratos de suministros destinados a ejecutar obras."
+        }
+      ],
+      "correct": "A",
+      "article": "20.1 y Orden HAC/1517/2025",
+      "explanation": "El umbral general de 5.404.000 € de valor estimado sin IVA corresponde a obras, concesiones de obras y concesiones de servicios, salvo exclusiones legales. No confundir la concesión de servicios con un contrato ordinario de servicios.",
       "origin": "generated"
     }
   ],
