@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 85,
-  "message": "El Gobierno: formación inicial, tarjetas, preguntas y cuatro infografías.",
+  "revision": 86,
+  "message": "Contraste de cómputo de aportación estatal, clasificación económica y discrepancias en Seguridad Social.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -2051,18 +2051,21 @@
     },
     {
       "id": "provisional:S-001.1-B13",
-      "revision": 4,
+      "revision": 5,
       "front": "¿Cómo se clasifican la adquisición de acciones, su venta y los dividendos percibidos?",
       "back": "Adquisición: capítulo 8 de gastos; venta: capítulo 8 de ingresos; dividendos: capítulo 5 de ingresos.",
       "law": "Ley 47/2003",
       "article": "41; Orden",
-      "explanation": "No es enajenación de inversión real (capítulo 6). Las operaciones sobre participaciones financieras se distinguen de sus rendimientos patrimoniales.",
+      "explanation": "No es enajenación de inversión real (capítulo 6). Las operaciones sobre participaciones financieras se distinguen de sus rendimientos patrimoniales. Contraste: la venta de un edificio del patrimonio público se imputa al capítulo 6 de ingresos; la venta de acciones o participaciones sociales, al capítulo 8 (arts. 85 y 86 de la clasificación económica).",
       "block": "IV",
       "unit": "Fundamentos y estructura presupuestaria",
       "priority": "B",
       "sourceSession": "S-001.1",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30"
     },
     {
       "id": "provisional:S-001.1-B14",
@@ -4267,18 +4270,21 @@
     },
     {
       "id": "provisional:S-003.1/B16",
-      "revision": 2,
+      "revision": 3,
       "front": "¿Qué recursos pueden financiar créditos extraordinarios y suplementos de crédito de la Seguridad Social y cuándo puede autorizarse una modificación financiada con mayores aportaciones estatales?",
-      "back": "Remanente anterior no aplicado o mayores ingresos. Para aportaciones estatales superiores a las inicialmente previstas, una vez reconocido el derecho por la entidad.",
-      "article": "57.2",
-      "explanation": "No importar el requisito de previsión de cobro del art. 53.3.",
+      "back": "Remanente anterior no aplicado o mayores ingresos. Para aportaciones estatales superiores a las inicialmente previstas, una vez reconocido el derecho por la entidad. La modificación financiada con incremento de aportación estatal sigue necesitando autorización, aunque se excluye del cómputo de límites competenciales.",
+      "article": "57.2–3",
+      "explanation": "No importar el requisito de previsión de cobro del art. 53.3. Para determinar el órgano competente, se considera el acumulado de modificaciones computables del ejercicio y se excluye el incremento de aportación estatal; no se elimina la obligación de autorizar.",
       "law": "Ley 47/2003",
       "block": "IV",
       "unit": "Créditos extraordinarios y suplementos",
       "priority": "A",
       "sourceSession": "S-003.1",
       "referenceStatus": "provisional",
-      "trainingStatus": "taught"
+      "trainingStatus": "taught",
+      "validity": "verified",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "verifiedDate": "2026-12-30"
     },
     {
       "id": "provisional:S-003.1/B17",
@@ -19020,6 +19026,42 @@
       ],
       "correct": "D",
       "explanation": "La mera celebración de elecciones generales determina el cese, con independencia del resultado; continúa en funciones hasta la toma de posesión del nuevo Gobierno.",
+      "origin": "generated"
+    },
+    {
+      "id": "provisional:Control-20261230-D1-P12",
+      "revision": 1,
+      "block": "IV",
+      "unit": "Control económico-financiero",
+      "law": "Ley 47/2003",
+      "priority": "B",
+      "sourceSession": "Control 29-12-2026 D+1",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2026-12-30",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "statement": "La Intervención General de la Seguridad Social (IGSS) confirma el reparo de una Intervención Delegada. El gestor continúa discrepando. ¿Quién resuelve a continuación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consejo de Ministros."
+        },
+        {
+          "id": "B",
+          "text": "IGAE."
+        },
+        {
+          "id": "C",
+          "text": "Ministro competente en Seguridad Social."
+        },
+        {
+          "id": "D",
+          "text": "Tribunal de Cuentas."
+        }
+      ],
+      "correct": "B",
+      "article": "155.a",
+      "explanation": "Si la IGSS confirma el reparo de una Intervención Delegada y subsiste discrepancia, corresponde resolver a la IGAE. Si esta confirma y persiste la discrepancia, corresponde la decisión definitiva al Consejo de Ministros. No confundir primer escalón (IGSS) con el posterior (IGAE).",
       "origin": "generated"
     }
   ],
