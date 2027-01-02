@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 89,
-  "message": "Políticas de empleo: 16 tarjetas, 10 preguntas y 4 infografías.",
+  "revision": 90,
+  "message": "Organización de la AGE: pregunta sobre servicios territoriales integrados.",
   "cards": [
     {
       "id": "provisional:UE-CE-composición",
@@ -19961,6 +19961,42 @@
       "correct": "B",
       "article": "18 y DA 1.ª",
       "explanation": "La ley prevé la transformación del SEPE en la Agencia Española de Empleo.",
+      "origin": "generated"
+    },
+    {
+      "id": "provisional:ORG-AGE-TERR-01",
+      "revision": 1,
+      "block": "I",
+      "unit": "Organización de la AGE",
+      "priority": "B",
+      "sourceSession": "Repaso integrado Bloque I 02/01/2027",
+      "referenceStatus": "provisional",
+      "validity": "verified",
+      "verifiedDate": "2027-01-02",
+      "law": "Ley 40/2015",
+      "legalSource": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "article": "71.4",
+      "statement": "Los servicios territoriales integrados en las Delegaciones del Gobierno:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dependen exclusivamente del ministerio competente por razón de la materia."
+        },
+        {
+          "id": "B",
+          "text": "Dependen del delegado o, en su caso, del subdelegado del Gobierno a través de la Secretaría General, siguiendo las instrucciones técnicas del ministerio competente."
+        },
+        {
+          "id": "C",
+          "text": "Dependen directamente del presidente del Gobierno, tanto orgánica como funcionalmente."
+        },
+        {
+          "id": "D",
+          "text": "Dependen de la Administración autonómica en cuyo territorio actúan."
+        }
+      ],
+      "correct": "B",
+      "explanation": "Distinguir la dependencia a través de la Secretaría General de las instrucciones técnicas y criterios operativos del ministerio competente por razón de la materia. Los servicios no integrados dependen del órgano central competente (art. 71.3).",
       "origin": "generated"
     }
   ],
